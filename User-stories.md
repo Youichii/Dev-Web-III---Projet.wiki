@@ -7,7 +7,7 @@ En tant que patron du restaurant,
 
 <details>
   <summary>Détails de la user story</summary>
-  <p>### Description : 
+<p>### Description : 
         Le client doit pouvoir accéder facilement au site web de “Chick ‘N’ Fish” lors d’une recherche sur le web. 
         Le site doit être agréable à regarder et facile à utiliser afin de permettre d’attirer et d’augmenter la clientèle.</p>
 </details>
