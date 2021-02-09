@@ -1,7 +1,7 @@
 # 1. Visibilité restaurant 
 En tant que patron du restaurant, 
-<\n>je voudrais avoir un site web 
-\nafin d’augmenter la visibilité du restaurant.
+<br>je voudrais avoir un site web 
+<br>afin d’augmenter la visibilité du restaurant.
 
 	- Description : 
         Le client doit pouvoir accéder facilement au site web de “Chick ‘N’ Fish” lors d’une recherche sur le web. 
