@@ -82,7 +82,7 @@ envoyées dans la base de données, le client est ensuite renvoyé sur la page d
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
 
-*La page est composée de containers où passent successivement les commandes selon leurs état 
+* La page est composée de containers où passent successivement les commandes selon leurs état 
 d’avancement : 
  	1. Container des commandes à faire (commande passée)
  	2. Container des commandes en préparation (commande en cuisine) 
@@ -90,10 +90,10 @@ d’avancement :
 
 <p><h3>Critères d’acceptation : </h3> 
 
-*Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, 
+* Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, 
 puis via l’intervention du staff qu’elle passe dans les deux autres containers (En préparation  
 et en Livraison) et finalement qu’après la livraison, elle parte dans l’historique. 
-*Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.</p>
+* Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.</p>
 </details>
 
 
@@ -106,22 +106,22 @@ et en Livraison) et finalement qu’après la livraison, elle parte dans l’his
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
 
-*Lorsque la commande a été passée, le client reçoit un mail de confirmation reprenant les 
+* Lorsque la commande a été passée, le client reçoit un mail de confirmation reprenant les 
 informations générales de la commande (prix total + moyen de payement , heure de livraison, 
 aliments choisis, adresse précisée) et un message précisant que la commande est en cours.
-*Lorsque la commande est prête, le client reçoit un mail reprenant les informations générales de la 
+* Lorsque la commande est prête, le client reçoit un mail reprenant les informations générales de la 
 commande (prix total + moyen de paiement, heure de livraison, aliments choisis, adresse précisée) 
 et un message précisant que la commande est prête.
 
-*Types de commande :
+* Types de commande :
  	1. à livrer ; le mail est reçu lorsque le livreur démarre
  	2. à emporter ;  le mail est reçu lorsque le plat est prêt à être réceptionné.
 	
-*Le client reçoit également un mail lorsque la commande ne peut pas se faire pour x raisons, et qu’elle doit donc être annulée.</p>
+* Le client reçoit également un mail lorsque la commande ne peut pas se faire pour x raisons, et qu’elle doit donc être annulée.</p>
 
 <p><h3>Critères d’acceptation : </h3> 
 
-*Lorsque le mail a été envoyé à l’adresse adéquate.</p>
+* Lorsque le mail a été envoyé à l’adresse adéquate.</p>
 </details>
 
 
@@ -134,18 +134,18 @@ et un message précisant que la commande est prête.
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
 
-*Cette page reprend les informations suivantes :
+* Cette page reprend les informations suivantes :
         1. numéro de téléphone du restaurant
         2. adresse du restaurant + vue sur google maps
         3. heures d’ouverture
         4. une photo de la façade du restaurant
 
-*Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
+* Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
 pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
 
 <p><h3>Critères d’acceptation : </h3> 
 
-*Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans 
+* Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans 
 la base de données.</p>
 </details>
 
