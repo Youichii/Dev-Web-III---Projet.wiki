@@ -1,0 +1,1 @@
+Le projet défend un site web concernant un restaurant. Le but de ce site web serait donc de pouvoir, dans un premier temps, informer les clients quant aux informations générales du restaurant et ainsi qu'à la carte du restaurant. Dans un second temps, le but du site est de permettre aux clients de commander en ligne, que ce soit à emporter ou à livrer. 
