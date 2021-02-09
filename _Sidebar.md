@@ -1,1 +1,0 @@
-Lien trello : https://trello.com/b/lSXRMihT/projet-dev
