@@ -8,9 +8,9 @@
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
-        -La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse 
+        ->La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse 
         toujours avoir accès à la carte même en offline.
-        -Elle contiendra également 5 listes déroulantes pour chaque sections ;
+        ->Elle contiendra également 5 listes déroulantes pour chaque sections ;
 	-Menu : qui regroupe tous les différents menus proposés
         -Poulet : tous les plats à base de poulet
         -Poisson : tous les plats à base de poisson
