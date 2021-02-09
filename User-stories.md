@@ -12,11 +12,11 @@
 * La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse 
 toujours avoir accès à la carte même en offline.
 * Elle contiendra également 5 listes déroulantes pour chaque sections ;
- 	1. 	Menu : qui regroupe tous les différents menus proposés
- 	2. 	Poulet : tous les plats à base de poulet
- 	3. 	Poisson : tous les plats à base de poisson
- 	4. 	Boisson : toutes les boissons disponibles
- 	5. 	Sauce : toutes les sauces disponibles
+ 	1. Menu : qui regroupe tous les différents menus proposés
+ 	2. Poulet : tous les plats à base de poulet
+ 	3. Poisson : tous les plats à base de poisson
+ 	4. Boisson : toutes les boissons disponibles
+ 	5. Sauce : toutes les sauces disponibles
 * Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur 
 puisse choisir les produits qu’il décide de commander.
 * A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours 
@@ -46,27 +46,30 @@ ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
+
 * Page reprenant le panier de commandes du client. Cette page permet au client :
-                - de voir les plats qu’il a commandé, 
-                - d’en modifier la quantité, 
-                - d’en supprimer, 
-                - de choisir la date et l’heure de la commande,
-                - de choisir s’il veut se faire livrer ou venir chercher sur place,
-                - sélectionner l’adresse de livraison,
-                - d’avoir une vue sur le total de la commande,
-                - d’ajouter un commentaire ou une remarque si nécessaire 
-                - de cliquer sur le bouton “Valider” pour finaliser la commande,
-                - de cliquer sur “Annuler” s’il ne désire plus commander.
-                - de choisir le moyen de paiement (liquide ou par carte)
+ 	1. de voir les plats qu’il a commandé, 
+ 	2. d’en modifier la quantité, 
+ 	3. d’en supprimer, 
+ 	4. de choisir la date et l’heure de la commande,
+ 	5. de choisir s’il veut se faire livrer ou venir chercher sur place,
+ 	6. sélectionner l’adresse de livraison,
+ 	7. d’avoir une vue sur le total de la commande,
+ 	8. d’ajouter un commentaire ou une remarque si nécessaire 
+ 	9. de cliquer sur le bouton “Valider” pour finaliser la commande,
+ 	10. de cliquer sur “Annuler” s’il ne désire plus commander.
+ 	11. de choisir le moyen de paiement (liquide ou par carte)
 
 * Le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu 
 pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+
 <p><h3>Critères d’acceptation : </h3> 
-       Une fois que le client valide sa commande, cette dernière est envoyée sur la page du staff afin 
+
+ 	Une fois que le client valide sa commande, cette dernière est envoyée sur la page du staff afin 
         qu’il puisse la confirmer. Le client recevra un mail de confirmation de commande. Les données sont 
         envoyées dans la base de données, le client est ensuite renvoyé sur la page d’accueil.
 
-	En appuyant sur le bouton “Annuler”, le client sera redirigé vers la page d’accueil.</p>
+ 	En appuyant sur le bouton “Annuler”, le client sera redirigé vers la page d’accueil.</p>
 </details>
 
 
@@ -78,16 +81,19 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
-        La page est composée de containers où passent successivement les commandes selon leurs état 
-        d’avancement : 
-                Container des commandes à faire (commande passée)
-                Container des commandes en préparation (commande en cuisine) 
-                Container des commandes en livraison (commande à livrer) </p>
+
+*La page est composée de containers où passent successivement les commandes selon leurs état 
+d’avancement : 
+ 	1. Container des commandes à faire (commande passée)
+ 	2. Container des commandes en préparation (commande en cuisine) 
+ 	3. Container des commandes en livraison (commande à livrer) </p>
+
 <p><h3>Critères d’acceptation : </h3> 
-        Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, 
-        puis via l’intervention du staff qu’elle passe dans les deux autres containers (En préparation  
-        et en Livraison) et finalement qu’après la livraison, elle parte dans l’historique. 
-        Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.</p>
+
+*Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, 
+puis via l’intervention du staff qu’elle passe dans les deux autres containers (En préparation  
+et en Livraison) et finalement qu’après la livraison, elle parte dans l’historique. 
+*Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.</p>
 </details>
 
 
@@ -99,20 +105,23 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
-        Lorsque la commande a été passée, le client reçoit un mail de confirmation reprenant les 
-        informations générales de la commande (prix total + moyen de payement , heure de livraison, 
-        aliments choisis, adresse précisée) et un message précisant que la commande est en cours.
-        Lorsque la commande est prête, le client reçoit un mail reprenant les informations générales de la 
-        commande (prix total + moyen de paiement, heure de livraison, aliments choisis, adresse précisée) 
-        et un message précisant que la commande est prête.
 
-        Types de commande :
-                à livrer ; le mail est reçu lorsque le livreur démarre
-                à emporter ;  le mail est reçu lorsque le plat est prêt à être réceptionné.
+*Lorsque la commande a été passée, le client reçoit un mail de confirmation reprenant les 
+informations générales de la commande (prix total + moyen de payement , heure de livraison, 
+aliments choisis, adresse précisée) et un message précisant que la commande est en cours.
+*Lorsque la commande est prête, le client reçoit un mail reprenant les informations générales de la 
+commande (prix total + moyen de paiement, heure de livraison, aliments choisis, adresse précisée) 
+et un message précisant que la commande est prête.
+
+*Types de commande :
+ 	1. à livrer ; le mail est reçu lorsque le livreur démarre
+ 	2. à emporter ;  le mail est reçu lorsque le plat est prêt à être réceptionné.
 	
-	Le client reçoit également un mail lorsque la commande ne peut pas se faire pour x raisons, et qu’elle doit donc être annulée.</p>
+*Le client reçoit également un mail lorsque la commande ne peut pas se faire pour x raisons, et qu’elle doit donc être annulée.</p>
+
 <p><h3>Critères d’acceptation : </h3> 
-        Lorsque le mail a été envoyé à l’adresse adéquate.</p>
+
+*Lorsque le mail a été envoyé à l’adresse adéquate.</p>
 </details>
 
 
@@ -124,17 +133,20 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
-        Cette page reprend les informations suivantes :
-                numéro de téléphone du restaurant
-                adresse du restaurant + vue sur google maps
-                heures d’ouverture
-                une photo de la façade du restaurant
 
-        Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
-        pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+*Cette page reprend les informations suivantes :
+        1. numéro de téléphone du restaurant
+        2. adresse du restaurant + vue sur google maps
+        3. heures d’ouverture
+        4. une photo de la façade du restaurant
+
+*Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
+pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+
 <p><h3>Critères d’acceptation : </h3> 
-        Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans 
-        la base de données.</p>
+
+*Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans 
+la base de données.</p>
 </details>
 
 
