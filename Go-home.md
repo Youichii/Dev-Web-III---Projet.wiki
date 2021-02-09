@@ -1,1 +1,0 @@
-<a href:"../acceuil">PAge1</a>
