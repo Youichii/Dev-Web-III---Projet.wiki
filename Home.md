@@ -1,1 +1,1 @@
-Welcome to the Dev-Web-III---Projet wiki!
+Ce projet est réalisé dans le cadre du cours de programmation de 2ème année, dans le bachelier en Technologie de l'Informatique à l'Ephec - Louvain-la-Neuve. Ce dernier est encadré par 4 élèves, et coacher par 1 prof.
