@@ -7,16 +7,13 @@ En tant que patron du restaurant,
 
 <details>
   <summary>Détails de la user story</summary>
-<p><h3>Description</h3> : 
+<p><h3>Description : </h3> 
         Le client doit pouvoir accéder facilement au site web de “Chick ‘N’ Fish” lors d’une recherche sur le web. 
         Le site doit être agréable à regarder et facile à utiliser afin de permettre d’attirer et d’augmenter la clientèle.</p>
-</details>
-
-
-
-### Critères d’acceptation : 
+<p><h3>Critères d’acceptation : </h3> 
         Lors d’une recherche web avec certains mot-clés (chick, fish, lln, restaurant,..), le site doit être facilement 
-        accessible par le client.
+        accessible par le client.</p>
+</details>
 
 
 # 2. Commandes en ligne
