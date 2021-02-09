@@ -17,21 +17,20 @@
         	-Poisson : tous les plats à base de poisson
         	-Boisson : toutes les boissons disponibles
         	-Sauce : toutes les sauces disponibles
-        -Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur 
+        Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur 
         puisse choisir les produits qu’il décide de commander.
-        -A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours 
+        A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours 
         avec juste le nombre d'articles et le prix.
-        -Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
+        Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
         pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
-        -Lorsque l’utilisateur est satisfait de sa commande, il pourra cliquer sur le bouton “aller au 
+        Lorsque l’utilisateur est satisfait de sa commande, il pourra cliquer sur le bouton “aller au 
         panier” pour finaliser sa commande.</p>
 <p><h3>Critères d’acceptation : </h3> 
+
         Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient 
         les informations à jour de chaque produit.
-
         Lors d’un clic sur un item choisi, la quantité d’objet doit s’incrémenter correctement et le prix 
         doit s’y ajuster en fonction.
-
         Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les 
         items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” 
         ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.</p>
