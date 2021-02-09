@@ -143,36 +143,6 @@
 <br>je souhaite avoir un compte personnel 
 > <br>afin de pouvoir passer des commandes.
 
-<details>
-  <summary>Détails de la user story</summary>
-<p><h3>Description : </h3> 
-        Page contenant un formulaire pour l’inscription avec les infos suivantes :
-                nom (require)
-                prénom (require)
-                adresse complète (commune en évidence) (require)
-                date de naissance (require)
-                numéro de téléphone (require)
-                adresse mail (require)
-                sexe (require)
-                mot de passe (require)
-                CAPTCHA (require)
-                cocher s’abonner à la newsletter 
-                cocher politiques de confidentialité (require)
-        Page pour la connexion avec les informations suivantes requises :
-                adresse mail comme username
-                mot de passe
-
-        Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière 
-        contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
-<p><h3>Critères d’acceptation : </h3> 
-        Lors de l’inscription de l’utilisateur, toutes les données s’enregistrent dans la base de données.
-        Si l’adresse mail est déjà utilisée, l’utilisateur reçoit un message d’erreur précisant que l’adresse 
-        mail est déjà attribuée.
-        Lors de la connexion de l’utilisateur, celui-ci est renvoyé sur la page d’accueil, avec une bannière 
-        l’accueillant durant quelques secondes. À condition que le mail et le mot de passe correspondent à une 
-        entité de la base de données. Dans le cas contraire, un message d’erreur s’affiche.</p>
-</details>
-
 
 # 7. Accueil
 > En tant que client du restaurant, 
