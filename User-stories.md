@@ -1,73 +1,6 @@
 <html>
 
-# 1. Visibilité restaurant 
-> En tant que patron du restaurant, 
-<br>je voudrais avoir un site web 
-> <br>afin d’augmenter la visibilité du restaurant.
-
-<details>
-  <summary>Détails de la user story</summary>
-<p><h3>Description : </h3>
-        Le client doit pouvoir accéder facilement au site web de “Chick ‘N’ Fish” lors d’une recherche sur le web. 
-        Le site doit être agréable à regarder et facile à utiliser afin de permettre d’attirer et d’augmenter la 
-        clientèle.</p>
-<p><h3>Critères d’acceptation : </h3> 
-        Lors d’une recherche web avec certains mot-clés (chick, fish, lln, restaurant,..), le site doit être facilement 
-        accessible par le client.</p>
-</details>
-
-
-# 2. Commandes en ligne
-> En tant que patron du restaurant, 
-<br>je voudrais avoir un site web 
-> <br>afin de permettre à mes clients de passer des commandes.
-
-<details>
-  <summary>Détails de la user story</summary>
-<p><h3>Description : </h3> 
-        Le client doit pouvoir passer des commandes en ligne.</p>
-<p><h3>Critères d’acceptation : </h3> 
-        Lorsque la commande a été émise, on peut alors retrouver ces informations dans la base de données. 
-        La commande s’affichera également dans une page dédiée afin de pouvoir la gérer.</p>
-</details>
-
-
-# 3. Compte personnel 
-> En tant que client du restaurant, 
-<br>je souhaite avoir un compte personnel 
-> <br>afin de pouvoir passer des commandes.
-
-<details>
-  <summary>Détails de la user story</summary>
-<p><h3>Description : </h3> 
-        Page contenant un formulaire pour l’inscription avec les infos suivantes :
-                nom (require)
-                prénom (require)
-                adresse complète (commune en évidence) (require)
-                date de naissance (require)
-                numéro de téléphone (require)
-                adresse mail (require)
-                sexe (require)
-                mot de passe (require)
-                CAPTCHA (require)
-                cocher s’abonner à la newsletter 
-                cocher politiques de confidentialité (require)
-        Page pour la connexion avec les informations suivantes requises :
-                adresse mail comme username
-                mot de passe
-
-        Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière 
-        contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
-<p><h3>Critères d’acceptation : </h3> 
-        Lors de l’inscription de l’utilisateur, toutes les données s’enregistrent dans la base de données.
-        Si l’adresse mail est déjà utilisée, l’utilisateur reçoit un message d’erreur précisant que l’adresse 
-        mail est déjà attribuée.
-        Lors de la connexion de l’utilisateur, celui-ci est renvoyé sur la page d’accueil, avec une bannière 
-        l’accueillant durant quelques secondes. À condition que le mail et le mot de passe correspondent à une 
-        entité de la base de données. Dans le cas contraire, un message d’erreur s’affiche.</p>
-</details>
-
-# 4. Carte du restaurant
+# 1. Carte du restaurant
 > En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “carte du restaurant” 
 > <br>afin de savoir ce que propose le restaurant.
@@ -104,7 +37,8 @@
         ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.</p>
 </details>
 
-# 5. Panier de commandes
+
+# 2. Panier de commandes
 > En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “panier” 
 > <br>afin de pouvoir passer commande en ligne.
@@ -135,7 +69,8 @@
 	En appuyant sur le bouton “Annuler”, le client sera redirigé vers la page d’accueil.</p>
 </details>
 
-# 6. Organisation commandes
+
+# 3. Organisation commandes
 > En tant que staff du restaurant, 
 <br>je souhaite récolter certaines informations des commandes sur une page dédiée 
 > <br>afin d’en faciliter l’organisation.
@@ -156,7 +91,7 @@
 </details>
 
 
-# 7. Mail état commande
+# 4. Mail état commande
 > En tant que client du restaurant, 
 <br>je voudrais recevoir un mail 
 > <br>afin de savoir l’état de ma commande.
@@ -181,8 +116,7 @@
 </details>
 
 
-
-# 8. Informations du restaurant
+# 5. Informations du restaurant
 > En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “informations” 
 > <br>afin d’avoir des informations sur le restaurant.
@@ -203,27 +137,67 @@
         la base de données.</p>
 </details>
 
-# 9. Accueil
+
+# 6. Compte personnel 
+> En tant que client du restaurant, 
+<br>je souhaite avoir un compte personnel 
+> <br>afin de pouvoir passer des commandes.
+
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        Page contenant un formulaire pour l’inscription avec les infos suivantes :
+                nom (require)
+                prénom (require)
+                adresse complète (commune en évidence) (require)
+                date de naissance (require)
+                numéro de téléphone (require)
+                adresse mail (require)
+                sexe (require)
+                mot de passe (require)
+                CAPTCHA (require)
+                cocher s’abonner à la newsletter 
+                cocher politiques de confidentialité (require)
+        Page pour la connexion avec les informations suivantes requises :
+                adresse mail comme username
+                mot de passe
+
+        Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière 
+        contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+<p><h3>Critères d’acceptation : </h3> 
+        Lors de l’inscription de l’utilisateur, toutes les données s’enregistrent dans la base de données.
+        Si l’adresse mail est déjà utilisée, l’utilisateur reçoit un message d’erreur précisant que l’adresse 
+        mail est déjà attribuée.
+        Lors de la connexion de l’utilisateur, celui-ci est renvoyé sur la page d’accueil, avec une bannière 
+        l’accueillant durant quelques secondes. À condition que le mail et le mot de passe correspondent à une 
+        entité de la base de données. Dans le cas contraire, un message d’erreur s’affiche.</p>
+</details>
+
+
+# 7. Accueil
 > En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “accueil” 
 > <br>afin d’avoir une idée principale du restaurant.
 
-# 10. Modification des informations
+
+# 8. Modification des informations
 > En tant que patron du restaurant, 
 <br>je souhaite pouvoir modifier des informations sur le site 
 > <br>afin qu’il reste d’actualité.
  
-# 11. Statistiques
+
+# 9. Statistiques
 > En tant que patron du restaurant, 
 <br>je voudrais collecter sur une page précise des statistiques à propos de mes clients 
 > <br>afin d’adapter au mieux mes services.
 
-# 12. Compteur visiteurs
+
+# 10. Compteur visiteurs
 > En tant que patron du restaurant, 
 <br>je souhaite avoir un compteur de visiteurs sur la même page que les statistiques 
 > <br>afin de surveiller l’activité de mon site.
 
-# 13. Newsletters
+# 11. Newsletters
 > En tant que patron du restaurant, 
 <br>je voudrais pouvoir envoyer des newsletters à mes clients 
 > <br>afin de les informer des nouveautés. 
@@ -232,12 +206,14 @@
 <br>je voudrais pouvoir recevoir des newsletters 
 > <br>afin de rester informé des nouveautés.
  
-# 14. Historique des commandes
+
+# 12. Historique des commandes
 > En tant que patron du restaurant, 
 <br>je souhaite avoir une page reprenant l’historique de toutes les commandes 
 > <br>afin de garder des traces.
  
-# 15. Page comptes clients
+
+# 13. Page comptes clients
 > En tant que patron du restaurateur, 
 <br>je souhaite avoir une page reprenant tous les comptes clients 
 > <br>afin de pouvoir gérer la communauté.
