@@ -28,13 +28,13 @@ panier” pour finaliser sa commande.</p>
 
 <p><h3>Critères d’acceptation : </h3> 
 
-        Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient 
-        les informations à jour de chaque produit.
-        Lors d’un clic sur un item choisi, la quantité d’objet doit s’incrémenter correctement et le prix 
-        doit s’y ajuster en fonction.
-        Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les 
-        items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” 
-        ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.</p>
+* Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient 
+les informations à jour de chaque produit.
+* Lors d’un clic sur un item choisi, la quantité d’objet doit s’incrémenter correctement et le prix 
+doit s’y ajuster en fonction.
+* Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les 
+items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” 
+ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.</p>
 </details>
 
 
@@ -46,7 +46,7 @@ panier” pour finaliser sa commande.</p>
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
-        Page reprenant le panier de commandes du client. Cette page permet au client :
+* Page reprenant le panier de commandes du client. Cette page permet au client :
                 - de voir les plats qu’il a commandé, 
                 - d’en modifier la quantité, 
                 - d’en supprimer, 
@@ -59,8 +59,8 @@ panier” pour finaliser sa commande.</p>
                 - de cliquer sur “Annuler” s’il ne désire plus commander.
                 - de choisir le moyen de paiement (liquide ou par carte)
 
-        Le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu 
-        pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+* Le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu 
+pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
 <p><h3>Critères d’acceptation : </h3> 
        Une fois que le client valide sa commande, cette dernière est envoyée sur la page du staff afin 
         qu’il puisse la confirmer. Le client recevra un mail de confirmation de commande. Les données sont 
