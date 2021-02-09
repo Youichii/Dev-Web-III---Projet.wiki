@@ -8,7 +8,7 @@ En tant que patron du restaurant,
 <details>
   <summary>Détails de la user story</summary>
 <p><label for="usr1"><h3>Description : </h3></label>
-        <textarea name="usr1" id="usr1">
+        <textarea name="usr1" id="usr1" name="test">
         Le client doit pouvoir accéder facilement au site web de “Chick ‘N’ Fish” lors d’une recherche sur le web. 
         Le site doit être agréable à regarder et facile à utiliser afin de permettre d’attirer et d’augmenter la 
         clientèle.</textarea></p>
