@@ -9,22 +9,24 @@
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3> 
 
-        * La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse 
-        toujours avoir accès à la carte même en offline.
-        *Elle contiendra également 5 listes déroulantes pour chaque sections ;
+        <ul>
+        <li>La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse 
+        toujours avoir accès à la carte même en offline.</li>
+        <li>Elle contiendra également 5 listes déroulantes pour chaque sections ;
 		-Menu : qui regroupe tous les différents menus proposés
         	-Poulet : tous les plats à base de poulet
         	-Poisson : tous les plats à base de poisson
         	-Boisson : toutes les boissons disponibles
-        	-Sauce : toutes les sauces disponibles
-        * Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur 
-        puisse choisir les produits qu’il décide de commander.
-        A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours 
-        avec juste le nombre d'articles et le prix.
-        Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
-        pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
-        Lorsque l’utilisateur est satisfait de sa commande, il pourra cliquer sur le bouton “aller au 
-        panier” pour finaliser sa commande.</p>
+        	-Sauce : toutes les sauces disponibles</li>
+        <li>Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur 
+        puisse choisir les produits qu’il décide de commander.</li>
+        <li>A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours 
+        avec juste le nombre d'articles et le prix.</li>
+        <li>Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu 
+        pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</li>
+        <li>Lorsque l’utilisateur est satisfait de sa commande, il pourra cliquer sur le bouton “aller au 
+        panier” pour finaliser sa commande.</li>
+        </ul></p>
 <p><h3>Critères d’acceptation : </h3> 
 
         Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient 
