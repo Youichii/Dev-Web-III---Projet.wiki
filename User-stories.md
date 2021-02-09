@@ -1,6 +1,6 @@
 # 1. Visibilité restaurant 
 En tant que patron du restaurant, 
-\nje voudrais avoir un site web 
+<\n>je voudrais avoir un site web 
 \nafin d’augmenter la visibilité du restaurant.
 
 	- Description : 
