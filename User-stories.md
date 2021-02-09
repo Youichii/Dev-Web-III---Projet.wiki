@@ -3,13 +3,13 @@ En tant que patron du restaurant,
 <br>je voudrais avoir un site web 
 <br>afin d’augmenter la visibilité du restaurant.
 
-	* Description : 
+	<p>Description : 
         Le client doit pouvoir accéder facilement au site web de “Chick ‘N’ Fish” lors d’une recherche sur le web. 
-        Le site doit être agréable à regarder et facile à utiliser afin de permettre d’attirer et d’augmenter la clientèle.
+        Le site doit être agréable à regarder et facile à utiliser afin de permettre d’attirer et d’augmenter la clientèle.<\p>
 
-	* Critères d’acceptation : 
+	<p>Critères d’acceptation : 
         Lors d’une recherche web avec certains mot-clés (chick, fish, lln, restaurant,..), le site doit être facilement 
-        accessible par le client.
+        accessible par le client.<\p>
 
 
 # 2. Commandes via le site
