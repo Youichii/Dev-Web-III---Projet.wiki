@@ -1,3 +1,4 @@
+<html>
 # 1. Visibilité restaurant 
 En tant que patron du restaurant, 
 <br>je voudrais avoir un site web 
@@ -215,3 +216,4 @@ En tant que patron du restaurateur,
 <br>je souhaite avoir une page reprenant tous les comptes clients 
 <br>afin de pouvoir gérer la communauté.
 
+</html>
