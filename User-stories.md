@@ -18,9 +18,9 @@
 
 
 # 2. Commandes en ligne
-En tant que patron du restaurant, 
+> En tant que patron du restaurant, 
 <br>je voudrais avoir un site web 
-<br>afin de permettre à mes clients de passer des commandes.
+> <br>afin de permettre à mes clients de passer des commandes.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -33,9 +33,9 @@ En tant que patron du restaurant,
 
 
 # 3. Compte personnel 
-En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je souhaite avoir un compte personnel 
-<br>afin de pouvoir passer des commandes.
+> <br>afin de pouvoir passer des commandes.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -68,9 +68,9 @@ En tant que client du restaurant,
 </details>
 
 # 4. Carte du restaurant
-En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “carte du restaurant” 
-<br>afin de savoir ce que propose le restaurant.
+> <br>afin de savoir ce que propose le restaurant.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -105,9 +105,9 @@ En tant que client du restaurant,
 </details>
 
 # 5. Panier de commandes
-<br>En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “panier” 
-<br>afin de pouvoir passer commande en ligne.
+> <br>afin de pouvoir passer commande en ligne.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -136,9 +136,9 @@ En tant que client du restaurant,
 </details>
 
 # 6. Organisation commandes
-<br>En tant que staff du restaurant, 
+> En tant que staff du restaurant, 
 <br>je souhaite récolter certaines informations des commandes sur une page dédiée 
-<br>afin d’en faciliter l’organisation.
+> <br>afin d’en faciliter l’organisation.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -157,9 +157,9 @@ En tant que client du restaurant,
 
 
 # 7. Mail état commande
-En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je voudrais recevoir un mail 
-<br>afin de savoir l’état de ma commande.
+> <br>afin de savoir l’état de ma commande.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -183,9 +183,9 @@ En tant que client du restaurant,
 
 
 # 8. Informations du restaurant
-En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “informations” 
-<br>afin d’avoir des informations sur le restaurant.
+> <br>afin d’avoir des informations sur le restaurant.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -204,42 +204,42 @@ En tant que client du restaurant,
 </details>
 
 # 9. Accueil
-En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “accueil” 
-<br>afin d’avoir une idée principale du restaurant.
+> <br>afin d’avoir une idée principale du restaurant.
 
 # 10. Modification des informations
-En tant que patron du restaurant, 
+> En tant que patron du restaurant, 
 <br>je souhaite pouvoir modifier des informations sur le site 
-<br>afin qu’il reste d’actualité.
+> <br>afin qu’il reste d’actualité.
  
 # 11. Statistiques
-En tant que patron du restaurant, 
+> En tant que patron du restaurant, 
 <br>je voudrais collecter sur une page précise des statistiques à propos de mes clients 
-<br>afin d’adapter au mieux mes services.
+> <br>afin d’adapter au mieux mes services.
 
 # 12. Compteur visiteurs
-En tant que patron du restaurant, 
+> En tant que patron du restaurant, 
 <br>je souhaite avoir un compteur de visiteurs sur la même page que les statistiques 
-<br>afin de surveiller l’activité de mon site.
+> <br>afin de surveiller l’activité de mon site.
 
 # 13. Newsletters
-En tant que patron du restaurant, 
+> En tant que patron du restaurant, 
 <br>je voudrais pouvoir envoyer des newsletters à mes clients 
-<br>afin de les informer des nouveautés. 
+> <br>afin de les informer des nouveautés. 
 /// 
-En tant que client du restaurant, 
+> En tant que client du restaurant, 
 <br>je voudrais pouvoir recevoir des newsletters 
-<br>afin de rester informé des nouveautés.
+> <br>afin de rester informé des nouveautés.
  
 # 14. Historique des commandes
-En tant que patron du restaurant, 
+> En tant que patron du restaurant, 
 <br>je souhaite avoir une page reprenant l’historique de toutes les commandes 
-<br>afin de garder des traces.
+> <br>afin de garder des traces.
  
 # 15. Page comptes clients
-En tant que patron du restaurateur, 
+> En tant que patron du restaurateur, 
 <br>je souhaite avoir une page reprenant tous les comptes clients 
-<br>afin de pouvoir gérer la communauté.
+> <br>afin de pouvoir gérer la communauté.
 
 </html>
