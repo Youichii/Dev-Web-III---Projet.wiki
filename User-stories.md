@@ -21,19 +21,25 @@ En tant que patron du restaurant,
 <br>je voudrais avoir un site web 
 <br>afin de permettre à mes clients de passer des commandes.
 
-	Description :
-	Le client doit pouvoir passer des commandes en ligne.
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        Le client doit pouvoir passer des commandes en ligne.</p>
+<p><h3>Critères d’acceptation : </h3> 
+        Lorsque la commande a été émise, on peut alors retrouver ces informations dans la base de données. La commande s’affichera également dans une 
+        page dédiée afin de pouvoir la gérer.</p>
+</details>
 
-	Critères d’acceptation :
-Lorsque la commande a été émise, on peut alors retrouver ces informations dans la base de données. La commande s’affichera également dans une page dédiée afin de pouvoir la gérer.
 
 # 3. Compte personnel 
 En tant que client du restaurant, 
 <br>je souhaite avoir un compte personnel 
 <br>afin de pouvoir passer des commandes.
 
-	Description :
-Page contenant un formulaire pour l’inscription avec les infos suivantes :
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        Page contenant un formulaire pour l’inscription avec les infos suivantes :
 nom (require)
 prénom (require)
 adresse complète (commune en évidence) (require)
@@ -48,22 +54,23 @@ cocher politiques de confidentialité (require)
 Page pour la connexion avec les informations suivantes requises :
 adresse mail comme username
 mot de passe
-Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
 
-Critère de réussite :
-Lors de l’inscription de l’utilisateur, toutes les données s’enregistrent dans la base de données.
+Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+<p><h3>Critères d’acceptation : </h3> 
+        Lors de l’inscription de l’utilisateur, toutes les données s’enregistrent dans la base de données.
 Si l’adresse mail est déjà utilisée, l’utilisateur reçoit un message d’erreur précisant que l’adresse mail est déjà attribuée.
-Lors de la connexion de l’utilisateur, celui-ci est renvoyé sur la page d’accueil, avec une bannière l’accueillant durant quelques secondes. À condition que le mail et le mot de passe correspondent à une entité de la base de données. Dans le cas contraire, un message d’erreur s’affiche.
-
+Lors de la connexion de l’utilisateur, celui-ci est renvoyé sur la page d’accueil, avec une bannière l’accueillant durant quelques secondes. À condition que le mail et le mot de passe correspondent à une entité de la base de données. Dans le cas contraire, un message d’erreur s’affiche.</p>
+</details>
 
 # 4. Carte du restaurant
 En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “carte du restaurant” 
 <br>afin de savoir ce que propose le restaurant.
 
-
-	Description:
--La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse toujours avoir accès à la carte même en offline.
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        -La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse toujours avoir accès à la carte même en offline.
 -Elle contiendra également 5 listes déroulantes pour chaque sections ;
 	-Menu : qui regroupe tous les différents menus proposés
 -Poulet : tous les plats à base de poulet
@@ -74,22 +81,24 @@ En tant que client du restaurant,
 -Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur puisse choisir les produits qu’il décide de commander.
 -A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours avec juste le nombre d'articles et le prix.
 -Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
--Lorsque l’utilisateur est satisfait de sa commande, il pourra cliquer sur le bouton “aller au panier” pour finaliser sa commande.
-
-Critères de réussite :
-Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient les informations à jour de chaque produit.
+-Lorsque l’utilisateur est satisfait de sa commande, il pourra cliquer sur le bouton “aller au panier” pour finaliser sa commande.</p>
+<p><h3>Critères d’acceptation : </h3> 
+        Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient les informations à jour de chaque produit.
 
 Lors d’un clic sur un item choisi, la quantité d’objet doit s’incrémenter correctement et le prix doit s’y ajuster en fonction.
 
-Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.
+Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.</p>
+</details>
 
 # 5. Panier de commandes
 <br>En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “panier” 
 <br>afin de pouvoir passer commande en ligne.
 
-Description
-Page reprenant le panier de commandes du client. Cette page permet au client :
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        Page reprenant le panier de commandes du client. Cette page permet au client :
 - de voir les plats qu’il a commandé, 
 - d’en modifier la quantité, 
 - d’en supprimer, 
@@ -102,43 +111,30 @@ Page reprenant le panier de commandes du client. Cette page permet au client :
 - de cliquer sur “Annuler” s’il ne désire plus commander.
 - de choisir le moyen de paiement (liquide ou par carte)
 
-Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
+Pour ces deux pages, le pied de page contient mention légale + facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+<p><h3>Critères d’acceptation : </h3> 
+       Une fois que le client valide sa commande, cette dernière est envoyée sur la page du staff afin qu’il puisse la confirmer. Le client recevra un mail de confirmation de commande. Les données sont envoyées dans la base de données, le client est ensuite renvoyé sur la page d’accueil.
 
-
-Critère de réussite
-Une fois que le client valide sa commande, cette dernière est envoyée sur la page du staff afin qu’il puisse la confirmer. Le client recevra un mail de confirmation de commande. Les données sont envoyées dans la base de données, le client est ensuite renvoyé sur la page d’accueil.
-
-	En appuyant sur le bouton “Annuler”, le client sera redirigé vers la page d’accueil.
-
-
+	En appuyant sur le bouton “Annuler”, le client sera redirigé vers la page d’accueil.</p>
+</details>
 
 # 6. Organisation commandes
 <br>En tant que staff du restaurant, 
 <br>je souhaite récolter certaines informations des commandes sur une page dédiée 
 <br>afin d’en faciliter l’organisation.
 
-
-
-Description :
-
-La page est composée de containers où passent successivement les commandes selon leurs état d’avancement : 
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        La page est composée de containers où passent successivement les commandes selon leurs état d’avancement : 
 Container des commandes à faire (commande passée)
 Container des commandes en préparation (commande en cuisine) 
-Container des commandes en livraison (commande à livrer) 
+Container des commandes en livraison (commande à livrer) </p>
+<p><h3>Critères d’acceptation : </h3> 
+        Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, puis via l’intervention du staff qu’elle passe dans les deux autres containers (En préparation  et en Livraison) et finalement qu’après la livraison, elle parte dans l’historique. 
+Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.</p>
+</details>
 
-Une commande passe d’une étape à l’autre via un bouton
-Après avoir été livré une commande part directement dans l'historique des commandes. 
-Chaque commande est toujours accompagné des informations nécessaires à la livraison à savoir : 
-Nom
-Commande 
-Heure 
-Adresse 
-Contact 
-Pour ces deux pages, le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
-
-Critère de réussite :
-Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, puis via l’intervention du staff qu’elle passe dans les deux autres containers (En préparation  et en Livraison) et finalement qu’après la livraison, elle parte dans l’historique. 
-Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.
 
 # 7. Mail état commande
 En tant que client du restaurant, 
@@ -162,19 +158,20 @@ Types de commande :
 En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “informations” 
 <br>afin d’avoir des informations sur le restaurant.
-	Description :
-		Cette page reprend les informations suivantes :
+
+<details>
+  <summary>Détails de la user story</summary>
+<p><h3>Description : </h3> 
+        Cette page reprend les informations suivantes :
 numéro de téléphone du restaurant
 adresse du restaurant + vue sur google maps
 heures d’ouverture
 une photo de la façade du restaurant
 
-Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.
-
-
-	Critères de réussite :
-Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans la base de données.
-
+Le pied de page contient mention légale +  facebook + instagram, et la bannière contient un menu pour aller à l’accueil, aux informations, à la carte, au panier, et au sign in / sign up.</p>
+<p><h3>Critères d’acceptation : </h3> 
+        Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans la base de données.</p>
+</details>
 
 # 9. Accueil
 En tant que client du restaurant, 
