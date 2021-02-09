@@ -12,11 +12,11 @@
 * La page contiendra un menu téléchargeable du restaurant au format pdf afin que le client puisse 
 toujours avoir accès à la carte même en offline.
 * Elle contiendra également 5 listes déroulantes pour chaque sections ;
-	-Menu : qui regroupe tous les différents menus proposés
-	-Poulet : tous les plats à base de poulet
-	-Poisson : tous les plats à base de poisson
-	-Boisson : toutes les boissons disponibles
-	-Sauce : toutes les sauces disponibles
+1. 	-Menu : qui regroupe tous les différents menus proposés
+2. 	-Poulet : tous les plats à base de poulet
+3. 	-Poisson : tous les plats à base de poisson
+4. 	-Boisson : toutes les boissons disponibles
+5. 	-Sauce : toutes les sauces disponibles
 * Dans chaque liste déroulantes, chaque élément possèdera une icône cliquable pour que l’utilisateur 
 puisse choisir les produits qu’il décide de commander.
 * A la droite de la page, l’utilisateur pourra voir un petit récapitulatif de sa commande en cours 
