@@ -4,7 +4,7 @@
 En tant que patron du restaurant, 
 <br>je voudrais avoir un site web 
 <br>afin d’augmenter la visibilité du restaurant.
-
+> gdg
 <details>
   <summary>Détails de la user story</summary>
 <p><h3>Description : </h3>
