@@ -14,8 +14,8 @@ En tant que patron du restaurant,
 
 # 2. Commandes via le site
 En tant que patron du restaurant, 
-je voudrais avoir un site web 
-afin de permettre à mes clients de passer des commandes.
+<br>je voudrais avoir un site web 
+<br>afin de permettre à mes clients de passer des commandes.
 	Description :
 	Le client doit pouvoir passer des commandes en ligne.
 
@@ -24,8 +24,8 @@ Lorsque la commande a été émise, on peut alors retrouver ces informations dan
 
 # 3. Compte personnel 
 En tant que client du restaurant, 
-je souhaite avoir un compte personnel 
-afin de pouvoir passer des commandes.
+<br>je souhaite avoir un compte personnel 
+<br>afin de pouvoir passer des commandes.
 
 	Description :
 Page contenant un formulaire pour l’inscription avec les infos suivantes :
@@ -53,8 +53,8 @@ Lors de la connexion de l’utilisateur, celui-ci est renvoyé sur la page d’a
 
 # 4. Carte du restaurant
 En tant que client du restaurant, 
-je voudrais pouvoir avoir accès à l’onglet “carte du restaurant” 
-afin de savoir ce que propose le restaurant.
+<br>je voudrais pouvoir avoir accès à l’onglet “carte du restaurant” 
+<br>afin de savoir ce que propose le restaurant.
 
 
 	Description:
@@ -79,9 +79,9 @@ Lors d’un clic sur un item choisi, la quantité d’objet doit s’incrémente
 Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.
 
 # 5. Panier de commandes
-En tant que client du restaurant, 
-je voudrais pouvoir avoir accès à l’onglet “panier” 
-afin de pouvoir passer commande en ligne.
+<br>En tant que client du restaurant, 
+<br>je voudrais pouvoir avoir accès à l’onglet “panier” 
+<br>afin de pouvoir passer commande en ligne.
 
 Description
 Page reprenant le panier de commandes du client. Cette page permet au client :
@@ -108,9 +108,9 @@ Une fois que le client valide sa commande, cette dernière est envoyée sur la p
 
 
 # 6. Organisation commandes
-En tant que staff du restaurant, 
-je souhaite récolter certaines informations des commandes sur une page dédiée 
-afin d’en faciliter l’organisation.
+<br>En tant que staff du restaurant, 
+<br>je souhaite récolter certaines informations des commandes sur une page dédiée 
+<br>afin d’en faciliter l’organisation.
 
 
 
@@ -137,8 +137,8 @@ Toutes ces données sont placées dans le tableau adéquat dans la base de donn�
 
 # 7. Mail état commande
 En tant que client du restaurant, 
-je voudrais recevoir un mail 
-afin de savoir l’état de ma commande.
+<br>je voudrais recevoir un mail 
+<br>afin de savoir l’état de ma commande.
 	Description :
 Lorsque la commande a été passée, le client reçoit un mail de confirmation reprenant les informations générales de la commande (prix total + moyen de payement , heure de livraison, aliments choisis, adresse précisée) et un message précisant que la commande est en cours.
 Lorsque la commande est prête, le client reçoit un mail reprenant les informations générales de la commande (prix total + moyen de paiement, heure de livraison, aliments choisis, adresse précisée) et un message précisant que la commande est prête.
@@ -154,7 +154,9 @@ Types de commande :
 
 
 # 8. Informations du restaurant
-En tant que client du restaurant, je voudrais pouvoir avoir accès à l’onglet “informations” afin d’avoir des informations sur le restaurant.
+En tant que client du restaurant, 
+<br>je voudrais pouvoir avoir accès à l’onglet “informations” 
+<br>afin d’avoir des informations sur le restaurant.
 	Description :
 		Cette page reprend les informations suivantes :
 numéro de téléphone du restaurant
@@ -170,26 +172,44 @@ Lorsque ces données s’affichent correctement sur la page et qu’on peut éga
 
 
 # 9. Accueil
-En tant que client du restaurant, je voudrais pouvoir avoir accès à l’onglet “accueil” afin d’avoir une idée principale du restaurant.
+En tant que client du restaurant, 
+<br>je voudrais pouvoir avoir accès à l’onglet “accueil” 
+<br>afin d’avoir une idée principale du restaurant.
 
 
 # 10. Modification des informations
-En tant que patron du restaurant, je souhaite pouvoir modifier des informations sur le site afin qu’il reste d’actualité.
+En tant que patron du restaurant, 
+<br>je souhaite pouvoir modifier des informations sur le site 
+<br>afin qu’il reste d’actualité.
  
 # 11. Statistiques
-En tant que patron du restaurant, je voudrais collecter sur une page précise des statistiques à propos de mes clients afin d’adapter au mieux mes services.
+En tant que patron du restaurant, 
+<br>je voudrais collecter sur une page précise des statistiques à propos de mes clients 
+<br>afin d’adapter au mieux mes services.
 
 # 12. Compteur visiteurs
-En tant que patron du restaurant, je souhaite avoir un compteur de visiteurs sur la même page que les statistiques afin de surveiller l’activité de mon site.
+En tant que patron du restaurant, 
+<br>je souhaite avoir un compteur de visiteurs sur la même page que les statistiques 
+<br>afin de surveiller l’activité de mon site.
 
 
 # 13. Newsletters
-En tant que patron du restaurant, je voudrais pouvoir envoyer des newsletters à mes clients afin de les informer des nouveautés. /// En tant que client du restaurant, je voudrais pouvoir recevoir des newsletters afin de rester informé des nouveautés.
+En tant que patron du restaurant, 
+<br>je voudrais pouvoir envoyer des newsletters à mes clients 
+<br>afin de les informer des nouveautés. 
+/// 
+En tant que client du restaurant, 
+<br>je voudrais pouvoir recevoir des newsletters 
+<br>afin de rester informé des nouveautés.
  
 # 14. Historique des commandes
-En tant que patron du restaurant, je souhaite avoir une page reprenant l’historique de toutes les commandes afin de garder des traces.
+En tant que patron du restaurant, 
+<br>je souhaite avoir une page reprenant l’historique de toutes les commandes 
+<br>afin de garder des traces.
 
  
 # 15. Page comptes clients
-En tant que patron du restaurateur, je souhaite avoir une page reprenant tous les comptes clients afin de pouvoir gérer la communauté.
+En tant que patron du restaurateur, 
+<br>je souhaite avoir une page reprenant tous les comptes clients 
+<br>afin de pouvoir gérer la communauté.
 
