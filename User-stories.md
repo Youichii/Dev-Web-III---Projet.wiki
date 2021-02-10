@@ -31,12 +31,12 @@ panier” pour finaliser sa commande.</p>
 > * En tant que client du restaurant,
 <br> je m’attends à ce que quand je sélectionne un produit,
 >le compteur s’incrémente dans le menu ainsi que dans le panier. 
-<br>
-> * En tant que client, 
+
+> * En tant que client du restaurant,
 <br> je m’attends à ce que quand j’ouvre le menu, 
 >les informations soient à jour.
-<br>
-> * En tant que client,
+
+> * En tant que client du restaurant,
 <br> je m’attends à ce que tant que je n’ai pas Annulé ou Envoyé ma commande, >elle soit sauvegardée dans mon panier.
 
 </details>
