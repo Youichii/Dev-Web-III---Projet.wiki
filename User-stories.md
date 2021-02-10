@@ -73,11 +73,11 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 > * En tant que client du restaurant, 
 <br> je m’attends à ce que lorsque je valide ma commande, 
->je reçoive un mail de confirmation. 
+> <br>je reçoive un mail de confirmation. 
 
 > * En tant que client du restaurant,
 <br> je m’attends à ce que lorsque j’ai validé ou annulé ma commande, 
->je sois redirigé vers la page d'accueil.
+><br>je sois redirigé vers la page d'accueil.
 
 
 </details>
@@ -99,11 +99,20 @@ d’avancement :
  	3. Container des commandes en livraison (commande à livrer) </p>
 
 <p><h3>Critères d’acceptation : </h3> 
+> *En tant que staff du restaurant, 
+<br>je m'attends à ce que lorsque qu'une commande est passée par un client,
+><br> elle arrive directement dans le container à faire.
+ 
+> *En tant que staff du restaurant, 
+<br>je m’attends à ce que lorsque je j’appuie sur un bouton ‘done’, 
+><br>les commandes passent du container ‘à faire’ à ‘en préparation’ et de ‘en préparation’ à ‘en livraison’. 
 
-* Lorsqu'une commande arrive dans le container “A faire” après que la commande ait été passé, 
-puis via l’intervention du staff qu’elle passe dans les deux autres containers (En préparation  
-et en Livraison) et finalement qu’après la livraison, elle parte dans l’historique. 
-* Toutes ces données sont placées dans le tableau adéquat dans la base de données selon leur état.</p>
+> *En tant que staff du restaurant, 
+<br> je m’attends à ce que quand j’appuie sur le bouton ‘done’, 
+><br>les commandes passent du container ‘en préparation’ à l’historique.
+
+
+
 </details>
 
 
@@ -131,7 +140,10 @@ et un message précisant que la commande est prête.
 
 <p><h3>Critères d’acceptation : </h3> 
 
-* Lorsque le mail a été envoyé à l’adresse adéquate.</p>
+> *En tant que client du restaurant, 
+<br>je m’attends à ce que quand ma commande est prête à être retirée/livrée,
+><br>je reçoive un mail me l'indiquant. 
+
 </details>
 
 
@@ -155,8 +167,9 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 <p><h3>Critères d’acceptation : </h3> 
 
-* Lorsque ces données s’affichent correctement sur la page et qu’on peut également les retrouver dans 
-la base de données.</p>
+> * En tant que client du restaurant, 
+<br> je m’attends à ce que lorsque je clique sur l’onglet ‘info’, 
+><br>j’obtienne les informations tel que le numéro de téléphone, l’itinéraire, les horaires d’ouvertures, ainsi que le rayon de livraison. 
 </details>
 
 
