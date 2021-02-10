@@ -28,13 +28,10 @@ panier” pour finaliser sa commande.</p>
 
 <p><h3>Critères d’acceptation : </h3> 
 
-* Chaque produit doit afficher ses caractéristiques réelles grâce à la base de données qui contient 
-les informations à jour de chaque produit.
-* Lors d’un clic sur un item choisi, la quantité d’objet doit s’incrémenter correctement et le prix 
-doit s’y ajuster en fonction.
-* Lorsque l’utilisateur veut finaliser sa commande et qu’il clique sur le bouton “aller au panier”, les 
-items sont envoyés dans la base de données et l’utilisateur est correctement redirigé vers la page “panier” 
-ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données la DB.</p>
+> En tant que client du restaurant,
+<br> je m’attends à ce que quand je sélectionne un produit,
+>le compteur s’incrémente dans le menu ainsi que dans le panier. 
+
 </details>
 
 
@@ -42,6 +39,7 @@ ou il retrouvera tous ses produits sélectionnés auparavant grâce aux données
 > En tant que client du restaurant, 
 <br>je voudrais pouvoir avoir accès à l’onglet “panier” 
 > <br>afin de pouvoir passer commande en ligne.
+
 
 <details>
   <summary>Détails de la user story</summary>
