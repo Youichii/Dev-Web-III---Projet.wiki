@@ -2,8 +2,8 @@
 
 # 1. Carte du restaurant
 > En tant que client du restaurant, 
-<br>je voudrais pouvoir avoir accès à l’onglet “carte du restaurant” 
-> <br>afin de savoir ce que propose le restaurant.
+<br>je voudrais pouvoir voir le menu du restaurant
+> <br>afin de savoir ce que je peux manger.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -43,10 +43,10 @@ panier” pour finaliser sa commande.</p>
 </details>
 
 
-# 2. Panier de commandes
+# 2. Commandes en ligne
 > En tant que client du restaurant, 
-<br>je voudrais pouvoir avoir accès à l’onglet “panier” 
-> <br>afin de pouvoir passer commande en ligne.
+<br>je voudrais pouvoir passer commande en ligne
+> <br>afin de pouvoir lancer la préparation de ma commande.
 
 
 <details>
@@ -84,8 +84,8 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 # 3. Organisation commandes
 > En tant que staff du restaurant, 
-<br>je souhaite récolter certaines informations des commandes sur une page dédiée 
-> <br>afin d’en faciliter l’organisation.
+<br>je souhaite récolter les informations telles que les coordonnées clients et le récapitulatif de la commande 
+> <br>afin de faciliter la préparation et livraison des commandes.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -116,8 +116,8 @@ d’avancement :
 
 # 4. Mail état commande
 > En tant que client du restaurant, 
-<br>je voudrais recevoir un mail 
-> <br>afin de savoir l’état de ma commande.
+<br>je voudrais être averti de l'état d'avancement de ma commande 
+> <br>afin de pouvoir m'organiser.
 
 <details>
   <summary>Détails de la user story</summary>
@@ -147,8 +147,8 @@ et un message précisant que la commande est prête.
 
 # 5. Informations du restaurant
 > En tant que client du restaurant, 
-<br>je voudrais pouvoir avoir accès à l’onglet “informations” 
-> <br>afin d’avoir des informations sur le restaurant.
+<br>je voudrais pouvoir avoir des informations telles que l'emplacement du restaurant et ses horaires ainsi qu'un contact
+> <br>afin de pouvoir les joindre durant les heures d'ouverture
 
 <details>
   <summary>Détails de la user story</summary>
@@ -174,30 +174,30 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 # 6. Compte personnel 
 > En tant que client du restaurant, 
 <br>je souhaite avoir un compte personnel 
-> <br>afin de pouvoir passer des commandes.
+> <br>afin de garder mes données en mémoire.
 
 
 # 7. Accueil
 > En tant que client du restaurant, 
-<br>je voudrais pouvoir avoir accès à l’onglet “accueil” 
-> <br>afin d’avoir une idée principale du restaurant.
+<br>je voudrais savoir ce que le restaurant peut me proposer
+> <br>afin de savoir si j'ai envie d'y passer commande.
 
 
 # 8. Modification des informations
 > En tant que patron du restaurant, 
-<br>je souhaite pouvoir modifier des informations sur le site 
+<br>je souhaite pouvoir modifier des informations telles que les menus et horaire sur le site 
 > <br>afin qu’il reste d’actualité.
  
 
 # 9. Statistiques
 > En tant que patron du restaurant, 
-<br>je voudrais collecter sur une page précise des statistiques à propos de mes clients 
+<br>je voudrais collecter des statistiques à propos de mes clients 
 > <br>afin d’adapter au mieux mes services.
 
 
 # 10. Compteur visiteurs
 > En tant que patron du restaurant, 
-<br>je souhaite avoir un compteur de visiteurs sur la même page que les statistiques 
+<br>je souhaite avoir un compteur de visiteurs
 > <br>afin de surveiller l’activité de mon site.
 
 # 11. Newsletters
@@ -212,13 +212,13 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 # 12. Historique des commandes
 > En tant que patron du restaurant, 
-<br>je souhaite avoir une page reprenant l’historique de toutes les commandes 
+<br>je souhaite avoir un historique de toutes les commandes 
 > <br>afin de garder des traces.
  
 
 # 13. Page comptes clients
-> En tant que patron du restaurateur, 
-<br>je souhaite avoir une page reprenant tous les comptes clients 
+> En tant que patron du restaurant, 
+<br>je souhaite pouvoir retrouver tous les comptes clients 
 > <br>afin de pouvoir gérer la communauté.
 
 </html>
