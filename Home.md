@@ -1,1 +1,1 @@
-Ce projet est réalisé dans le cadre du cours de programmation de 2ème année, dans le bachelier en Technologie de l'Informatique à l'EPHEC - Louvain-la-Neuve. Ce dernier est réalisé par 4 élèves, et encadré par 1 prof.
+Ce projet est réalisé dans le cadre du cours de programmation de 2ème année, dans le bachelier en Technologie de l'Informatique à l'EPHEC - Louvain-la-Neuve. Ce dernier est encadré par 4 élèves (Clémentine, Aurélien, Noelle et Cécile), et coaché par 1 professeur (Mme Van Den Schrieck).
