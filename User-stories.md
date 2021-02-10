@@ -70,11 +70,15 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 <p><h3>Critères d’acceptation : </h3> 
 
-* Une fois que le client valide sa commande, cette dernière est envoyée sur la page du staff afin 
-qu’il puisse la confirmer. Le client recevra un mail de confirmation de commande. Les données sont 
-envoyées dans la base de données, le client est ensuite renvoyé sur la page d’accueil.
+> * En tant que client du restaurant, 
+<br> je m’attends à ce que lorsque je valide ma commande, 
+>je reçoive un mail de confirmation. 
 
-* En appuyant sur le bouton “Annuler”, le client sera redirigé vers la page d’accueil.</p>
+> * En tant que client du restaurant,
+<br> je m’attends à ce que lorsque j’ai validé ou annulé ma commande, 
+>je sois redirigé vers la page d'accueil.
+
+
 </details>
 
 
