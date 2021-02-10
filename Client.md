@@ -6,3 +6,5 @@ Il y a travaille depuis 2017.
 
 
 # Interactions client
+
+<img src="https://github.com/Youichii/Dev-Web-III---Projet/blob/main/DocumentsWiki/InteractionClientPublic.pdf" alt="Echange client">
