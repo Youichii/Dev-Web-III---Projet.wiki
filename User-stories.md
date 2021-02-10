@@ -98,6 +98,7 @@ d’avancement :
  	3. Container des commandes en livraison (commande à livrer) </p>
 
 <p><h3>Critères d’acceptation : </h3> 
+
 > * En tant que staff du restaurant, 
 <br>je m'attends à ce que lorsque qu'une commande est passée par un client,
 ><br> elle arrive directement dans le container à faire.
