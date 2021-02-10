@@ -1,1 +1,2 @@
-Ce projet est réalisé dans le cadre du cours de programmation de 2ème année, dans le bachelier en Technologie de l'Informatique à l'EPHEC - Louvain-la-Neuve. Ce dernier est encadré par 4 élèves (Clémentine, Aurélien, Noelle et Cécile), et coaché par 1 professeur (Mme Van Den Schrieck).
+Ce projet est réalisé dans le cadre du cours de programmation de 2ème année, dans le bachelier en Technologie de l'Informatique à l'EPHEC - Louvain-la-Neuve. Ce dernier est développé par 4 élèves (Clémentine, Aurélien, Noelle et Cécile), et encadré par 1 professeur (Mme Van Den Schrieck).
+Le projet consiste en la création d'un site web répondant au besoin d'un client réel.
