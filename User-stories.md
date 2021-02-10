@@ -73,12 +73,11 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 > * En tant que client du restaurant, 
 <br> je m’attends à ce que lorsque je valide ma commande, 
-> <br>je reçoive un mail de confirmation. 
+><br>je reçoive un mail de confirmation. 
 
 > * En tant que client du restaurant,
 <br> je m’attends à ce que lorsque j’ai validé ou annulé ma commande, 
 ><br>je sois redirigé vers la page d'accueil.
-
 
 </details>
 
@@ -110,8 +109,6 @@ d’avancement :
 > * En tant que staff du restaurant, 
 <br> je m’attends à ce que quand j’appuie sur le bouton ‘done’, 
 ><br>les commandes passent du container ‘en préparation’ à l’historique.
-
-
 
 </details>
 
