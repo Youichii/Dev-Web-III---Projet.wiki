@@ -99,15 +99,15 @@ d’avancement :
  	3. Container des commandes en livraison (commande à livrer) </p>
 
 <p><h3>Critères d’acceptation : </h3> 
-> *En tant que staff du restaurant, 
+> * En tant que staff du restaurant, 
 <br>je m'attends à ce que lorsque qu'une commande est passée par un client,
 ><br> elle arrive directement dans le container à faire.
  
-> *En tant que staff du restaurant, 
+> * En tant que staff du restaurant, 
 <br>je m’attends à ce que lorsque je j’appuie sur un bouton ‘done’, 
 ><br>les commandes passent du container ‘à faire’ à ‘en préparation’ et de ‘en préparation’ à ‘en livraison’. 
 
-> *En tant que staff du restaurant, 
+> * En tant que staff du restaurant, 
 <br> je m’attends à ce que quand j’appuie sur le bouton ‘done’, 
 ><br>les commandes passent du container ‘en préparation’ à l’historique.
 
@@ -140,7 +140,7 @@ et un message précisant que la commande est prête.
 
 <p><h3>Critères d’acceptation : </h3> 
 
-> *En tant que client du restaurant, 
+> * En tant que client du restaurant, 
 <br>je m’attends à ce que quand ma commande est prête à être retirée/livrée,
 ><br>je reçoive un mail me l'indiquant. 
 
