@@ -47,8 +47,10 @@ c. Java<br>
 Multithread (bien pour les applications avec une forte consommation de ressources CPU).
 Plus indépendant que Node.js. Il peut s’exécuter sur n’importe quelle plateforme.
 Mais va nécessiter plus de lignes de code et plus de fichiers qu’avec node.js<br>
-	4) Python<br>
-	5) Ruby On rails
+
+d. Python<br>
+
+e.Ruby On rails<br>
 
 ### 4) Sources
 
