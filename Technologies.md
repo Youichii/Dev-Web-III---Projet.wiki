@@ -230,15 +230,15 @@ phpMyAdmin ne peut être utilisé qu’avec MySQL et MariaDB, les autres BDD ne 
 phpMyAdmin ne semble pas évoluer en parallèle avec la croissance technologique standard. Dans le futur, il se pourrait donc qu’il y ait des problèmes de compatibilité et/ou d’optimisation entre l’application web et le traitement des données avec phpMyAdmin, mais jusqu’à présent aucun problème n’est notable.
 > 
 
-_"2Différences :_
+### Différences
 
-_1) Copié/collé_
+> **a. Copié/collé**<br>
+La fonction de copié/collé pour des requêtes SQL n’est pas disponibles dans la console MySQL contrairement à phpMyAdmin
+>
 
-_La fonction de copié/collé pour des requêtes SQL n’est pas disponibles dans la console MySQL contrairement à phpMyAdmin_
-
-_2) Intuitivité et flexibilité_
-
-_Contrairement à la plupart, phpMyAdmin permet de faire pleins de requêtes (simples et complexes) à l’aide de la GUI sans forcément écrire soi-même du code SQL. De plus, lors de chaque requête, il affiche le code SQL associé afin de pouvoir l’enregistrer ou le partager"_
+> **b. Intuitivité et flexibilité**<br>
+Contrairement à la plupart, phpMyAdmin permet de faire pleins de requêtes (simples et complexes) à l’aide de la GUI sans forcément écrire soi-même du code SQL. De plus, lors de chaque requête, il affiche le code SQL associé afin de pouvoir l’enregistrer ou le partager.
+>
 
 ### Alternatives 
 
