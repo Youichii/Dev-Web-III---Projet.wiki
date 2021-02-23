@@ -6,7 +6,7 @@ La technologie que nous avons décidé d’utiliser pour le backend est Node.js.
 Node.js est une plateforme de développement javascript (ce n’est ni un serveur, ni un framework, mais juste le langage Javascript avec des bibliothèques permettant de réaliser des actions, comme écrire sur la sortie standard, ouvrir/fermer des connexions réseau, ou encore créer un fichier). Il permet l’exécution du Javascript côté serveur. 
 Node.js travaille avec l’engin v8 de Google, ce qui lui donne pas mal d’avantages.
 
-### 1.Avantages
+### Avantages
 
 a. Utilise Javascript<br>
 Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. 
@@ -26,7 +26,7 @@ Node.js possède un module qui permet le développement de serveurs HTTP, il est
 f. Langage identique front-end back-end <br>
 L’avantage du node.js est qu’il est en Javascript. Grâce au Javascript, nous pouvons donc développer à la fois en backend et en frontend. Cela permet aux développeurs de gagner du temps et d'utiliser des librairies communes.
  
-### 2.Inconvénients
+### Inconvénients
  
 a. Instabilité de l’API <br>
 L'un des principaux problèmes que les développeurs rencontrent lorsqu'ils travaillent sur Node.js est que l'interface de programmation d'application change à intervalles réguliers et ne reste pas stable.
@@ -35,7 +35,7 @@ Ces modifications engendrent parfois une incompatibilité avec la version préc�
 b. l’OS<br>
 Node.js possède des modules qui sont liés à l’OS, cela nécessite une adaptation pour être exécuté sur un OS différent.
 
-### 3) Alternatives
+### Alternatives
 
 a. aPHP <br>
 
@@ -52,7 +52,7 @@ d. Python<br>
 
 e.Ruby On rails<br>
 
-### 4) Sources
+### Sources
 
 * https://www.easypartner.fr/blog/5-bonnes-raisons-dutiliser-node-js/
 * https://graffersid.com/node-js-advantages-and-disadvantages/
@@ -72,7 +72,7 @@ e.Ruby On rails<br>
 
 ## Express.js 
 
-### 1. Avantage 
+### Avantages 
 
 a. Aide le développeur<br>
 Il possède de nombreux cadres qui aident au développement web et API lors de l’utilisation de node.js. Il facilite les projets en mettant à disposition un générateur de projets facile à utiliser. 
@@ -86,11 +86,11 @@ Express est un framework pour le développement de serveur, minimal et flexible 
 d. Aide au développement <br>
 Il permet la configuration de réponses aux requêtes HTTP, définit une table de routage qui est utilisée pour effectuer différentes actions basées sur la méthode HTTP et  permet de rendre dynamique les pages HTML en passant des arguments. De plus, il fournit une couche de fonctionnalités d’application Web fondamentale et une plateforme organisée pour le codage des API. 
 
-### 2. Inconvénient 
+### Inconvénients 
 
 Il n’y a pas d'inconvénients majeurs à ce framework à part le fait qu’il soit soit single threaded  et qui utiliser des callback enregistré qui peuvent être difficile à comprendre pour les développeurs ayants travaillé avec d’autres types de langages 
 
-### 3. Alternative 
+### Alternatives 
 
 a. Hapi. js<br>
 Framework qui a été conçu pour surmonter les inconvénients du de Express.JS. C’est un bon framework pour créer des services et des API, reconnu pour sa stabilité et sa fiabilité.  
@@ -98,7 +98,7 @@ Framework qui a été conçu pour surmonter les inconvénients du de Express.JS.
 b. Total.Js <br>
 Framework Js qui possède des modules qui permettent une meilleure répartition du travail dans un grand projet et a une capacité de prototypage rapide mais comme Express, il donne accès à de nombreuses bibliothèques et offre une rapidité de développement au développeur. 
  
-### 4. Source 
+### Sources 
 
 * https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
 * https://expressjs.com
@@ -111,7 +111,7 @@ Framework Js qui possède des modules qui permettent une meilleure répartition 
 
 ## React
 
-### 1)Avantages
+### Avantages
 
 a. Rapide<br>
 L’avantage majeur est sa rapidité d’utilisation. Il permet de créer rapidement des design front end en permettant la réutilisation de ses composants dans le développement de multiples interfaces utilisateur.
@@ -122,7 +122,7 @@ Il est centré sur JS, en utilisant une syntaxe spéciale appelée JSX qui perme
 c. Stable <br>
 Implémenté par l’équipe d' Instagram et de Facebook, il a gagné en fiabilité et en stabilité. Il est aussi stable grâce à la réduction du nombre d'opérations sur le DOM ce qui a une utilité lors de la gestion de grosses DB car il ne calcule que les changements à opérer et rafraîchit uniquement les parties impactées.
 
-### 2) Inconvénients
+### Inconvénients
 
 a. Incomplet<br>
 Le premier inconvénient de React est le fait que ce ne soit pas un environnement à part entière ce qui oblige le développeur à utiliser d’autres structures tels que Flux pour couvrir les couches UI. 
@@ -130,7 +130,7 @@ Le premier inconvénient de React est le fait que ce ne soit pas un environnemen
 b. Instable <br>
 Le second est qu’il est en constante évolution ce qui oblige les programmeurs à constamment s’actualiser sans pouvoir accéder à la documentation qui ne s’actualise pas aussi vite. 
 
-### 3) Alternatives
+### Alternatives
 
 a. InfernoJs <br>
 Alternative à react qui est plus rapide car elle utilise des objets interne qui en permettent l'optimisation cependant, à cause de la petite communauté, la demande l’aide est difficile. 
@@ -138,7 +138,7 @@ Alternative à react qui est plus rapide car elle utilise des objets interne qui
 b. Preact <br>
 Il se base sur React mais avec une optimisation de la légèreté et de la précision ce qui le rend plus rapide. 
 
-### 4) Sources
+### Sources
 
 * https://www.resourcifi.com/blog/learn-advantages-disadvantages-reactjs/
 * https://www.computertechreviews.com/advantages-of-using-react/
@@ -177,7 +177,7 @@ On peut facilement tester des commandes dans l’interface de phpMyAdmin
 f.Documentation<br>
 phpMyAdmin est accompagné de beaucoup de documentation trouvable sur internet (dont le site de phpMyAdmin lui-même) mais aussi avec le livre “Mastering phpMyAdmin for Effective MySQL Management”, qui reprend toute la documentation nécessaire pour développer en SQL.
 
-### 2) Inconvénient
+### Inconvénients
 
 a. Choix de base de données restreint<br>
 phpMyAdmin ne peut être utilisé qu’avec MySQL et MariaDB, les autres ne sont pas supportées.
@@ -195,7 +195,7 @@ _2) Intuitivité et flexibilité_
 
 _Contrairement à la plupart, phpMyAdmin permet de faire pleins de requêtes (simples et complexes) à l’aide de la GUI sans forcément écrire soi-même du code SQL. De plus, lors de chaque requête, il affiche le code SQL associé afin de pouvoir l’enregistrer ou le partager"_
 
-### 3) Alternatives 
+### Alternatives 
 
 a.Navicat<br>
 Outil de gestion de base de données très puissant aussi pour Win, Mac et Linux. La GUI est aussi intuitive et compatible avec MySQL et plusieurs autres.
@@ -203,7 +203,7 @@ Outil de gestion de base de données très puissant aussi pour Win, Mac et Linux
 b. MySQL Server<br>
 Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. Plutôt conçu pour les système avec beaucoup de demandes et pour le déploiement de logiciel en masse
 
-### 4) Sources 
+### Sources 
 
 * https://www.educba.com/what-is-phpmyadmin/
 * https://stackshare.io/phpmyadmin
@@ -217,7 +217,7 @@ Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. 
 
 ## Visual Studio Code 
 
-### 1) Avantages
+### Avantages
 
 a. Compatible et open source<br>
 Visual Studio Code est un éditeur de code compatible avec Windows, Mac et Linux. Comme il est open source, il est accessible à tous les développeurs débutants ou non. 
@@ -240,7 +240,7 @@ Un de ses grands atouts est qu’il y a un terminal intégré.
 g. Mis à jour<br>
 Pour finir, Visual Studio Code est très souvent mis à jour ce qui permet de l’actualiser et de le remettre à niveau.
 
-### 2) Inconvénients 
+### Inconvénients 
 
 a. Lent<br>
 Visual Studio Code reste, comparé aux autres, un peu lent au démarrage surtout si l’on souhaite ouvrir des fichiers volumineux. 
@@ -248,11 +248,11 @@ Visual Studio Code reste, comparé aux autres, un peu lent au démarrage surtout
 b. Trop d’options<br>
 Un autre désavantage est qu’il possède énormément d’options qu’on pourrait s’y perdre surtout au début. 
 
-c.Consomme<br>
+c. Consomme<br>
 Également, si vous utilisez un ordinateur portable, la batterie de ce dernier pourrait très vite se vider lorsque l’IDE est lancé. 
 
 
-### 3) Alternatives
+### Alternatives
 
 a. Atom<br>
 Atom est également un IDE open source compatible avec Windows, Mac et Linux. Il supporte également Git et nous permet d’en prendre le contrôle facilement. Cependant, Atom est considéré comme un programme lent qui peut le conduire  à arrêter de fonctionner correctement.
@@ -260,7 +260,7 @@ Atom est également un IDE open source compatible avec Windows, Mac et Linux. Il
 b. Sublim Text<br>
 C’est un autre éditeur de texte. Son plus gros souci c’est qu’il n’a pas de débogage inclus. 
 
-### 4) Sources
+### Sources
 
 * https://openclassrooms.com/fr/courses/5641796-adoptez-visual-studio-comme-environnement-de-developpement/6140251-decouvrez-les-avantages-dun-ide-complet
 * https://fr.quora.com/Que-pensent-les-d%C3%A9veloppeurs-de-Visual-Studio-Code
