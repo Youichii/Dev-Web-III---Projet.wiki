@@ -8,7 +8,7 @@ Node.js travaille avec l’engin v8 de Google, ce qui lui donne pas mal d’avan
 
 ### Avantages
 
-> a. Utilise Javascript<br>
+> **a. Utilise Javascript**<br>
 Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. 
 >
 
