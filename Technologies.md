@@ -47,24 +47,22 @@ Node.js possède des modules qui sont liés à l’OS, cela nécessite une adapt
 
 ### Alternatives
 
-> **a. aPHP**<br>
+> **a. PHP**<br>
+PHP est un langage de script à usage général qui a été conçu pour le développement web. Il travaille en synchrone, contrairement à Node.js. Il est également plus simple à utiliser car il nécessite moins de code.
+PHP est conseillé pour les applications dans lesquelles le client n’a pas une forte interaction avec le serveur, or ce n'est pas notre cas.
 > 
 
-> **b. .Net Code**<br>
-possède un écosystème bien établi est mature qui se targue de disposer d’une meilleure prise en charge des processus CPU et IDE que Node.js	
-En C++ 
+> **b. Java**<br>
+Java est multithread (bien pour les applications avec une forte consommation de ressources CPU). Il est également plus indépendant que Node.js et peut s’exécuter sur n’importe quelle plateforme.
+Mais il va nécessiter plus de lignes de code et plus de fichiers qu’avec Node.js<br>
 > 
 
-> **c. Java**<br>
-Multithread (bien pour les applications avec une forte consommation de ressources CPU).
-Plus indépendant que Node.js. Il peut s’exécuter sur n’importe quelle plateforme.
-Mais va nécessiter plus de lignes de code et plus de fichiers qu’avec node.js<br>
+> **c. Python**<br>
+Python est un langage de programmation. Il est plus lent car il à flux unique, contrairement à Node.JS, et les requêtes sont traitées plus lentement. Mais Python prend moins de temps pour résoudre les erreurs et les bugs. Python est plus adapté pour les gros projets, mais si on développe pour une petite entreprise, le Node.js est plus qualifié.
 > 
 
-> **d. Python**<br>
-> 
-
-> **e. Ruby On rails**<br>
+> **d. Ruby On rails**<br>
+L'un des principaux avantages de Ruby on Rails est qu'il est facile à apprendre. Il est rapide et simple de créer une application sur Ruby on Rails. Mais il est beaucoup plus lent que Node.js, et également moins flexible.
 > 
 
 ### Sources
@@ -91,10 +89,10 @@ Mais va nécessiter plus de lignes de code et plus de fichiers qu’avec node.js
 ### Avantages 
 
 > **a. Aide le développeur**<br>
-Il possède de nombreux cadres qui aident au développement web et API lors de l’utilisation de node.js. Il facilite les projets en mettant à disposition un générateur de projets facile à utiliser. 
+Il possède de nombreux cadres qui aident au développement web et API lors de l’utilisation de Node.js. Il facilite les projets en mettant à disposition un générateur de projets facile à utiliser. 
 > 
 
-> **b. Compatible avec plusieurs bibliothèque**<br>
+> **b. Compatible avec plusieurs bibliothèques**<br>
 Il accepte la prise en charge d’autres bibliothèques.
 > 
 
@@ -103,22 +101,22 @@ Express est un framework pour le développement de serveur, minimal et flexible 
 > 
 
 > **d. Aide au développement**<br>
-Il permet la configuration de réponses aux requêtes HTTP, définit une table de routage qui est utilisée pour effectuer différentes actions basées sur la méthode HTTP et  permet de rendre dynamique les pages HTML en passant des arguments. De plus, il fournit une couche de fonctionnalités d’application Web fondamentale et une plateforme organisée pour le codage des API. 
+Il permet la configuration de réponses aux requêtes HTTP, définit une table de routage qui est utilisée pour effectuer différentes actions basées sur la méthode HTTP et permet de rendre dynamique les pages HTML en passant des arguments. De plus, il fournit une couche de fonctionnalités d’application Web fondamentale et une plateforme organisée pour le codage des API. 
 > 
 
 ### Inconvénients 
 
-> Il n’y a pas d'inconvénients majeurs à ce framework à part le fait qu’il soit soit single threaded  et qui utiliser des callback enregistré qui peuvent être difficile à comprendre pour les développeurs ayants travaillé avec d’autres types de langages 
+> Il n’y a pas d'inconvénient majeur à ce framework, à part le fait qu’il soit soit single threaded et qui utilise des callback enregistrés qui peuvent être difficile à comprendre pour les développeurs ayants travaillé avec d’autres types de langage.
 > 
 
 ### Alternatives 
 
-> **a. Hapi. js**<br>
-Framework qui a été conçu pour surmonter les inconvénients du de Express.JS. C’est un bon framework pour créer des services et des API, reconnu pour sa stabilité et sa fiabilité. 
+> **a. Hapi.js**<br>
+Hapi.js est un framework qui a été conçu pour surmonter les inconvénients de Express.js. C’est un bon framework pour créer des services et des API, reconnu pour sa stabilité et sa fiabilité. 
 >  
 
 > **b. Total.Js**<br>
-Framework Js qui possède des modules qui permettent une meilleure répartition du travail dans un grand projet et a une capacité de prototypage rapide mais comme Express, il donne accès à de nombreuses bibliothèques et offre une rapidité de développement au développeur. 
+Total.Js est un framework JS qui possède des modules qui permettent une meilleure répartition du travail dans un grand projet et a une capacité de prototypage rapide. Mais comme Express, il donne accès à de nombreuses bibliothèques et offre une rapidité de développement au développeur. 
 > 
  
 ### Sources 
@@ -140,35 +138,35 @@ Framework Js qui possède des modules qui permettent une meilleure répartition 
 ### Avantages
 
 > **a. Rapide**<br>
-L’avantage majeur est sa rapidité d’utilisation. Il permet de créer rapidement des design front end en permettant la réutilisation de ses composants dans le développement de multiples interfaces utilisateur.
+L’avantage majeur est sa rapidité d’utilisation. Il permet de créer rapidement des design frontend en permettant la réutilisation de ses composants dans le développement de multiples interfaces utilisateur.
 > 
 
 > **b. Facile**<br>
-Il est centré sur JS, en utilisant une syntaxe spéciale appelée JSX qui permet de mélanger HTML et JavaScript.Tout en laissant le choix au développeur de toujours écrire en JavaScript simple, mais JSX est beaucoup plus facile à utiliser. Il met aussi à disposition des outils natifs qui permettent de déboguer facilement. 
+Il est centré sur JS, en utilisant une syntaxe spéciale, appelée JSX, qui permet de mélanger HTML et JavaScript, tout en laissant le choix au développeur de toujours écrire en JavaScript simple. Mais JSX est beaucoup plus facile à utiliser. React met également à disposition des outils natifs qui permettent de déboguer facilement. 
 > 
 
 > **c. Stable**<br>
-Implémenté par l’équipe d' Instagram et de Facebook, il a gagné en fiabilité et en stabilité. Il est aussi stable grâce à la réduction du nombre d'opérations sur le DOM ce qui a une utilité lors de la gestion de grosses DB car il ne calcule que les changements à opérer et rafraîchit uniquement les parties impactées.
+Implémenté par l’équipe d'Instagram et de Facebook, il a gagné en fiabilité et en stabilité. Il est aussi stable grâce à la réduction du nombre d'opérations sur le DOM, ce qui a une utilité lors de la gestion de grosses DB, car il ne calcule que les changements à opérer et rafraîchit uniquement les parties impactées.
 > 
 
 ### Inconvénients
 
 > **a. Incomplet**<br>
-Le premier inconvénient de React est le fait que ce ne soit pas un environnement à part entière ce qui oblige le développeur à utiliser d’autres structures tels que Flux pour couvrir les couches UI. 
+Le premier inconvénient de React est le fait que ce ne soit pas un environnement à part entière, ce qui oblige le développeur à utiliser d’autres structures telles que Flux pour couvrir les couches UI. 
 > 
 
 > **b. Instable**<br>
-Le second est qu’il est en constante évolution ce qui oblige les programmeurs à constamment s’actualiser sans pouvoir accéder à la documentation qui ne s’actualise pas aussi vite. 
+Le second inconcénient est qu’il est en constante évolution, ce qui oblige les programmeurs à constamment s’actualiser sans pouvoir accéder à la documentation qui ne s’actualise pas aussi rapidement. 
 > 
 
 ### Alternatives
 
 > **a. InfernoJs**<br>
-Alternative à react qui est plus rapide car elle utilise des objets interne qui en permettent l'optimisation cependant, à cause de la petite communauté, la demande l’aide est difficile.
+InfernoJs est une alternative à React, qui est plus rapide car elle utilise des objets internes qui en permettent l'optimisation. Cependant, à cause de la petite communauté, la demande d’aide est plus difficile.
 >  
 
 > **b. Preact**<br>
-Il se base sur React mais avec une optimisation de la légèreté et de la précision ce qui le rend plus rapide.
+Preact se base sur React mais avec une optimisation de la légèreté et de la précision, ce qui le rend plus rapide.
 >  
 
 ### Sources
@@ -195,7 +193,7 @@ phpMyAdmin est un logiciel écrit en PHP. Son but est de gérer l’administrati
 ### Avantages
 
 > **a. Interface utilisateur**<br>
-L’interface utilisateur est très facile d’utilisation, même sans connaître beaucoup en langage SQL. Elle permet de créer/modifier des bases de données très facilement ainsi que de réaliser toutes sortes d’opérations SQL. Il existe également plusieurs fenêtres dans l’application pour visualiser les différents base de données/table que l’on possède.
+L’interface utilisateur est très facile d’utilisation, même sans s'y connaître beaucoup en langage SQL. Elle permet de créer/modifier des bases de données très facilement, ainsi que de réaliser toutes sortes d’opérations SQL. Il existe également plusieurs fenêtres dans l’application pour visualiser les différents base de données/tables que l’on possède.
 > 
 
 > **b. Outil base de données - serveur**<br>
@@ -215,17 +213,17 @@ On peut facilement tester des commandes dans l’interface de phpMyAdmin.
 > 
 
 > **f.Documentation**<br>
-phpMyAdmin est accompagné de beaucoup de documentation trouvable sur internet (dont le site de phpMyAdmin lui-même) mais aussi avec le livre “Mastering phpMyAdmin for Effective MySQL Management”, qui reprend toute la documentation nécessaire pour développer en SQL.
+phpMyAdmin est accompagné de beaucoup de documentation trouvable sur internet (dont le site de phpMyAdmin lui-même), mais aussi avec le livre “Mastering phpMyAdmin for Effective MySQL Management”, qui reprend toute la documentation nécessaire pour développer en SQL.
 > 
 
 ### Inconvénients
 
 > **a. Choix de base de données restreint**<br>
-phpMyAdmin ne peut être utilisé qu’avec MySQL et MariaDB, les autres ne sont pas supportées.
+phpMyAdmin ne peut être utilisé qu’avec MySQL et MariaDB, les autres BDD ne sont pas supportées.
 > 
 
 > **b.Adaptations à la technologie**<br>
-phpMyAdmin ne semble pas évoluer en parallèle avec la croissance technologique standard. Dans le futur il se pourrait donc qu’il y ait des problèmes de compatibilité et/ou d’optimisation entre l’application web et le traitement des données avec phpMyAdmin mais jusqu’à présent aucun problème n’est notable.
+phpMyAdmin ne semble pas évoluer en parallèle avec la croissance technologique standard. Dans le futur, il se pourrait donc qu’il y ait des problèmes de compatibilité et/ou d’optimisation entre l’application web et le traitement des données avec phpMyAdmin, mais jusqu’à présent aucun problème n’est notable.
 > 
 
 _"2Différences :_
@@ -241,7 +239,7 @@ _Contrairement à la plupart, phpMyAdmin permet de faire pleins de requêtes (si
 ### Alternatives 
 
 > **a. Navicat**<br>
-Outil de gestion de base de données très puissant aussi pour Win, Mac et Linux. La GUI est aussi intuitive et compatible avec MySQL et plusieurs autres.
+Navicat est un outil de gestion de base de données très puissant aussi pour Win, Mac et Linux. La GUI est aussi intuitive et compatible avec MySQL et plusieurs autres.
 > 
 
 > **b. MySQL Server**<br>
@@ -275,15 +273,15 @@ De plus, Visual Studio Code supporte presque tous les langages informatiques gr�
 > 
 
 > **c. Git**<br>
-Avec cet éditeur de texte il est facile de manipuler Git. En effet il permet d’en prendre le contrôle, les commits peuvent directement être faits via l’IDE.
+Avec cet éditeur de texte, il est facile de manipuler Git. En effet, il permet d’en prendre le contrôle, les commits peuvent directement être fait via l’IDE.
 > 
 
 > **d. Débogage**<br>
-Il a une fonctionnalité de débogage qui permet de vérifier et d’identifier la ou les causes des erreurs. 
+Il a une fonctionnalité de débogage qui permet de vérifier et d’identifier la ou les cause(s) des erreurs. 
 > 
 
 > **e. IntelliSense**<br>
-Une autre fonctionnalité intéressante est IntelliSense qui est une façon de coder et de déboguer intelliSente. 
+Une autre fonctionnalité intéressante est IntelliSense, qui est une façon de coder et de déboguer IntelliSente. 
 > 
 
 > **f. Terminal**<br>
@@ -291,7 +289,7 @@ Un de ses grands atouts est qu’il y a un terminal intégré.
 > 
 
 > **g. Mis à jour**<br>
-Pour finir, Visual Studio Code est très souvent mis à jour ce qui permet de l’actualiser et de le remettre à niveau.
+Pour finir, Visual Studio Code est très souvent mis à jour, ce qui permet de l’actualiser et de le remettre à niveau.
 > 
 
 ### Inconvénients 
@@ -311,7 +309,7 @@ Un autre désavantage est qu’il possède énormément d’options qu’on pour
 ### Alternatives
 
 > **a. Atom**<br>
-Atom est également un IDE open source compatible avec Windows, Mac et Linux. Il supporte également Git et nous permet d’en prendre le contrôle facilement. Cependant, Atom est considéré comme un programme lent qui peut le conduire  à arrêter de fonctionner correctement.
+Atom est également un IDE open source compatible avec Windows, Mac et Linux. Il supporte également Git et nous permet d’en prendre le contrôle facilement. Cependant, Atom est considéré comme un programme lent qui peut le conduire à arrêter de fonctionner correctement.
 > 
 
 > **b. Sublim Text**<br>
