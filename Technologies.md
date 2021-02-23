@@ -8,8 +8,9 @@ Node.js travaille avec l’engin v8 de Google, ce qui lui donne pas mal d’avan
 
 ### Avantages
 
-a. Utilise Javascript<br>
+> a. Utilise Javascript<br>
 Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. 
+>
 
 b. Libraires<br>
 Node.js possède également énormément de librairies et d’outils à sa disposition, afin de laisser aux développeurs web un grand choix dans leurs créations.
@@ -50,7 +51,7 @@ Mais va nécessiter plus de lignes de code et plus de fichiers qu’avec node.js
 
 d. Python<br>
 
-e.Ruby On rails<br>
+e. Ruby On rails<br>
 
 ### Sources
 
@@ -197,7 +198,7 @@ _Contrairement à la plupart, phpMyAdmin permet de faire pleins de requêtes (si
 
 ### Alternatives 
 
-a.Navicat<br>
+a. Navicat<br>
 Outil de gestion de base de données très puissant aussi pour Win, Mac et Linux. La GUI est aussi intuitive et compatible avec MySQL et plusieurs autres.
 
 b. MySQL Server<br>
