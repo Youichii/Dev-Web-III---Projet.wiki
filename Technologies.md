@@ -87,6 +87,7 @@ Mais va nécessiter plus de lignes de code et plus de fichiers qu’avec node.js
 # Framework Back-End 
 
 <details>
+<summary>Express.js</summary>
 ## Express.js 
 
 ### Avantages 
@@ -135,6 +136,7 @@ Framework Js qui possède des modules qui permettent une meilleure répartition 
 # Framework Front-End
 
 <details>
+<summary>React</summary>
 ## React
 
 ### Avantages
@@ -187,6 +189,7 @@ Il se base sur React mais avec une optimisation de la légèreté et de la préc
 # Base de données
 
 <details>
+<summary>phpMyAdmin</summary>
 ## phpMyAdmin
 
 phpMyAdmin est un logiciel écrit en PHP. Son but est de gérer l’administration de MySQL sur le web. 
@@ -260,6 +263,7 @@ Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. 
 # IDE
 
 <details>
+<summary>Visual Studio Code</summary>
 ## Visual Studio Code 
 
 ### Avantages
