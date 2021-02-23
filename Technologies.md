@@ -1,7 +1,7 @@
 # Back-End
 
 <details>
-<summary>## NodeJS</summary>
+<summary><h2>NodeJS</h2></summary>
 
 La technologie que nous avons décidé d’utiliser pour le backend est Node.js.
 Node.js est une plateforme de développement javascript (ce n’est ni un serveur, ni un framework, mais juste le langage Javascript avec des bibliothèques permettant de réaliser des actions, comme écrire sur la sortie standard, ouvrir/fermer des connexions réseau, ou encore créer un fichier). Il permet l’exécution du Javascript côté serveur. 
