@@ -1,6 +1,7 @@
 # Back-End
 
-## NodeJS
+<details>
+<summary>## NodeJS</summary>
 
 La technologie que nous avons décidé d’utiliser pour le backend est Node.js.
 Node.js est une plateforme de développement javascript (ce n’est ni un serveur, ni un framework, mais juste le langage Javascript avec des bibliothèques permettant de réaliser des actions, comme écrire sur la sortie standard, ouvrir/fermer des connexions réseau, ou encore créer un fichier). Il permet l’exécution du Javascript côté serveur. 
@@ -78,11 +79,13 @@ Mais va nécessiter plus de lignes de code et plus de fichiers qu’avec node.js
 * https://www.lemagit.fr/conseil/Nodejs-ou-NET-Core-Trois-considerations-pour-choisir-son-runtime
 * https://www.apollo-formation.com/developpement/node-js-vs-java-choisir-projet.html
 * https://graffersid.com/node-js-advantages-and-disadvantages/
+</details>
 
 
 
 # Framework Back-End 
 
+<details>
 ## Express.js 
 
 ### Avantages 
@@ -124,11 +127,13 @@ Framework Js qui possède des modules qui permettent une meilleure répartition 
 * https://expressjs.com
 * https://geekflare.com/fr/nodejs-frameworks/
 * https://apiko.com/blog/express-mobile-app-development/
+</details>
 
 
 
 # Framework Front-End
 
+<details>
 ## React
 
 ### Avantages
@@ -174,11 +179,13 @@ Il se base sur React mais avec une optimisation de la légèreté et de la préc
 * https://www.smooth-code.com/articles/pourquoi-react-est-il-si-populaire
 * https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
 * https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs
+</details>
 
 
 
 # Base de données
 
+<details>
 ## phpMyAdmin
 
 phpMyAdmin est un logiciel écrit en PHP. Son but est de gérer l’administration de MySQL sur le web. 
@@ -245,11 +252,13 @@ Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. 
 * https://stackshare.io/phpmyadmin
 * https://www.phpmyadmin.net/
 * https://docs.phpmyadmin.net/en/latest/intro.html
+</details>
 
 
 
 # IDE
 
+<details>
 ## Visual Studio Code 
 
 ### Avantages
@@ -312,3 +321,4 @@ C’est un autre éditeur de texte. Son plus gros souci c’est qu’il n’a pa
 * https://fr.quora.com/Que-pensent-les-d%C3%A9veloppeurs-de-Visual-Studio-Code
 * https://fr.capterra.be/reviews/186634/visual-studio-code
 * https://stackshare.io/visual-studio-code
+</details>
