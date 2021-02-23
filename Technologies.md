@@ -85,6 +85,7 @@ L'un des principaux avantages de Ruby on Rails est qu'il est facile à apprendre
 
 <details>
 <summary>Express.js</summary>
+
 ## Express.js 
 
 ### Avantages 
@@ -134,6 +135,7 @@ Total.Js est un framework JS qui possède des modules qui permettent une meilleu
 
 <details>
 <summary>React</summary>
+
 ## React
 
 ### Avantages
@@ -187,6 +189,7 @@ Preact se base sur React mais avec une optimisation de la légèreté et de la p
 
 <details>
 <summary>phpMyAdmin</summary>
+
 ## phpMyAdmin
 
 phpMyAdmin est un logiciel écrit en PHP. Son but est de gérer l’administration de MySQL sur le web. 
@@ -261,6 +264,7 @@ Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. 
 
 <details>
 <summary>Visual Studio Code</summary>
+
 ## Visual Studio Code 
 
 ### Avantages
