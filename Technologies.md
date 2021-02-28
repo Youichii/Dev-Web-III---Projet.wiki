@@ -140,6 +140,8 @@ Total.Js est un framework JS qui possède des modules qui permettent une meilleu
 
 ## React
 
+React est un framework front-end qui facilite la création d'interfaces utilisateurs interactives. 
+
 ### Avantages
 
 > **a. Rapide**<br>
