@@ -88,6 +88,8 @@ L'un des principaux avantages de Ruby on Rails est qu'il est facile à apprendre
 
 ## Express.js 
 
+ExpressJs est le framework standard utilisé pour construire des applications web basées sur Node.js. 
+
 ### Avantages 
 
 > **a. Aide le développeur**<br>
@@ -99,7 +101,7 @@ Il accepte la prise en charge d’autres bibliothèques.
 > 
 
 > **c. Compatible Node.js**<br>
-Express est un framework pour le développement de serveur, minimal et flexible de Node.js. 
+Selon le site expressjs.com, Express est un framework pour le développement de serveur, minimal et flexible de Node.js. 
 > 
 
 > **d. Aide au développement**<br>
