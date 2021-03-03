@@ -263,6 +263,47 @@ Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. 
 </details>
 
 
+<details>
+<summary>MySQL</summary>
+
+## MySQL 
+
+MySQL est un serveur de base de données relationnelle développé et supporté par Oracle. 
+
+### Avantage
+
+>**a. Base de donnée relationnelle**<br>
+Dans notre cas utiliser une base de donné relationnelle est un avantage car elle assure l’unicité des données. Sa gestion est facile grâce à son organisation par table ce qui assure une maintenance rapide
+>
+>**b. Portabilité**<br>
+MySQL tourne sur plusieurs systèmes tels que Unix, Windows, Linux ou OS. 
+>
+>**c. Connexion Sécurisé**<br>
+MySQL possède un système de sécurité permettant de restreindre l’accès aux personnes et aux machines pouvant accéder aux différentes bases. 
+>
+>**d. Open Source**<br>
+Grâce aux sources fournies, il est possible d’améliorer mySQL
+>
+### Inconvénients 
+
+>**a. Open Source PARTIELLE**<br>
+Bien que le support soit open source ce qui représente un avantage, car appartenant à Oracle, il faut payer pour avoir une assistance.  Ce qui restreint l’assistance communautaire et les implémentations. 
+>
+>**b. Différent de SQL standard**<br>
+MySQL ne prend en pas en compte certaines fonctionnalités de SQL et possède des extensions qui ne répondent pas aux normes de SQL. Dans notre cas ce n’est pas un gros problème pour de petites applications web. 
+>
+>**c. Evolution**<br> 
+ MySQL n’a pas été prévu pour des évolutions rapides et infinies. Ce qui fait que des applications comme Facebook ou Twitter ne peuvent pas l’utiliser avec leurs millions de requêtes chaque jours. Ce qui n’est pas le cas d’une petite application web. 
+>
+### Comparaison 
+>**a. Maria DB**<br>
+Créé par le même développeur que MySQL qui a déjà conquis de grands domaines tel que Google, Facebook ou encore Wikipédia. D’un point de vue sécurité, Maria DB reprend le principe de MySQL en l’améliorant avec les correctifs de sécurités. Une grosse mise à jour est disponible tous les neuf mois et de plus petites tous les mois. Il contient aussi plus de stockage et une optimisation des serveurs et des patchs.
+>
+>**b. PostgreSQL**<br> 
+En développement constant depuis 15 ans, elle répond aux propriétés Atomicité Cohérence Isolation Durabilité. Il est personnalisable à l’extrême à la fois dans le type de données et dans les requêtes associés. Par rapport à MySQL, il possède plus de fonctionnalités tels que des tables d’héritages ou des systèmes de règles. Il gère des procédures dans plusieurs langages de programmations. 
+
+### Sources 
+</details>
 
 # IDE
 
