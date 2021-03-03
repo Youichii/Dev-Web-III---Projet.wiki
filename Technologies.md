@@ -286,7 +286,7 @@ Grâce aux sources fournies, il est possible d’améliorer mySQL
 >
 ### Inconvénients 
 
->**a. Open Source PARTIELLE**<br>
+>**a. Open Source PARTIEL**<br>
 Bien que le support soit open source ce qui représente un avantage, car appartenant à Oracle, il faut payer pour avoir une assistance.  Ce qui restreint l’assistance communautaire et les implémentations. 
 >
 >**b. Différent de SQL standard**<br>
@@ -303,6 +303,13 @@ Créé par le même développeur que MySQL qui a déjà conquis de grands domain
 En développement constant depuis 15 ans, elle répond aux propriétés Atomicité Cohérence Isolation Durabilité. Il est personnalisable à l’extrême à la fois dans le type de données et dans les requêtes associés. Par rapport à MySQL, il possède plus de fonctionnalités tels que des tables d’héritages ou des systèmes de règles. Il gère des procédures dans plusieurs langages de programmations. 
 
 ### Sources 
+
+* https://www.capterra.fr/blog/426/mysql-3-excellentes-alternatives
+* http://igm.univ-mlv.fr/~dr/XPOSE2000/FcollinMySQL/mySQLindex_fichiers/presentation.htm
+* https://www.oracle.com/fr/database/base-de-donnees-relationnelle-definition.html
+* https://php.developpez.com/actu/4161/Avantages-et-inconvenients-de-PHPplusMySQL-contre-AccessplusSQLServer/
+* https://fr.wikipedia.org/wiki/MySQL
+* https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
 </details>
 
 # IDE
