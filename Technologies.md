@@ -175,10 +175,10 @@ InfernoJs est une alternative à React, qui est plus rapide car elle utilise des
 > **b. Preact**<br>
 Preact se base sur React mais avec une optimisation de la légèreté et de la précision, ce qui le rend plus rapide.
 > 
-b> **. Angular**<br> 
+> **c. Angular**<br> 
 Angular est le framework officiel de javascript qui offre des conceptions prêtes à l’emploi. Il possède une large documentation ainsi qu’une grande communauté ce qui permet d’avoir rapidement des réponses aux questions ce qui n’est pas forcement le cas de React. Par contre lorsque Angular utilise une syntaxe compliqué qui rend la saisie très performante, React est beaucoup plus simple en ne demandant principalement que des bases de HTML. Angular contient directement tout ce qu’il faut pour faire une application alors que React n’offre que certains outils. 
 >
-b> **.Vue**<br> 
+> **d.Vue**<br> 
 Vue est aussi un framework javascript. Comme React, il ne charge que ce qui a changé dans la page ce qui économise du temps et des ressources, apport beaucoup de librairies ce qui facilite le travail du développer. La plus grande différence réside dans le fait que lorsque Vue se base uniquement sur du HTML, React combine à la fois HTML et CSS dans le javascript. 
 > 
 
