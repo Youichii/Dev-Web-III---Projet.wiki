@@ -32,4 +32,4 @@
 └── package-lock.json
 ```
 
-[[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#choix-hi%C3%A9rarchie-des-fichiers-selon-nodejs| https://www.youtube.com/watch?v=w7ejDZ8SWv8&t=2737s&ab_channel=TraversyMedia]]
+[[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#choix-hi%C3%A9rarchie-des-fichiers-selon-nodejs]]
