@@ -2,7 +2,7 @@
 
 ```shell
 ├── bin  #répertoire qui enregistre le processus de démarrage pour le serveur 
-|   └── www  #fichier généré par défaut et configuré pour être exécuté sur le port 3000
+|   └── www.js  # fichier centre du projet express app qui crée un serveur HTTP et passe app comme gestionnaire ; on peut y configurer le port d'écoute pour les requêtes HTTP (port 3000 = port par défaut) ; ce fichier est la configuration pour créer et exécuter le serveur Node.js
 |
 ├── node_modules  #répertoire contenant tous les modules Express, pas besoin de modifier les fichiers dans ce répertoire
 |
