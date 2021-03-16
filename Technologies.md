@@ -48,23 +48,45 @@ Node.js possède des modules qui sont liés à l’OS, cela nécessite une adapt
 
 ### Alternatives
 
-> **a. PHP**<br>
-PHP est un langage de script à usage général qui a été conçu pour le développement web. Il travaille en synchrone, contrairement à Node.js. Il est également plus simple à utiliser car il nécessite moins de code.
-PHP est conseillé pour les applications dans lesquelles le client n’a pas une forte interaction avec le serveur, or ce n'est pas notre cas.
-> 
+<details>
+<summary>a. PHP</summary>
 
-> **b. Java**<br>
-Java est multithread (bien pour les applications avec une forte consommation de ressources CPU). Il est également plus indépendant que Node.js et peut s’exécuter sur n’importe quelle plateforme.
-Mais il va nécessiter plus de lignes de code et plus de fichiers qu’avec Node.js<br>
-> 
+**PHP** est un langage de script à usage général qui a été conçu pour le développement web. Il travaille en synchrone, contrairement à Node.js. Il est également plus simple à utiliser car il nécessite moins de code.
+PHP est conseillé pour les applications dans lesquelles le client n’a pas une forte interaction avec le serveur, or ce n'est pas notre cas. <br>
+Il existe plusieurs frameworks lié à PHP :
 
-> **c. Python**<br>
-Python est un langage de programmation. Il est plus lent car il à flux unique, contrairement à Node.JS, et les requêtes sont traitées plus lentement. Mais Python prend moins de temps pour résoudre les erreurs et les bugs. Python est plus adapté pour les gros projets, mais si on développe pour une petite entreprise, le Node.js est plus qualifié.
-> 
+>**Symfony** a été lancé en 2005, ce qu'il fait qu'il est devenu un cadre PHP bien étable et fiable. Symfony possède des processus de test, ce qui permet >de faire gagner du temps au développeur. Mais Symfony manque de fonctionnalités importantes, et la documentation maque parfois d'explications.
 
-> **d. Ruby On rails**<br>
-L'un des principaux avantages de Ruby on Rails est qu'il est facile à apprendre. Il est rapide et simple de créer une application sur Ruby on Rails. Mais il est beaucoup plus lent que Node.js, et également moins flexible.
-> 
+>**Laravel** est un framework PHP open-source polyvalent. Il fournit une riche collection de fonctionnalités. Il élimine la nécssité d'écrire des codes HTML simples, basés sur le modèle MVC, deplus il facilite les tests rapides et l'automatisation grâce à une fonctionnalité d'injection de dépendance. Mais Laravel est très lent, et les programmeurs doivent d'abord être professionnels en PHP avant d'opérer sur Laravel. 
+>
+</details>
+
+<details>
+<summary>b. Java</summary>
+
+**Java** est multithread (bien pour les applications avec une forte consommation de ressources CPU). Il est également plus indépendant que Node.js et peut s’exécuter sur n’importe quelle plateforme.
+Mais il va nécessiter plus de lignes de code et plus de fichiers qu’avec Node.js. <br>
+</details>
+
+<details>
+<summary>c. Python</summary>
+
+**Python** est un langage de programmation. Il est plus lent car il à flux unique, contrairement à Node.JS, et les requêtes sont traitées plus lentement. Mais Python prend moins de temps pour résoudre les erreurs et les bugs. Python est plus adapté pour les gros projets, mais si on développe pour une petite entreprise, le Node.js est plus qualifié. <br>
+Il existe plusieurs frameworks lié à Python :
+
+>**Django** inclut la prévention d'attaques courantes , il possède également des bibliothèques externes. Il permet également de créer facilement des API. Il dispose de capacités de calcul et de statistiques haut de gamme. Mais si l'architecture est mal conçue, le site web peut devenir très lent. Django n'est pas approprié pour les petits projets, car son objectif premier est d'accélérer le développement de très grands pojets. De plus, Django ne permet pas aux processus individuels de traiter plusieurs requêtes. Donc il faut trouver d'autres approches pour pour traiter plusieurs requêtes à la fois de manière efficace et rapide.
+>
+
+>**Flask** est facile à comprendre, cela permet donc au développeur de naviguer et de créer l'application facilement. Il est très flexible. Il permet également de faire des tests unitaires plus facilement grâce à son support intégré. Mais Flask possède une source unique, ce qui signifie qu'il traitera chaque demande à tour de rôle. Cela le rend donc assez lent. De plus, il possède peu d'outils, il faudra donc en construire soi même (*19).
+>
+</details>
+
+<details>
+<summary>d. Ruby On rails</summary>
+
+L'un des principaux avantages de **Ruby On Rails** est qu'il est facile à apprendre. Il est rapide et simple de créer une application sur Ruby on Rails. Mais il est beaucoup plus lent que Node.js, et également moins flexible.
+</details>
+
 
 ### Sources
 
