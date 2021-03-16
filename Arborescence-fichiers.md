@@ -30,6 +30,6 @@
 |
 ├── package.json  #fichier qui définit le nom du projet et ses informations de version
 └── package-lock.json
-
+```
 
 [[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#choix-hi%C3%A9rarchie-des-fichiers-selon-nodejs]]
