@@ -4,6 +4,8 @@
 ├── bin  #répertoire qui enregistre le processus de démarrage pour le serveur 
 |   └── www.js  # fichier centre du projet express app qui crée un serveur HTTP et passe app comme gestionnaire ; on peut y configurer le port d'écoute pour les requêtes HTTP (port 3000 = port par défaut) ; ce fichier est la configuration pour créer et exécuter le serveur Node.js
 |
+├── .vscode  #dossier créer par VScode pour ajouter le gitignore
+|
 ├── build  #dossier de l'application complet prête à être déployée (ne nécessite plus aucune modification du développeur) avec la commande npm run build
 |   └── static
 |
@@ -21,6 +23,7 @@
 ├── src  # dossier qui contient tous les scripts, feuilles de style et composants React
 |   ├── app.js  #démarre le serveur web, toute la logique de configuration doit se trouver dans ce fichier
 |   ├── index.js  #fichier .js qui permet d'effectuer le rendu de chaque .html grâce à react
+|   ├── database.js  #toutes les commandes relatives à la modification de la BD
 |   ├── .css
 |   └── components # tous les fichiers .js en react et qui reprennent des élément dynamiques en html
 |       └── react.js
