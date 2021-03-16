@@ -6,25 +6,25 @@
 ## NodeJS
 
 La technologie que nous avons décidé d’utiliser pour le backend est Node.js.
-Node.js est une plateforme de développement javascript (ce n’est ni un serveur, ni un framework, mais juste le langage Javascript avec des bibliothèques permettant de réaliser des actions, comme écrire sur la sortie standard, ouvrir/fermer des connexions réseau, ou encore créer un fichier). Il permet l’exécution du Javascript côté serveur. 
-Node.js travaille avec l’engin v8 de Google(20), ce qui lui donne pas mal d’avantages.
+Node.js est une plateforme de développement javascript (ce n’est pas un serveur, mais juste le langage Javascript avec des bibliothèques permettant de réaliser des actions, comme écrire sur la sortie standard, ouvrir/fermer des connexions réseau, ou encore créer un fichier). Il permet l’exécution du Javascript côté serveur. 
+Node.js travaille avec l’engin v8 de Google (20), ce qui lui donne pas mal d’avantages. (2)
 
 ### Avantages
 
 > **a. Utilise Javascript**<br>
-Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. 
+Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. (2)
 >
 
 > **b. Libraires**<br>
-Node.js possède également énormément de librairies et d’outils à sa disposition, afin de laisser aux développeurs web un grand choix dans leurs créations.
+Node.js possède également énormément de librairies et d’outils à sa disposition, afin de laisser aux développeurs web un grand choix dans leurs créations. (2)
 > 
 
 > **c. Vitesse**<br>
-Node.js fonctionnant en V8, sa vitesse en termes de calcul est imbattable. Grâce à sa capacité à exécuter un grand nombre de processus asynchrones, il peut terminer la lecture, l’écriture ou la modification d’une base de données dans un délai plus court.
+Node.js fonctionnant en V8, sa vitesse en termes de calcul est imbattable. Grâce à sa capacité à exécuter un grand nombre de processus asynchrones, il peut terminer la lecture, l’écriture ou la modification d’une base de données dans un délai plus court. (4)
 > 
 
 > **d. Single thread non bloquant**<br>
-Node.js est un système single thread non bloquant, rendant les choses rapides pour les applis qui font beaucoup de requêtes I/O (comme la connexion, l’acquisition de données, les sauvegardes (backups), le processus de transaction ou encore des applications en temps réel) car Node.js est capable de gérer énormément de requêtes en parallèle sans les faire attendre les unes par rapport aux autres.
+Node.js est un système single thread non bloquant, rendant les choses rapides pour les applis qui font beaucoup de requêtes I/O (comme la connexion, l’acquisition de données, les sauvegardes (backups), le processus de transaction ou encore des applications en temps réel) car Node.js est capable de gérer énormément de requêtes en parallèle sans les faire attendre les unes par rapport aux autres. (5)
 > 
 
 > **e. Module HTTP**<br>
@@ -81,30 +81,7 @@ Il existe plusieurs frameworks lié à Python :
 L'un des principaux avantages de **Ruby On Rails** est qu'il est facile à apprendre. Il est rapide et simple de créer une application sur Ruby on Rails. Mais il est beaucoup plus lent que Node.js, et également moins flexible.
 </details>
 
-
-### Sources
-
-* (1) https://www.easypartner.fr/blog/5-bonnes-raisons-dutiliser-node-js/
-* (2) https://graffersid.com/node-js-advantages-and-disadvantages/
-* (3) https://www.rlogical.com/blog/top-6-reasons-why-choose-node-js-for-web-app-development-in-2021/
-* (4) https://www.c-sharpcorner.com/article/10-reasons-node-js-is-first-choice-for-web-app-development/
-* (5) https://apprendre-a-coder.com/apprendre-node-js/
-* (6) https://makina-corpus.com/blog/metier/2014/introduction-a-nodejs
-* (7) https://fr.wikipedia.org/wiki/Node.js
-* (8) https://leblogducodeur.fr/pourquoi-apprendre-node-js-en-5-raisons/
-* (9) https://www.lemagit.fr/conseil/Nodejs-ou-NET-Core-Trois-considerations-pour-choisir-son-runtime
-* (10) https://www.apollo-formation.com/developpement/node-js-vs-java-choisir-projet.html
-* (12) https://www.courseya.com/blog/what-is-symfony-6-reasons-to-choose-this-framework/#6-reasons-to-choose-symfony-for-your-next-project: 
-* (13) https://sapient.pro/blog/symfony-pros-and-cons-and-examples-of-projects/
-* (14) https://codersera.com/blog/laravel-vs-node-js-which-one-is-better/
-* (15) https://www.netguru.com/blog/django-pros-and-cons
-* (16) https://codecondo.com/pros-cons-of-django-framework/
-* (17) https://blog.eduonix.com/software-development/pros-and-cons-of-django-framework/
-* (18) https://dev.to/detimo/python-flask-pros-and-cons-1mlo
-* (19) https://www.quora.com/What-are-the-advantages-and-disadvantages-of-using-Flask-as-a-web-framework?share=1
-* (20) https://nodejs.dev/learn/the-v8-javascript-engine
 </details>
-
 
 
 <details>
