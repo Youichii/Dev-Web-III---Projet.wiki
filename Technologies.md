@@ -308,6 +308,10 @@ Créé par le même développeur que MySQL qui a déjà conquis de grands domain
 >**b. PostgreSQL**<br> 
 En développement constant depuis 15 ans, elle répond aux propriétés Atomicité Cohérence Isolation Durabilité. Il est personnalisable à l’extrême à la fois dans le type de données et dans les requêtes associés. Par rapport à MySQL, il possède plus de fonctionnalités tels que des tables d’héritages ou des systèmes de règles. Il gère des procédures dans plusieurs langages de programmations. 
 
+
+<details>
+<summary>Types de BD</summary>
+
 ### Sources 
 
 * https://www.capterra.fr/blog/426/mysql-3-excellentes-alternatives
