@@ -30,6 +30,7 @@
 * (8) https://leblogducodeur.fr/pourquoi-apprendre-node-js-en-5-raisons/
 * (9) https://www.lemagit.fr/conseil/Nodejs-ou-NET-Core-Trois-considerations-pour-choisir-son-runtime
 * (10) https://www.apollo-formation.com/developpement/node-js-vs-java-choisir-projet.html
+* (11) https://jelvix.com/blog/ruby-on-rails-vs-node-js
 * (12) https://www.courseya.com/blog/what-is-symfony-6-reasons-to-choose-this-framework/#6-reasons-to-choose-symfony-for-your-next-project: 
 * (13) https://sapient.pro/blog/symfony-pros-and-cons-and-examples-of-projects/
 * (14) https://codersera.com/blog/laravel-vs-node-js-which-one-is-better/
@@ -39,3 +40,5 @@
 * (18) https://dev.to/detimo/python-flask-pros-and-cons-1mlo
 * (19) https://www.quora.com/What-are-the-advantages-and-disadvantages-of-using-Flask-as-a-web-framework?share=1
 * (20) https://nodejs.dev/learn/the-v8-javascript-engine
+* (21) https://www.mindinventory.com/blog/python-vs-node-js/
+* (22) https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir
