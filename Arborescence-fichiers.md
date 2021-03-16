@@ -1,4 +1,4 @@
-# Arborescence des fichiers selon Node.js et ?
+# Arborescence des fichiers selon Node.js et React
 
 ```shell
 ├── bin  #répertoire qui enregistre le processus de démarrage pour le serveur 
