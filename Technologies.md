@@ -7,43 +7,43 @@
 
 La technologie que nous avons décidé d’utiliser pour le backend est Node.js.
 Node.js est une plateforme de développement javascript (ce n’est pas un serveur, mais juste le langage Javascript avec des bibliothèques permettant de réaliser des actions, comme écrire sur la sortie standard, ouvrir/fermer des connexions réseau, ou encore créer un fichier). Il permet l’exécution du Javascript côté serveur. 
-Node.js travaille avec l’engin v8 de Google (20), ce qui lui donne pas mal d’avantages. (2)
+Node.js travaille avec l’engin v8 de Google ([[20|https://nodejs.dev/learn/the-v8-javascript-engine]]), ce qui lui donne pas mal d’avantages. ([[2|https://graffersid.com/node-js-advantages-and-disadvantages/]])
 
 ### Avantages
 
 > **a. Utilise Javascript**<br>
-Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. (2)
+Node.js est un environnement d'exécution Javascript qui favorise les fonctionnalités open-source et multiplateformes. Étant donné qu'on a déjà codé pendant 1 année complète en Javascript, on a déjà des prérequis pour utiliser Node.js. ([[2|https://graffersid.com/node-js-advantages-and-disadvantages/]])
 >
 
 > **b. Libraires**<br>
-Node.js possède également énormément de librairies et d’outils à sa disposition, afin de laisser aux développeurs web un grand choix dans leurs créations. (2)
+Node.js possède également énormément de librairies et d’outils à sa disposition, afin de laisser aux développeurs web un grand choix dans leurs créations. ([[2|https://graffersid.com/node-js-advantages-and-disadvantages/]])
 > 
 
 > **c. Vitesse**<br>
-Node.js fonctionnant en V8, sa vitesse en termes de calcul est imbattable. Grâce à sa capacité à exécuter un grand nombre de processus asynchrones, il peut terminer la lecture, l’écriture ou la modification d’une base de données dans un délai plus court. (4)
+Node.js fonctionnant en V8, sa vitesse en termes de calcul est imbattable. Grâce à sa capacité à exécuter un grand nombre de processus asynchrones, il peut terminer la lecture, l’écriture ou la modification d’une base de données dans un délai plus court. ([[4|https://www.c-sharpcorner.com/article/10-reasons-node-js-is-first-choice-for-web-app-development/]])
 > 
 
 > **d. Single thread non bloquant**<br>
-Node.js est un système single thread non bloquant, rendant les choses rapides pour les applis qui font beaucoup de requêtes I/O (comme la connexion, l’acquisition de données, les sauvegardes (backups), le processus de transaction ou encore des applications en temps réel) car Node.js est capable de gérer énormément de requêtes en parallèle sans les faire attendre les unes par rapport aux autres. (5)
+Node.js est un système single thread non bloquant, rendant les choses rapides pour les applis qui font beaucoup de requêtes I/O (comme la connexion, l’acquisition de données, les sauvegardes (backups), le processus de transaction ou encore des applications en temps réel) car Node.js est capable de gérer énormément de requêtes en parallèle sans les faire attendre les unes par rapport aux autres. ([[5|https://apprendre-a-coder.com/apprendre-node-js/]])
 > 
 
 > **e. Module HTTP**<br>
-Node.js possède un module qui permet le développement de serveurs HTTP, il est donc possible de se passer de serveurs webs lors du déploiement. Cela va donc être un avantage pour notre projet. dans lequel l’aspect serveur http est à prendre en compte. dans lequel le développement? (7)
+Node.js possède un module qui permet le développement de serveurs HTTP, il est donc possible de se passer de serveurs webs lors du déploiement. Cela va donc être un avantage pour notre projet. dans lequel l’aspect serveur http est à prendre en compte. dans lequel le développement? ([[7|https://fr.wikipedia.org/wiki/Node.js]])
 > 
 
 > **f. Langage identique front-end back-end**<br>
-L’avantage du node.js est qu’il est en Javascript. Grâce au Javascript, nous pouvons donc développer à la fois en backend et en frontend. Cela permet aux développeurs de gagner du temps et d'utiliser des librairies communes. (2)
+L’avantage du node.js est qu’il est en Javascript. Grâce au Javascript, nous pouvons donc développer à la fois en backend et en frontend. Cela permet aux développeurs de gagner du temps et d'utiliser des librairies communes. ([[2|https://graffersid.com/node-js-advantages-and-disadvantages/]])
 > 
  
 ### Inconvénients
  
 > **a. Instabilité de l’API**<br>
 L'un des principaux problèmes que les développeurs rencontrent lorsqu'ils travaillent sur Node.js est que l'interface de programmation d'application change à intervalles réguliers et ne reste pas stable.
-Ces modifications engendrent parfois une incompatibilité avec la version précédente, et force alors les programmeurs à modifier la base de code existante pour la rendre compatible avec la dernière version. (2)
+Ces modifications engendrent parfois une incompatibilité avec la version précédente, et force alors les programmeurs à modifier la base de code existante pour la rendre compatible avec la dernière version. ([[2|https://graffersid.com/node-js-advantages-and-disadvantages/]])
 > 
 
 > **b. l’OS**<br>
-Node.js possède des modules qui sont liés à l’OS, cela nécessite une adaptation pour être exécuté sur un OS différent. (10)
+Node.js possède des modules qui sont liés à l’OS, cela nécessite une adaptation pour être exécuté sur un OS différent. ([[10|https://www.apollo-formation.com/developpement/node-js-vs-java-choisir-projet.html]])
 > 
 
 ### Alternatives
@@ -52,36 +52,44 @@ Node.js possède des modules qui sont liés à l’OS, cela nécessite une adapt
 <summary>a. PHP + frameworks</summary>
 
 **PHP** est un langage de script à usage général qui a été conçu pour le développement web. Il travaille en synchrone, contrairement à Node.js. Il est également plus simple à utiliser car il nécessite moins de code.
-PHP est conseillé pour les applications dans lesquelles le client n’a pas une forte interaction avec le serveur, or ce n'est pas notre cas. <br>
+PHP est conseillé pour les applications dans lesquelles le client n’a pas une forte interaction avec le serveur, or ce n'est pas notre cas. ([[22|https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir]]) <br>
 Il existe plusieurs frameworks lié à PHP :
 
->**Symfony** a été lancé en 2005, ce qu'il fait qu'il est devenu un cadre PHP bien étable et fiable. Symfony possède des processus de test, ce qui permet de faire gagner du temps au développeur. Mais Symfony manque de fonctionnalités importantes, et la documentation maque parfois d'explications. (12)(13)
+>**Symfony** a été lancé en 2005, ce qu'il fait qu'il est devenu un cadre PHP bien étable et fiable. Symfony possède des processus de test, ce qui permet de faire gagner du temps au développeur. Mais Symfony manque de fonctionnalités importantes, et la documentation maque parfois d'explications. ([[12|https://www.courseya.com/blog/what-is-symfony-6-reasons-to-choose-this-framework/#6-reasons-to-choose-symfony-for-your-next-project:]])([[13|https://sapient.pro/blog/symfony-pros-and-cons-and-examples-of-projects/]])
 >
 
->**Laravel** est un framework PHP open-source polyvalent. Il fournit une riche collection de fonctionnalités. Il élimine la nécssité d'écrire des codes HTML simples, basés sur le modèle MVC, deplus il facilite les tests rapides et l'automatisation grâce à une fonctionnalité d'injection de dépendance. Mais Laravel est très lent, et les programmeurs doivent d'abord être professionnels en PHP avant d'opérer sur Laravel. (14)
+>**Laravel** est un framework PHP open-source polyvalent. Il fournit une riche collection de fonctionnalités. Il élimine la nécssité d'écrire des codes HTML simples, basés sur le modèle MVC, deplus il facilite les tests rapides et l'automatisation grâce à une fonctionnalité d'injection de dépendance. Mais Laravel est très lent, et les programmeurs doivent d'abord être professionnels en PHP avant d'opérer sur Laravel. ([[14|https://codersera.com/blog/laravel-vs-node-js-which-one-is-better/]])
 >
 </details>
 
 <details>
 <summary>b. Python + frameworks</summary>
 
-**Python** est un langage de programmation. Il est plus lent car il à flux unique, contrairement à Node.JS, et les requêtes sont traitées plus lentement. Mais Python prend moins de temps pour résoudre les erreurs et les bugs. Python est plus adapté pour les gros projets, mais si on développe pour une petite entreprise, le Node.js est plus qualifié. <br>
+**Python** est un langage de programmation. Il est plus lent car il à flux unique, contrairement à Node.JS, et les requêtes sont traitées plus lentement. Mais Python prend moins de temps pour résoudre les erreurs et les bugs. Python est plus adapté pour les gros projets, mais si on développe pour une petite entreprise, le Node.js est plus qualifié. ([[21|https://www.mindinventory.com/blog/python-vs-node-js/]])<br>
 Il existe plusieurs frameworks lié à Python :
 
->**Django** inclut la prévention d'attaques courantes , il possède également des bibliothèques externes. Il permet également de créer facilement des API. Il dispose de capacités de calcul et de statistiques haut de gamme. Mais si l'architecture est mal conçue, le site web peut devenir très lent. Django n'est pas approprié pour les petits projets, car son objectif premier est d'accélérer le développement de très grands pojets. De plus, Django ne permet pas aux processus individuels de traiter plusieurs requêtes. Donc il faut trouver d'autres approches pour pour traiter plusieurs requêtes à la fois de manière efficace et rapide. (15)(16)(17)
+>**Django** inclut la prévention d'attaques courantes , il possède également des bibliothèques externes. Il permet également de créer facilement des API. Il dispose de capacités de calcul et de statistiques haut de gamme. Mais si l'architecture est mal conçue, le site web peut devenir très lent. Django n'est pas approprié pour les petits projets, car son objectif premier est d'accélérer le développement de très grands pojets. De plus, Django ne permet pas aux processus individuels de traiter plusieurs requêtes. Donc il faut trouver d'autres approches pour pour traiter plusieurs requêtes à la fois de manière efficace et rapide. ([[15|https://www.netguru.com/blog/django-pros-and-cons]])
+([[16|https://codecondo.com/pros-cons-of-django-framework/]])
+([[17|https://blog.eduonix.com/software-development/pros-and-cons-of-django-framework/]])
+
 >
 
->**Flask** est facile à comprendre, cela permet donc au développeur de naviguer et de créer l'application facilement. Il est très flexible. Il permet également de faire des tests unitaires plus facilement grâce à son support intégré. Mais Flask possède une source unique, ce qui signifie qu'il traitera chaque demande à tour de rôle. Cela le rend donc assez lent. De plus, il possède peu d'outils, il faudra donc en construire soi même. (18)(19)
+>**Flask** est facile à comprendre, cela permet donc au développeur de naviguer et de créer l'application facilement. Il est très flexible. Il permet également de faire des tests unitaires plus facilement grâce à son support intégré. Mais Flask possède une source unique, ce qui signifie qu'il traitera chaque demande à tour de rôle. Cela le rend donc assez lent. De plus, il possède peu d'outils, il faudra donc en construire soi même. ([[18|https://dev.to/detimo/python-flask-pros-and-cons-1mlo]])([[19|https://www.quora.com/What-are-the-advantages-and-disadvantages-of-using-Flask-as-a-web-framework?share=1]])
 >
 </details>
 
 <details>
 <summary>c. Ruby On rails</summary>
 
-L'un des principaux avantages de **Ruby On Rails** est qu'il est facile à apprendre. Il est rapide et simple de créer une application sur Ruby on Rails. Mais il est beaucoup plus lent que Node.js, et également moins flexible.
+L'un des principaux avantages de **Ruby On Rails** est qu'il est facile à apprendre. Il est rapide et simple de créer une application sur Ruby on Rails. Mais il est beaucoup plus lent que Node.js, et également moins flexible. ([[11|https://jelvix.com/blog/ruby-on-rails-vs-node-js]])
 </details>
 
+<h6>Les sources peuvent être retrouvées ([[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-pour-les-analyses-de-nodejs-et-de-ses-alternatives]])</h6>
+
 </details>
+
+
+***
 
 
 <details>
@@ -270,6 +278,9 @@ Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. 
 </details>
 
 
+***
+
+
 <details>
 <summary>MySQL</summary>
 
@@ -319,6 +330,10 @@ En développement constant depuis 15 ans, elle répond aux propriétés Atomicit
 * https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
 </details>
 
+
+***
+
+
 <details>
 <summary>Types de BD</summary>
 
@@ -327,6 +342,7 @@ En développement constant depuis 15 ans, elle répond aux propriétés Atomicit
 Les bases de données dites SQL (Structured Query Language) sont des bases de données relationnelles. Elles sont basées sur des tables avec n lignes et colonnes. Elles ont un schéma prédéfini. 
 L'évolution de ce type de BD se fait verticalement (on ajoute des lignes ou des entrées). La manière de stocker des données est structurée. Elles sont manipulée par le langage SQL. 
 Des exemples de bases de données SQL ou relationnelles; MySql, Sybase, Oracle,..
+
 
 ## NoSQL
 
@@ -346,7 +362,7 @@ https://www.upwork.com/resources/sql-vs-nosql-databases-whats-the-difference?vt_
 https://www.cartelis.com/blog/choix-base-de-donnees/
 
 http://www.arcadedatabase.com
-
+</details>
 
 
 # IDE
