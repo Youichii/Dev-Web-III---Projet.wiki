@@ -9,9 +9,8 @@
 |
 ├── node_modules  #répertoire contenant tous les modules Express, pas besoin de modifier les fichiers dans ce répertoire
 |
-├── public  #contient les ressources statiques qui ne sont traitées par aucun compilateur (JavaScript, CSS, img, .etc) 
+├── public  #contient les ressources statiques qui ne sont traitées par aucun compilateur (icônes, images, html,...) 
 |   ├── images
-|   ├── javascripts
 |   ├── icônes
 |   └── .html
 | 
@@ -19,8 +18,9 @@
 |   ├── index.js
 |   └── users.js
 |
-├── src 
+├── src  # dossier qui contient tous les scripts, feuilles de style et composants React
 |   ├── app.js  #démarre le serveur web, toute la logique de configuration doit se trouver dans ce fichier
+|   ├── index.js  #fichier .js qui permet d'effectuer le rendu de chaque .html grâce à react
 |   ├── .css
 |   └── components # tous les fichiers .js en react et qui reprennent des élément dynamiques en html
 |       └── react.js
