@@ -354,14 +354,8 @@ Dss exemples de base de données noSQL; Hbase
 
 Pour notre projet nous aurons besoin d'une base de données structurée afin de stocker les données des clients du restaurant, mais également leur "interaction" avec le menu. Nous aurons donc besoin de différentes tables reliées entre elles. De plus nous aurons également besoin de manipuler les données afin d'en ajouter ou d'en supprimer des tables. C'est pourquoi nous partons sur le modèle d'une base de données SQL et donc relationnelle. 
 
-## Sources
-https://waytolearnx.com/2019/03/difference-entre-sql-et-nosql.html
 
-https://www.upwork.com/resources/sql-vs-nosql-databases-whats-the-difference?vt_cmp=11384804789&vt_adg=113089129402&vt_src=google&vt_kw=&vt_device=c&utm_source=google&utm_campaign=11384804789&utm_medium=paidsearch&gclid=Cj0KCQjwrsGCBhD1ARIsALILBYoniIR_hPA0foDpeWLZOk9Ze1Ztd2CnWjVkkC4FI1ay_1QBtTCDSKoaArXtEALw_wcB
-
-https://www.cartelis.com/blog/choix-base-de-donnees/
-
-http://www.arcadedatabase.com
+<h6>Les sources concernant les bases de données SQL et NoSQL peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-pour-le-choix-dune-base-de-donn%C3%A9es-relationnelle-ou-non]].</h6>
 </details>
 
 
