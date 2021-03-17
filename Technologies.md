@@ -131,13 +131,8 @@ Hapi.js est un framework qui a été conçu pour surmonter les inconvénients de
 > **b. Total.Js**<br>
 Total.Js est un framework JS qui possède des modules qui permettent une meilleure répartition du travail dans un grand projet et a une capacité de prototypage rapide. Mais comme Express, il donne accès à de nombreuses bibliothèques et offre une rapidité de développement au développeur. 
 > 
- 
-### Sources 
 
-* https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
-* https://expressjs.com
-* https://geekflare.com/fr/nodejs-frameworks/
-* https://apiko.com/blog/express-mobile-app-development/
+<h6>Les sources concernant Express.js peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-expressjs]].</h6>
 </details>
 
 
@@ -191,15 +186,7 @@ Angular est le framework officiel de javascript qui offre des conceptions prête
 Vue est aussi un framework javascript par opposition a React qui est une librairie. Comme React, il ne charge que ce qui a changé dans la page ce qui économise du temps et des ressources, apport beaucoup de librairies ce qui facilite le travail du développer. La plus grande différence réside dans le fait que lorsque Vue se base uniquement sur du HTML, React combine à la fois HTML et CSS dans le javascript. 
 > 
 
-### Sources
-
-* https://www.resourcifi.com/blog/learn-advantages-disadvantages-reactjs/
-* https://www.computertechreviews.com/advantages-of-using-react/
-* https://www.javatpoint.com/pros-and-cons-of-react
-* https://www.bacancytechnology.com/blog/best-react-js-alternatives
-* https://www.smooth-code.com/articles/pourquoi-react-est-il-si-populaire
-* https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
-* https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs
+<h6>Les sources concernant React peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-react]].</h6>
 </details>
 
 
@@ -269,12 +256,7 @@ Navicat est un outil de gestion de base de données très puissant aussi pour Wi
 Le logiciel MySQL est très rapide, multi-thread et est un serveur SQL robuste. Plutôt conçu pour les système avec beaucoup de demandes et pour le déploiement de logiciel en masse
 > 
 
-### Sources 
-
-* https://www.educba.com/what-is-phpmyadmin/
-* https://stackshare.io/phpmyadmin
-* https://www.phpmyadmin.net/
-* https://docs.phpmyadmin.net/en/latest/intro.html
+<h6>Les sources concernant phpMyAdmin peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-phpmyadmin]].</h6>
 </details>
 
 
@@ -320,14 +302,7 @@ Créé par le même développeur que MySQL qui a déjà conquis de grands domain
 >**b. PostgreSQL**<br> 
 En développement constant depuis 15 ans, elle répond aux propriétés Atomicité Cohérence Isolation Durabilité. Il est personnalisable à l’extrême à la fois dans le type de données et dans les requêtes associés. Par rapport à MySQL, il possède plus de fonctionnalités tels que des tables d’héritages ou des systèmes de règles. Il gère des procédures dans plusieurs langages de programmations. 
 
-### Sources 
-
-* https://www.capterra.fr/blog/426/mysql-3-excellentes-alternatives
-* http://igm.univ-mlv.fr/~dr/XPOSE2000/FcollinMySQL/mySQLindex_fichiers/presentation.htm
-* https://www.oracle.com/fr/database/base-de-donnees-relationnelle-definition.html
-* https://php.developpez.com/actu/4161/Avantages-et-inconvenients-de-PHPplusMySQL-contre-AccessplusSQLServer/
-* https://fr.wikipedia.org/wiki/MySQL
-* https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
+<h6>Les sources concernant MySQL peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-mysql]].</h6>
 </details>
 
 
@@ -420,10 +395,5 @@ Atom est également un IDE open source compatible avec Windows, Mac et Linux. Il
 C’est un autre éditeur de texte. Son plus gros souci c’est qu’il n’a pas de débogage inclus. 
 > 
 
-### Sources
-
-* https://openclassrooms.com/fr/courses/5641796-adoptez-visual-studio-comme-environnement-de-developpement/6140251-decouvrez-les-avantages-dun-ide-complet
-* https://fr.quora.com/Que-pensent-les-d%C3%A9veloppeurs-de-Visual-Studio-Code
-* https://fr.capterra.be/reviews/186634/visual-studio-code
-* https://stackshare.io/visual-studio-code
+<h6>Les sources concernant Visual Studio Code peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#visual-studio-code]].</h6>
 </details>
