@@ -340,19 +340,19 @@ En développement constant depuis 15 ans, elle répond aux propriétés Atomicit
 ## SQL
 
 Les bases de données dites SQL (Structured Query Language) sont des bases de données relationnelles. Elles sont basées sur des tables avec n lignes et colonnes. Elles ont un schéma prédéfini. 
-L'évolution de ce type de BD se fait verticalement (on ajoute des lignes ou des entrées). La manière de stocker des données est structurée. Elles sont manipulée par le langage SQL. 
+L'évolution de ce type de BD se fait verticalement (on ajoute des lignes ou des entrées). La manière de stocker des données est structurée. Elles sont manipulées par le langage SQL. 
 Des exemples de bases de données SQL ou relationnelles; MySql, Sybase, Oracle,..
 
 
 ## NoSQL
 
-Les bases de données dites noSQL sont non relationnelle. Elles sont basées sur des paires-clè-valeur avec des documents, des graphiques, des images, etc. Il n'y a donc pas de schéma prédéfini. 
+Les bases de données dites noSQL sont non relationnelles. Elles sont basées sur des paires-clé-valeur avec des documents, des graphiques, des images, etc. Il n'y a donc pas de schéma prédéfini. 
 Son évolution se fait horizontalement. Sa manipulation est comme une collecte de document avec l'utilisation de UnQL (Unstructured Query Language) et sa syntaxe peut varier d'une base de données à une autre. 
-DEs exemples de base de données noSQL; Hbase
+Dss exemples de base de données noSQL; Hbase
 
 ## Choix du type de la base de donnée
 
-Pour notre projet nous auront besoin d'une base de données structurées afin de stocker les données des clients du restaurant, mais également leur "interaction" avec le menu. Nous aurons donc besoin de différentes tables reliées entre elles. De plus nous aurons également besoin de manipuler les données afin d'en ajouter ou d'en supprimer des tables. C'est pourquoi nous partons sur le modèle d'une base de données SQL et donc relationnelle. 
+Pour notre projet nous aurons besoin d'une base de données structurée afin de stocker les données des clients du restaurant, mais également leur "interaction" avec le menu. Nous aurons donc besoin de différentes tables reliées entre elles. De plus nous aurons également besoin de manipuler les données afin d'en ajouter ou d'en supprimer des tables. C'est pourquoi nous partons sur le modèle d'une base de données SQL et donc relationnelle. 
 
 ## Sources
 https://waytolearnx.com/2019/03/difference-entre-sql-et-nosql.html
