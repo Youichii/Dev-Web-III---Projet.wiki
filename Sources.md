@@ -50,3 +50,48 @@
 * https://www.upwork.com/resources/sql-vs-nosql-databases-whats-the-difference?vt_cmp=11384804789&vt_adg=113089129402&vt_src=google&vt_kw=&vt_device=c&utm_source=google&utm_campaign=11384804789&utm_medium=paidsearch&gclid=Cj0KCQjwrsGCBhD1ARIsALILBYoniIR_hPA0foDpeWLZOk9Ze1Ztd2CnWjVkkC4FI1ay_1QBtTCDSKoaArXtEALw_wcB
 * https://www.cartelis.com/blog/choix-base-de-donnees/
 * http://www.arcadedatabase.com
+
+
+<h3>Sources Express.js</h3>
+
+* https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
+* https://expressjs.com
+* https://geekflare.com/fr/nodejs-frameworks/
+* https://apiko.com/blog/express-mobile-app-development/
+
+
+<h3>Sources React</h3>
+
+* https://www.resourcifi.com/blog/learn-advantages-disadvantages-reactjs/
+* https://www.computertechreviews.com/advantages-of-using-react/
+* https://www.javatpoint.com/pros-and-cons-of-react
+* https://www.bacancytechnology.com/blog/best-react-js-alternatives
+* https://www.smooth-code.com/articles/pourquoi-react-est-il-si-populaire
+* https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
+* https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs
+
+
+<h3>Sources phpMyAdmin</h3>
+
+* https://www.educba.com/what-is-phpmyadmin/
+* https://stackshare.io/phpmyadmin
+* https://www.phpmyadmin.net/
+* https://docs.phpmyadmin.net/en/latest/intro.html
+
+
+<h3>Sources MySQL</h3>
+
+* https://www.capterra.fr/blog/426/mysql-3-excellentes-alternatives
+* http://igm.univ-mlv.fr/~dr/XPOSE2000/FcollinMySQL/mySQLindex_fichiers/presentation.htm
+* https://www.oracle.com/fr/database/base-de-donnees-relationnelle-definition.html
+* https://php.developpez.com/actu/4161/Avantages-et-inconvenients-de-PHPplusMySQL-contre-AccessplusSQLServer/
+* https://fr.wikipedia.org/wiki/MySQL
+* https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
+
+
+<h3>Visual Studio Code</h3>
+
+* https://openclassrooms.com/fr/courses/5641796-adoptez-visual-studio-comme-environnement-de-developpement/6140251-decouvrez-les-avantages-dun-ide-complet
+* https://fr.quora.com/Que-pensent-les-d%C3%A9veloppeurs-de-Visual-Studio-Code
+* https://fr.capterra.be/reviews/186634/visual-studio-code
+* https://stackshare.io/visual-studio-code
