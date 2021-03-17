@@ -42,3 +42,11 @@
 * (20) https://nodejs.dev/learn/the-v8-javascript-engine
 * (21) https://www.mindinventory.com/blog/python-vs-node-js/
 * (22) https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir
+
+
+<h3>Sources pour le choix d'une base de données relationnelle ou non</h3>
+
+* https://waytolearnx.com/2019/03/difference-entre-sql-et-nosql.html
+* https://www.upwork.com/resources/sql-vs-nosql-databases-whats-the-difference?vt_cmp=11384804789&vt_adg=113089129402&vt_src=google&vt_kw=&vt_device=c&utm_source=google&utm_campaign=11384804789&utm_medium=paidsearch&gclid=Cj0KCQjwrsGCBhD1ARIsALILBYoniIR_hPA0foDpeWLZOk9Ze1Ztd2CnWjVkkC4FI1ay_1QBtTCDSKoaArXtEALw_wcB
+* https://www.cartelis.com/blog/choix-base-de-donnees/
+* http://www.arcadedatabase.com
