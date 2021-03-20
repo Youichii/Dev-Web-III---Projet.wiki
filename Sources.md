@@ -5,6 +5,9 @@
 * https://www.youtube.com/watch?v=w7ejDZ8SWv8&t=2734s&ab_channel=TraversyMedia -> vidéo pour comprendre le fonctionnement de React
 * https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1 -> suite de vidéos pour comprendre le fonctionnement de React
 
+<h3>Reprise de code</h3>
+* https://www.developpez.net/forums/d564107/javascript/general-javascript/script-transformer-minutes-heures-minutes/ -> code conversion minutes en heures - minutes
+
 
 <h3>Workflow Git</h3>
 
