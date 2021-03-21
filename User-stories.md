@@ -200,6 +200,42 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 <br>je souhaite avoir un compteur de visiteurs
 > <br>afin de surveiller l’activité de mon site.
 
+<details>
+<summary>Détails de la user story</summary>
+
+<h3>1. Critères d'acceptation</h3>
+En tant qu'administrateur, je m'attends à ce que lorsque je vais sur la page des statistiques, je puisse voir des statistiques du nombre de personnes allant sur le site.
+
+<h3>2. Objectif et intérêt de la US</h3>
+La US permet à l'administrateur d'avoir un retour quant à l'activité de son site, afin de pouvoir s'améliorer pour essayer d'attirer plus de monde.
+
+<h3>3. Prérequis à la réalisation de cette US</h3>
+Pour réaliser cette requête, il est nécessaire de d'abord avoir un domaine joignable, afin que les gens puissent s'y rendre. L'implémentation de la page d'accueil est également nécessaire. Il faut également se renseigner à propos de Google Analitics, et comprendre comment il va être implémenter.
+
+<h3>4. Emplacement de la fonctionnalité</h3>
+Cette fonctionnalité se trouve sur une partie de la page reprenant différentes statistiques (/statistiques).
+
+<h3>5. Maquettes</h3>
+<details>
+<summary>voir plus</summary>
+
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/src/img/Stat.jpg)
+
+</details>
+
+<h3>6. Développement des différents champs présents</h3>
+
+<h3>7. API</h3>
+
+<h3>8. Librairies nécessaires / particularités techniques</h3>
+
+<h3>9. En cas de réussite</h3>
+
+<h3>10. En cas d'erreur</h3>
+
+</details>
+
+
 # 11. Newsletters
 > En tant que patron du restaurant, 
 <br>je voudrais pouvoir envoyer des newsletters à mes clients 
