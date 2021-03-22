@@ -89,6 +89,70 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 <details>
   <summary>Détails de la user story</summary>
+
+## Attentes du Responsable : <br>
+
+### **1) Critères d'acceptations** :<br>
+
+En temps que responsable, je m'attends à ce que lorsque le client clique sur le bouton "envoyer", il soit redirigé vers la page d'accueil et qu'il reçoive un mail de validation. <br>
+En temps que responsable, je m'attends à ce que lorsque le client clique sur le bouton "supprimer", il soit redirigé vers la page d'accueil sans recevoir de mail de validation.<br>
+_//En temps que responsable, je m'attends à ce que lorsque le client modifie les //quantités de ses articles, le total s'adapte._
+_// A mettre ?_ <br>
+
+### **2) Explication textuelle** : <br>
+
+- La page doit posséder : 
+
+   - Un espace dans lequel le client peut visualiser l'ensemble de sa commande avant de la valider. Dans cette zone, il à encore la possibilité de 
+     modifier sa commande (supprimer un article, en augmenter la quantité) via un bouton incrémenteur. <br>
+   - Le client pourra y vérifier la somme par article (quantité x prix) ainsi que le total de la commande.<br>
+   - Un espace dans lequel le client va pouvoir configurer ses paramètres de commande. Le client devra choisir une heure de livraison depuis un menu 
+     déroulant et un moyen de réception de la commande (A domicile ou A enlever au magasin) Required via deux boutons radio :<br>
+
+        - Si il choisit de sélectionner la livraison à domicile, le client devra renseigner les paramètres suivants (les champs à remplir n'apparaissent 
+          que lorsque le bouton radio a été activé):<br>
+                - Adresse du client _Required_ dans un champs texte.<br>
+                - Commentaire sur l'adresse (Indications supplémentaires si difficile à trouver) _Facultatif_ dans un champs texte.<br>
+                - Moyen de payement (Liquide, Ban contact, Visa..) _Required_<br>
+        - Si il choisit de sélectionner la livraison à domicile, il n'aura pas de champs supplémentaires à renseigner.
+   - Un espace commentaire est déployé pour accompagner la commande dans lequel il sera indiqué un quelconque commentaire alimentaire (Une allergie, un 
+     aliment que l'on aime pas...)_Facultatif_<br>
+   - Deux boutons seront finalement mis à la disposition du client :
+
+       - Le premier est "Envoyer" c'est pour validation la commande. (retour à l'accueil avec un mail de confirmation de commande)<br>
+       - Le second est "Annuler" c'est pour annuler la commande (retour à l'accueil sans mail de confirmation de commande)<br>
+ 
+- La mise en page :
+
+   - Mise en évidence du résumé de la commande et du prix.<br>
+   - Cadre des commentaires accessibles.<br>
+   - Indictions sur la commande regroupé.<br>
+
+### **3) Prérequis** :
+
+   - Avant que cette page soit fonctionnelle, elle doit être liée à la base de donnée ainsi qu'à la page du menu.<br>
+   - Avant que cette page soit fonctionnelle, l'API reste doit être mise en place.<br>
+
+### **4) Emplacement** : <br>
+Cette page est disponible depuis la page menu (accessible dans la bannière de validation lorsque l'on clique sur Menu) lorsque l'on clique sur le bouton valider commande.
+
+_5) L'API utilisé :_
+
+_6) Les librairies :_
+
+### **7) Validation** :
+
+Frontend : En cas de validation, le client sera redirigé vers la page d'accueil du restaurent et reçoit un mail de confirmation de sa commande.<br>
+
+Backend : Lors de la validation de la commande, les données vont s'enregistrer dans la base de donnée (table des commandes) et le serveur de mail génère un mail automatique reprenant le résumé de la commande.<br>
+
+### **8) Echec** :
+
+Un message est généré sur la page du client lui indiquant la nature du problème :
+
+ - Le problème vient de lui : Il n'a pas renseigné tous les champs ? Il a entré une adresse non valide ?
+ - Le problème vient de chez nous : On lui dit que le problème ne vient pas de lui et que nous mettons tout en compte pour régler le problème au plus 
+   vite ( Envoyer un mail lorsque le site est de nouveau accessible ? )
 <p><h3>Description : </h3> 
 
 * La page est composée de containers où passent successivement les commandes selon leurs état 
@@ -110,6 +174,7 @@ d’avancement :
 > * En tant que staff du restaurant, 
 <br> je m’attends à ce que quand j’appuie sur le bouton ‘done’, 
 ><br>les commandes passent du container ‘en préparation’ à l’historique.
+
 
 </details>
 
