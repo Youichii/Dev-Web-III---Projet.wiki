@@ -97,7 +97,7 @@ L'un des principaux avantages de **Ruby On Rails** est qu'il est facile à appre
 
 ## Express.js 
 
-ExpressJs est le framework standard utilisé pour construire des applications web basées sur Node.js. 
+ExpressJS est un framework minimaliste. Très léger, il apporte peu de surcouches pour garder des performances optimales et une exécution rapide. Express ne fournit que des fonctionnalités d’application web (et mobile) fondamentales, mais celles-ci sont extrêmement robustes et ne prennent pas le dessus sur les fonctionnalités natives de NodeJS. Il peut être complété par de nombreuses librairies disponibles sur npm.
 
 ### Avantages 
 
@@ -144,7 +144,7 @@ Total.Js est un framework JS qui possède des modules qui permettent une meilleu
 
 ## React
 
-React est un framework front-end qui facilite la création d'interfaces utilisateurs interactives. 
+React.Js, est une technologie Javascript, mais il ne s’agit pas d’un framework à proprement parler. En fait, il s’agit plus d’une librairie open source qui permet de construire des interfaces utilisateur dynamique. C'est une librairie maintenue par un grand nombres de développeurs indépendants. Pour coder en React, il faut avoir de bonnes bases de javascript. Ce sont les équipes de Facebook qui sont à l’origine de cette plateforme. En effet, c’est en 2013 qu’est né React.
 
 ### Avantages
 
