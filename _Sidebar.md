@@ -9,7 +9,7 @@
 
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/User-stories">User stories</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies">Technologies choisies</a>
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#api">API</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/API">API</a>
 
 
 <h1>Informations supplémentaires</h1>
