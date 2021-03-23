@@ -103,3 +103,8 @@
 * https://fr.quora.com/Que-pensent-les-d%C3%A9veloppeurs-de-Visual-Studio-Code
 * https://fr.capterra.be/reviews/186634/visual-studio-code
 * https://stackshare.io/visual-studio-code
+
+
+<h3>API</h3>
+
+* https://learning.postman.com/docs/publishing-your-api/documenting-your-api/#documenting-an-existing-collection
