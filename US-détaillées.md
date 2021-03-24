@@ -108,7 +108,7 @@ Un message est généré sur la page du client lui indiquant la nature du probl�
 
 # 9. Modification des informations
 > En tant que patron du restaurant, 
-<br>, je souhaite pouvoir modifier des informations telles que les menus et horaire sur le site 
+<br>, je souhaite pouvoir modifier des informations telles que les menus, les horaires, le numéro de téléphone, l'adresse mail, le rayon de livraison et les photos de la page d'accueil sur le site 
 > <br>afin qu’il reste d’actualité.
 
 <details>
@@ -122,7 +122,7 @@ Le patron change souvent ses menus ainsi que les photos et les heures d'ouvertur
 
 En tant qu'administrateur, 
 <br>je m'attends à ce que lorsque je vais sur la page "Modifications", 
-<br>je puisse avoir accès aux champs de modifications des photos, menus et horaires.
+<br>je puisse avoir accès aux champs de modifications des photos, menus, horaires, contacts et rayon de livraison.
 
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
@@ -147,7 +147,7 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 
 <details>
 <summary>voir plus</summary>
-https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Capture_d’écran_2021-02-24_à_10.28.05.png
+![maquette](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Capture_d’écran_2021-02-24_à_10.28.05.png)
 
 
 </details>
@@ -160,17 +160,27 @@ https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/
 <br>- Un champs text pour le descriptif de chaque plat
 <br>- Un champs text pour le prix de chaque plat
 <br>- idem pour les boissons
+<br>- Un champs text pour l'adresse mail
+<br>- Un champs text (avec un format spécifique pour les numéros) pour le numéro de téléphone,
+<br>- Un champs text pour le rayon de livraison
 <br>- Un bouton pour importer des photos depuis l'ordinateur.
+<br> Un bouton "Supprimer" à côté de chaque photo déjà existante,
+<br>- Un bouton "Supprimer" à côté de chaque plat déjà existant,
 <br>- Un bouton "Modifier" de type onsubmit pour enregistrer les horaires,
 <br>- Un bouton "Modifier" de type onsubmit pour enregistrer les menus,
 <br>- Un bouton "Modifier" de type onsubmit pour enregistrer les photos.
-Lorsqu'on clique sur un bouton "Modifier", les modifications seront directement envoyées à la base de données. Cette dernière remplacera les anciennes informations par les nouvelles.
+<br>- Un bouton "Modifier" de type insubmit pour enregistrer le numéro de téléphone et l'adresse mail,
+<br>- Un bouton "Modifier" de type insubmit pour enregistrer rayon de livraison.
+
+Lorsqu'on clique sur un bouton "Modifier" ou "Supprimer", les modifications seront directement envoyées à la base de données. Cette dernière remplacera les anciennes informations par les nouvelles.
  
 
 <h3>7. API</h3>
-
-
-
+Il faudra un GET pour récupérer les horaires de la table. Un PUT permettra de modifier les horaires dans la table et un POST pour envoyer les modifications.
+Il faudra un GET pour récupérer les menus de la table, un PUT pour les modifier de la table, un DELETE pour en supprimer et un POST pour envoyer les modifications.
+Il faudra un GET pour récupérer les photos de la table, un PUT pour les modifier de la table, un DELETE pour les supprimer et un POST pour envoyer les nouvelles photos.
+Il faudra un GET pour récupérer le numéro de téléphone et l'adresse mail de la table, un PUT pour les modifier de la table et un POST pour envoyer les nouvelles données.
+Il faudra un GET pour récupérer le rayon de livraison, un PUT pour le modifier de la table et un POST pour envoyer la nouvelle donnée dans la table.
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
