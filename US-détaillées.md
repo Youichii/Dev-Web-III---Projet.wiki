@@ -72,39 +72,42 @@ En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
 
 
 
-# 9. blbl
+# 9. Modification des informations
 > En tant que patron du restaurant, 
-<br>je voudrais collecter des statistiques à propos des visiteurs 
-> <br>afin d’adapter au mieux mes services.
+<br>, je souhaite pouvoir modifier des informations telles que les menus et horaire sur le site 
+> <br>afin qu’il reste d’actualité.
 
 <details>
 <summary>Détails de la user story</summary>
 
 <h3>1. Objectif et intérêt de la US</h3>
 
-La US permet à l'administrateur d'avoir un retour quant à l'activité de son site, afin de pouvoir s'améliorer pour essayer d'attirer plus de monde. <br>
-C'est un outil très utile dans le cadre du marketing, afin de mesurer le retour sur investissement de différentes actions marketing. <br>
-L'administrateur peut également vérifier que son site est un bon invertissement.
+Le patron change souvent ses menus ainsi que les photos et les heures d'ouverture. Il souhaite le faire de manière facile et sans devoir à chaque fois faire appel à nous pour lui apporter les modifications. De plus notre client ne s'y connait pas en informatique et en programmation, c'est pourquoi il souhaite pouvoir le faire directement via le site.
 
 <h3>2. Critères d'acceptation</h3>
 
 > En tant qu'administrateur, 
-<br>je m'attends à ce que lorsque je vais sur la page des statistiques, 
-> <br>je puisse voir des statistiques du nombre de personnes allant sur le site.
+<br>je m'attends à ce que lorsque je vais sur la page "Modifications", 
+> <br>je puisse avoir accès aux champs de modifications des photos, menus et horaires.
 
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
 
-Pour réaliser cette requête, il est nécessaire de d'abord avoir un domaine joignable, afin que les gens puissent s'y rendre. <br>
-L'implémentation de la page d'accueil est également nécessaire afin qu'ils aient une page sur laquelle atterir. <br>
-De plus, il faut se renseigner à propos de Google Analitics, et puis l'implémenter.
+Avant de pouvoir permettre au patron de modifier quoi que ce soit il faudra lui créer un compte administrateur dont il sera le seul à l'utiliser. Ce compte, une fois connecté, lui ouvrira des pages et des sections dont lui seul peut voir.
 
+Taches techniques
+-La base de données doit être fonctionnelle
+-La connexion au serveur
+-Lier la base de donnée au site
+-Architecture SQL
+-Création du compte admin avec mot de passe
+
+US
+-Connexion
 
 <h3>4. Emplacement de la fonctionnalité</h3>
 
-Les informations concernant cette US se trouvent sur une partie de la page reprenant différentes statistiques (/statistiques). <br>
-Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
-
+L'accès à la page HTML "Modifications" sera visible sur la bannière uniquement après une connexion réussite avec le compte administrateur. Qu'on se trouve sur la page d'accueil ou autre, il suffit de cliquer sur "Modification" de la bannière et nous serons directement redirigé vers la page relative aux modifications.
 
 <h3>5. Maquettes</h3>
 
@@ -118,30 +121,41 @@ Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
 
 <h3>6. Développement des différents champs présents</h3>
 
-Afficher un graphe qui reprend l'activité du site (possibilité par journée, par semaine, par mois et par an). <br>
-Les données affichées sont proviennent de google analitics
+- Deux champs text (matin et soirée) pour chaque jour de la semaine. Les champs seront remplis par défaut avec les heures actuelles.
+- Un champ text pour le titre de chaque plat
+- Un champs text pour le descriptif de chaque plat
+- Un champs text pour le prix de chaque plat
+- idem pour les boissons
+- Un bouton "Modifier" de type onsubmit à la fin du formulaire pour enregistrer les modifications et les apporter à la base de données.
+-Un bouton pour importer des photos depuis l'ordinateur.
 
 
 <h3>7. API</h3>
 
-Utilisation de google analitics (se fait via un code à placer dans le html)
+
 
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
-Il faut travailler avec Google Analitics et l'implémenter dans le code.
-
+/
 
 <h3>9. En cas de réussite</h3>
 
-En cas de réussite, les statistiques affichent le nombre de personnes présente sur le site (possibilité par journée, par semaine, par mois et par an). <br>
-Par défaut, c'est par journée que cela s'affiche. <br>
-De plus, les données sont stockées dans la base de données.
+Une fois connecté, le patron aura accès à une page HTML dédiée aux modifications qu'il souhaite apporter. Sur cette page il y aura:
+-une section pour modifier les horaires,
+-une section pour modifier les menus,
+-une section pour modifier les photos.
 
+Ces modification seront directement modifiées dans la base de données grâce a un API
+Lorsque le patron aura cliquer sur les boutons "Modifier" un message d'alerte apparaîtra lui indiquant "Les modifications ont bien été enregistrés."
+En rafraîchissant la page il devra voir les nouveautés qu'il a apportées. 
 
 <h3>10. En cas d'erreur</h3>
 
-En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
+Un message d'alerte apparaîtra lui indiquant "Erreur, les modifications n'ont pas pues être enregistrées." 
+
+Aucune modification ne sera visible si on réactualise la page.
+
 
 </details>
 
