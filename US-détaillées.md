@@ -113,8 +113,8 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 
 <details>
 <summary>voir plus</summary>
+EVERYTHING_BUT_REACT/DocumentsWiki/Capture_d’écran_2021-02-24_à_10.28.05.png
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/src/img/Stat.jpg)
 
 </details>
 
