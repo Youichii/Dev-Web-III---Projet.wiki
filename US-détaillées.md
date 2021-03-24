@@ -96,14 +96,14 @@ En tant qu'administrateur,
 Avant de pouvoir permettre au patron de modifier quoi que ce soit il faudra lui créer un compte administrateur dont il sera le seul à l'utiliser. Ce compte, une fois connecté, lui ouvrira des pages et des sections dont lui seul peut voir.
 
 Taches techniques
--La base de données doit être fonctionnelle
--La connexion au serveur
--Lier la base de donnée au site
--Architecture SQL
--Création du compte admin avec mot de passe
+<br>-La base de données doit être fonctionnelle
+<br>-La connexion au serveur
+<br>-Lier la base de donnée au site
+<br>-Architecture SQL
+<br>-Création du compte admin avec mot de passe
 
 US
--Connexion
+<br>-Connexion
 
 <h3>4. Emplacement de la fonctionnalité</h3>
 
@@ -137,7 +137,7 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
-/
+Nous n'utiliseront aucune librairie spécifique pour cette US.
 
 <h3>9. En cas de réussite</h3>
 
