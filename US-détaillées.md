@@ -255,9 +255,14 @@ En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
 
 <h3>1. Objectif et intérêt de la US</h3>
 
-La US permet à l'administrateur d'avoir un retour quant à l'activité de son site, afin de pouvoir s'améliorer pour essayer d'attirer plus de monde. <br>
-C'est un outil très utile dans le cadre du marketing, afin de mesurer le retour sur investissement de différentes actions marketing. <br>
-L'administrateur peut également vérifier que son site est un bon invertissement.
+Cette User Story sera définie par une page web uniquement accessible par le patron du restaurant après s’être connecté avec ses identifiants personnels. Un onglet “Communauté” lui sera alors accessible dans le menu de navigation du site web. 
+Une fois sur cette page, le patron pourra voir l’ensemble de ses clients inscrits sur son site. Il pourra en voir 9 par page et disposera de flèches sur les côtés afin d’afficher d’autre clients. Pour faciliter sa recherche, il y aura la possibilité de filtrer plus précisément pour trouver un client spécifique (ou un groupe de client) selon sa localité, son nom/prénom et selon sa popularité auprès du restaurant (blacklisté ou non). 
+
+Le patron sera également capable d’ajouter un commentaire sur le client de son choix (par exemple pour signaler une remarque ou autre) et/ou s'il le souhaite, marqué un client comme “blacklisté”. 
+
+L’objectif de cette page est donc d’avoir une vue d’ensemble des clients de son restaurant et de noter au fur à mesure si des clients commettent des infractions (fausse commande, spam, …) envers son établissement (ou au contraire, placer une note positive). 
+
+Il est également à noter que lorsqu’un client sera blacklisté, il pourra toujours accéder à son compte mais sera incapable de passer commande et verra un message sur son profil personnel de la raison pour laquelle il n’est plus capable de passer commande. 
 
 <h3>2. Critères d'acceptation</h3>
 
@@ -267,16 +272,29 @@ L'administrateur peut également vérifier que son site est un bon invertissemen
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
 
-Pour réaliser cette requête, il est nécessaire de d'abord avoir un domaine joignable, afin que les gens puissent s'y rendre. <br>
-L'implémentation de la page d'accueil est également nécessaire afin qu'ils aient une page sur laquelle atterir. <br>
-De plus, il faut se renseigner à propos de Google Analitics, et puis l'implémenter.
+Afin que cette US puisse être menée à bien, il faut au préalable avoir réalisé : 
+
+* Le système d’inscription/connexion (US7) 
+
+* Un accès admin spécifique pour le parton lorsqu'il rentre un identifiant et mdp correspondant (TT + US9) 
+
+* Un serveur de contact afin qu’un mail puisse s’envoyer aux clients blacklistés (TT) 
+
+* La base de données avec les tables spécifiques et les informations à jour des clients (TT) 
+
+* La barre de navigation et le pied de page en tant que “components” React (TT)
 
 
 <h3>4. Emplacement de la fonctionnalité</h3>
 
-Les informations concernant cette US se trouvent sur une partie de la page reprenant différentes statistiques (/statistiques). <br>
-Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
+On pourra accéder à cette fonctionnalité de 2 manières. La seule condition est qu’il faut être connecté avec des identifiants correspondant à ceux du patron. 
 
+ 
+Un bouton “Communauté” sera implémenté dans la barre de navigation et qui sera donc accessible quelle que soit la page où se trouve la patron (car la barre de navigation reste la même, seul l’onglet ou l’on se trouve sera souligné dans la barre de navigation pour plus de clarté). Ce sera donc dans les “components” de React, celui de la barre de navigation plus précisément, que ce bouton sera implémenté. 
+
+Le patron peut également y accéder directement avec l’url de la page (qui devrait ressembler à www.chickandfish.be/communauté) à condition qu’il soit connecté. 
+
+La US sera codée dans /client/public/communaute.html et /client/src/communaute.js/css 
 
 <h3>5. Maquettes</h3>
 
@@ -290,29 +308,72 @@ Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
 
 <h3>6. Développement des différents champs présents</h3>
 
-Afficher un graphe qui reprend l'activité du site (possibilité par journée, par semaine, par mois et par an). <br>
-Les données affichées sont proviennent de google analitics
+* La barre de navigation est un composant à réutiliser (avec React) 
+
+* Les informations des clients sont des données à importer de la base de données 
+
+* La section “commentaire” disponible pour chaque client, est un champ de type “string” que le patron pourra choisir de remplir comme bon lui semble (une limite de 500 caractères peut être imposée) 
+
+* Chaque client sera composé d’un formulaire (balise form) de 2 valeurs. Une pour le commentaire et une pour le “Blacklist” 
+
+* Le bouton à coté de “Blacklister ?”sera de type radio et sera coché pour un “TRUE” et non coché pour un “FALSE” 
+
+* “Sauvegarder” est un bouton qui enverra tous les champs du formulaire pour les mettre à jour dans la base de données (donc uniquement commentaire et blacklister) 
+
+* La barre de recherche est composée de : 
+
+    > Nom : string qui recherche les personnes au nom correspondant 
+
+    > Prénom : string qui recherche les personnes au nom correspondant 
+
+    > Localité : integer qui recherche les personnes de cette localité 
+
+    > Numéro : string qui recherche les personnes avec ce numéro de gsm/téléphone 
+
+    > Blacklisté : input de type radio avec deux options (OUI ou NON) qui filtre les personnes blacklistées ou non 
+
+    > Recherche : input de type bouton qui va appliquer les filtres ci-dessus et retourner la recherche correspondante 
+
+  Ce système de filtre permet la recherche d’une ou plusieurs personne(s), les filtres peuvent se cumuler pour affiner la recherche. 
+
+* Le pied de page (footer) est également un composant React à implémenter. 
 
 
 <h3>7. API</h3>
 
-Utilisation de google analitics (se fait via un code à placer dans le html)
+Il y aura 3 API ; 
 
+* La première sera lors d’un clic sur l’onglet “communauté”. Il enverra une requête GET sur api/communaute/ afin d’afficher dynamiquement tous les clients enregistrés dans la BD et également afficher le code statique de la page HTML.  
+
+ 
+
+* La suivante sera lors d’une recherche de clients spécifiques, lors d’un clic sur le bouton “rechercher”, une requête GET s’enverra sur api/communaute/filter avec les paramètres choisis dans la barre de recherche et effectuera une requête SQL sur la base de données (SELECT …) en fonction de ces paramètres et renverra la table avec les clients voulus 
+
+ 
+
+* Enfin la dernière API sera lors de l’ajout/modification d’un commentaire sur un client et de la modification de son statut (blacklisté), lorsque le patron clic sur le bouton “enregistrer en dessous d’un profil client. Cette requête enverra un POST sur api/communaute/update et le server-side enverra un requête SQL (UPDATE TABLE …) avec les nouveautés apportées au client spécifique. 
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
-Il faut travailler avec Google Analitics et l'implémenter dans le code.
+Aucune librairie externe ne doit être utilisée pour réaliser cette fonctionnalité. Il faut juste utiliser du CSS/HMTL pour la forme, du JS/AJAX pour les connectivités avec la DB, utiliser node.js (+ son framework express.js) pour le backend et React pour le frontend. 
 
 
 <h3>9. En cas de réussite</h3>
 
-En cas de réussite, les statistiques affichent le nombre de personnes présente sur le site (possibilité par journée, par semaine, par mois et par an). <br>
-Par défaut, c'est par journée que cela s'affiche. <br>
-De plus, les données sont stockées dans la base de données.
+En cas de réussite (chargement de page ou modification de client), le patron sera dirigé sur la page communauté, avec les informations de ses clients mises à jour. 
 
+Lors de l’application d’un filtre, la page chargera automatiquement les clients filtrés, sans rafraichir la page. 
 
 <h3>10. En cas d'erreur</h3>
 
-En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
+Si un client ou tout autre personne non-autorisée tente d’accéder à cette page via l’url (www.chickandfish.be/communauté Par exemple), il ne doit pas pouvoir voir le contenu de cette page. Il doit soit être redirigé vers la page de connexion/inscription soit obtenir un message d’erreur sur la page communauté tel que “Personne non-autorisée, vous devez vous connectez en tant qu’administrateur pour avoir accès à cette page.”  
+
+ 
+
+Le champs “commentaire” de chaque client, doit contenir l’attribut nécessaire (maxlength=”value” en HTML) pour limiter le nombre de caractères que le patron peut entrer afin que ce nombre correspondent à celui de la case prévue à cet effet dans la base de données afin d’éviter toute erreur d’encodage. De plus, tout le commentaire sera converti en string afin que le type du commentaire soit toujours en string, pour que la base de données reçoive également le bon type (si le patron encode un 18, le résultat est : “18”) 
+
+ 
+
+Si la recherche de personnes spécifiques avec la barre de recherche n’aboutit à aucune personne, un message doit s’afficher précisant que, par exemple, “cette recherche ne correspond à aucune personne”. 
 
 </details>
