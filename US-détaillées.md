@@ -43,14 +43,13 @@ Avant que cette page soit fonctionnelle, la barre de navigation doit être mise 
 Avant que cette page soit fonctionnelle, l'API rest doit être mise en place.<br><br>
 Avant que cette page soit fonctionnelle, elle doit être connecté : <br>	
 - Au serveur 
-- A la bade donnée
+- A la base de données
 - A la page du Menu 
 Pour que le client puisse acceder à cette page : Il doit être connecté à son compte.<br> 
 <h3>4. Emplacement de la fonctionnalité</h3>
 
 Cette page est disponible depuis la page menu (accessible dans la bannière de validation lorsque l'on clique sur Menu) lorsque l'on clique sur le bouton valider commande.<br><br>
 Cette page est disponible depuis l'URL. <br>
-
 
 <h3>5. Maquettes</h3>
 
@@ -60,6 +59,7 @@ Cette page est disponible depuis l'URL. <br>
 ![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Maquette_Panier_us3.png)
 
 </details>
+
 
 
 <h3>6. Développement des différents champs présents</h3>
@@ -124,7 +124,6 @@ En tant qu'administrateur,
 <br>je m'attends à ce que lorsque je vais sur la page "Modifications", 
 <br>je puisse avoir accès aux champs de modifications des photos, menus, horaires, contacts et rayon de livraison.
 
-
 <h3>3. Prérequis à la réalisation de cette US</h3>
 
 Avant de pouvoir permettre au patron de modifier quoi que ce soit il faudra lui créer un compte administrateur dont il sera le seul à l'utiliser. Ce compte, une fois connecté, lui ouvrira des pages et des sections dont lui seul peut voir.
@@ -149,9 +148,7 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 <summary>voir plus</summary>
 ![maquette](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Capture_d’écran_2021-02-24_à_10.28.05.png)
 
-
 </details>
-
 
 <h3>6. Développement des différents champs présents</h3>
 
@@ -173,7 +170,6 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 <br>- Un bouton "Modifier" de type insubmit pour enregistrer rayon de livraison.
 
 Lorsqu'on clique sur un bouton "Modifier" ou "Supprimer", les modifications seront directement envoyées à la base de données. Cette dernière remplacera les anciennes informations par les nouvelles.
- 
 
 <h3>7. API</h3>
 Il faudra un GET pour récupérer les horaires de la table. Un PUT permettra de modifier les horaires dans la table.
@@ -209,14 +205,15 @@ Aucune modification ne sera visible si on réactualise la page.
 
 # 11. Compteur visiteurs
 > En tant que patron du restaurant, 
-<br>je voudrais collecter des statistiques à propos des visiteurs 
-> <br>afin d’adapter au mieux mes services.
+<br>je souhaite avoir un compteur de visiteurs
+> <br>afin de surveiller l’activité de mon site et de pouvoir adapter au mieux mes services.
 
 <details>
 <summary>Détails de la user story</summary>
 
 <h3>1. Objectif et intérêt de la US</h3>
 
+La US consiste donc en  l'implémentation d'un compteur de visiteur.
 La US permet à l'administrateur d'avoir un retour quant à l'activité de son site, afin de pouvoir s'améliorer pour essayer d'attirer plus de monde.<br>
 C'est un outil très utile dans le cadre du marketing, afin de mesurer le retour sur investissement de différentes actions marketing.<br>
 L'administrateur peut également vérifier que son site est un bon invertissement.
@@ -245,7 +242,9 @@ Et pour finir, la barre de navigation doit être créée afin de pouvoir se rend
 <h3>4. Emplacement de la fonctionnalité</h3>
 
 Les informations concernant cette US se trouvent sur une partie de la page reprenant différentes statistiques (/statistiques). Il est donc possible d'accéder à cette page soit via la barre de navigation, soit en tapant l'URL adéquate directement dans la barre de recherche.<br>
-Le compteur de visiteur est implémenté dans le code html de la page d'accueil. Le graphe ne prend pas toute la page, il occupe la plage en haut à gauche.
+Le compteur de visiteur est implémenté dans le code html de la page d'accueil. Le graphe ne prend pas toute la page, il occupe la plage en haut à gauche. <br>
+Il est nécessaire d'avoir les permissions requises pour accéder à cette url (/statistiques). Dans le cas où une personne ne possédant pas les permissions adéquates tente d'y accéder, un message d'erreur lui est renvoyé. <br>
+Les permissions nécessaires sont identifiées par un username et password spécifiques.
 
 <h3>5. Maquettes</h3>
 
@@ -353,11 +352,9 @@ Afin que cette US puisse être menée à bien, il faut au préalable avoir réal
 
 * La barre de navigation et le pied de page en tant que “components” React (TT)
 
-
 <h3>4. Emplacement de la fonctionnalité</h3>
 
 On pourra accéder à cette fonctionnalité de 2 manières. La seule condition est qu’il faut être connecté avec des identifiants correspondant à ceux du patron. 
-
  
 Un bouton “Communauté” sera implémenté dans la barre de navigation et qui sera donc accessible quelle que soit la page où se trouve la patron (car la barre de navigation reste la même, seul l’onglet ou l’on se trouve sera souligné dans la barre de navigation pour plus de clarté). Ce sera donc dans les “components” de React, celui de la barre de navigation plus précisément, que ce bouton sera implémenté. 
 
@@ -373,7 +370,6 @@ La US sera codée dans /client/public/communaute.html et /client/src/communaute.
 ![maquette_logo](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/maquette_commu.png)
 
 </details>
-
 
 <h3>6. Développement des différents champs présents</h3>
 
@@ -407,25 +403,19 @@ La US sera codée dans /client/public/communaute.html et /client/src/communaute.
 
 * Le pied de page (footer) est également un composant React à implémenter. 
 
-
 <h3>7. API</h3>
 
 Il y aura 3 API ; 
 
 * La première sera lors d’un clic sur l’onglet “communauté”. Il enverra une requête GET sur api/communaute/ afin d’afficher dynamiquement tous les clients enregistrés dans la BD et également afficher le code statique de la page HTML.  
 
- 
-
 * La suivante sera lors d’une recherche de clients spécifiques, lors d’un clic sur le bouton “rechercher”, une requête GET s’enverra sur api/communaute/filter avec les paramètres choisis dans la barre de recherche et effectuera une requête SQL sur la base de données (SELECT …) en fonction de ces paramètres et renverra la table avec les clients voulus 
-
- 
 
 * Enfin la dernière API sera lors de l’ajout/modification d’un commentaire sur un client et de la modification de son statut (blacklisté), lorsque le patron clic sur le bouton “enregistrer en dessous d’un profil client. Cette requête enverra un POST sur api/communaute/update et le server-side enverra un requête SQL (UPDATE TABLE …) avec les nouveautés apportées au client spécifique. 
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
 Aucune librairie externe ne doit être utilisée pour réaliser cette fonctionnalité. Il faut juste utiliser du CSS/HMTL pour la forme, du JS/AJAX pour les connectivités avec la DB, utiliser node.js (+ son framework express.js) pour le backend et React pour le frontend. 
-
 
 <h3>9. En cas de réussite</h3>
 
@@ -437,11 +427,7 @@ Lors de l’application d’un filtre, la page chargera automatiquement les clie
 
 Si un client ou tout autre personne non-autorisée tente d’accéder à cette page via l’url (www.chickandfish.be/communauté Par exemple), il ne doit pas pouvoir voir le contenu de cette page. Il doit soit être redirigé vers la page de connexion/inscription soit obtenir un message d’erreur sur la page communauté tel que “Personne non-autorisée, vous devez vous connectez en tant qu’administrateur pour avoir accès à cette page.”  
 
- 
-
 Le champs “commentaire” de chaque client, doit contenir l’attribut nécessaire (maxlength=”value” en HTML) pour limiter le nombre de caractères que le patron peut entrer afin que ce nombre correspondent à celui de la case prévue à cet effet dans la base de données afin d’éviter toute erreur d’encodage. De plus, tout le commentaire sera converti en string afin que le type du commentaire soit toujours en string, pour que la base de données reçoive également le bon type (si le patron encode un 18, le résultat est : “18”) 
-
- 
 
 Si la recherche de personnes spécifiques avec la barre de recherche n’aboutit à aucune personne, un message doit s’afficher précisant que, par exemple, “cette recherche ne correspond à aucune personne”. 
 
