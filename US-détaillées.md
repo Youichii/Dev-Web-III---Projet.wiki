@@ -301,7 +301,7 @@ La US sera codée dans /client/public/communaute.html et /client/src/communaute.
 <details>
 <summary>voir plus</summary>
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/src/img/Stat.jpg)
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embeddedchart/80cad3a4-fdf4-4777-b97c-dfab3be0a228" id="DD-mgvffk_BE"></iframe></div>
 
 </details>
 
