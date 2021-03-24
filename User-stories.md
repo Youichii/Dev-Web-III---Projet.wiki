@@ -106,6 +106,8 @@ pour aller à l’accueil, aux informations, à la carte, au panier, et au sign 
 
 </details>
 
+<h6>La description complète et détaillée de la US 3 peut être retrouvée [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/US-d%C3%A9taill%C3%A9es#3--commandes-en-ligne]].</h6>
+
 
 # 4. Organisation commandes
 > En tant que staff du restaurant, 
@@ -299,6 +301,8 @@ Des clients enregistrés ou non enregistrés pourront accéder au site web qui s
 
 </details>
 
+<h6>La description complète et détaillée de la US 9 peut être retrouvée [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/US-d%C3%A9taill%C3%A9es#9-modification-des-informations]].</h6>
+
 
 # 10. Statistiques
 > En tant que patron du restaurant, 
@@ -326,6 +330,8 @@ Des clients enregistrés ou non enregistrés pourront accéder au site web qui s
 * Le patron pour voir un chiffre représentant le nombre de clients qui ont visité son site par mois.</p>
 
 </details>
+
+<h6>La description complète et détaillée de la US 11 peut être retrouvée [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/US-d%C3%A9taill%C3%A9es#11-compteur-visiteurs]].</h6>
 
 
 # 12. Newsletters
@@ -391,5 +397,7 @@ Chacun de ces bloques sont eux-même repris dans le bloc de l'année en cours.</
 > elle soit informée par mail que le restaurant ne souhaite plus faire affaire avec elle lorsqu'elle se connecte. </p>
 
 </details>
+<h6>La description complète et détaillée de la US 14 peut être retrouvée [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/US-d%C3%A9taill%C3%A9es#14-communaut%C3%A9]].</h6>
+
 
 </html>
