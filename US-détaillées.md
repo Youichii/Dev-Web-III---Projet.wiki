@@ -1,7 +1,7 @@
-# 3. 
-> En tant que patron du restaurant, 
-<br>je voudrais collecter des statistiques à propos des visiteurs 
-> <br>afin d’adapter au mieux mes services.
+# 3.  Commandes en ligne
+> En tant que client du restaurant, 
+<br>je voudrais pouvoir passer commande en ligne 
+> <br>afin de pouvoir lancer la préparation de ma commande..
 
 <details>
 <summary>Détails de la user story</summary>
@@ -57,7 +57,7 @@ Cette page est disponible depuis l'URL. <br>
 <details>
 <summary>voir plus</summary>
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/src/img/Stat.jpg)
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Maquette_Panier_us3.png)
 
 </details>
 
