@@ -253,7 +253,7 @@ Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
 <details>
 <summary>voir plus</summary>
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/src/img/Stat.jpg)
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/frontend/src/img/Stat.jpg)
 
 </details>
 
