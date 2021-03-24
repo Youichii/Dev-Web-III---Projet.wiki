@@ -338,8 +338,8 @@ Il est également à noter que lorsqu’un client sera blacklisté, il pourra to
 > Je m’attends à ce que les clients défilent correctement<br>
 > Lorsque je clic sur les flèches de navigation de la page 
 
-> En tant que patron,
-> Je m’attends à ce que les bons clients s’affichent
+> En tant que patron,<br>
+> Je m’attends à ce que les bons clients s’affichent<br>
 > Lorsque j’effectue une recherche d’un client (ou groupe de clients) dans la barre de recherche 
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
