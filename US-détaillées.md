@@ -1,7 +1,7 @@
 # 3.  Commandes en ligne
 > En tant que client du restaurant, 
 <br>je voudrais pouvoir passer commande en ligne 
-> <br>afin de pouvoir lancer la préparation de ma commande..
+> <br>afin de pouvoir lancer la préparation de ma commande.
 
 <details>
 <summary>Détails de la user story</summary>
@@ -203,7 +203,6 @@ Un message d'alerte apparaîtra lui indiquant "Erreur, les modifications n'ont p
 
 Aucune modification ne sera visible si on réactualise la page.
 
-
 </details>
 
 
@@ -269,8 +268,6 @@ Et pour finir, nous retrouvons le pied de page, qui est également un composant 
 /
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
-
-8. Librairies nécessaires / particularités techniques
 
 Il faut travailler avec Google Analitics et l'implémenter dans le code (se fait via un code à placer dans le html).
 
