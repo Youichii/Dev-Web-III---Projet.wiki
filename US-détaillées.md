@@ -290,8 +290,8 @@ En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
 
 
 # 14. Communauté
-> En tant que patron du restaurant,
-> Je souhaite pouvoir retrouver tous les comptes clients 
+> En tant que patron du restaurant,<br>
+> Je souhaite pouvoir retrouver tous les comptes clients<br>
 > Afin de pouvoir gérer la communauté.
 
 <details>
