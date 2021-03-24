@@ -86,9 +86,9 @@ Le patron change souvent ses menus ainsi que les photos et les heures d'ouvertur
 
 <h3>2. Critères d'acceptation</h3>
 
-> En tant qu'administrateur, 
+En tant qu'administrateur, 
 <br>je m'attends à ce que lorsque je vais sur la page "Modifications", 
-> <br>je puisse avoir accès aux champs de modifications des photos, menus et horaires.
+<br>je puisse avoir accès aux champs de modifications des photos, menus et horaires.
 
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
