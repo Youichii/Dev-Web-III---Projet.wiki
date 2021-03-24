@@ -176,11 +176,11 @@ Lorsqu'on clique sur un bouton "Modifier" ou "Supprimer", les modifications sero
  
 
 <h3>7. API</h3>
-Il faudra un GET pour récupérer les horaires de la table. Un PUT permettra de modifier les horaires dans la table et un POST pour envoyer les modifications.
-Il faudra un GET pour récupérer les menus de la table, un PUT pour les modifier de la table, un DELETE pour en supprimer et un POST pour envoyer les modifications.
+Il faudra un GET pour récupérer les horaires de la table. Un PUT permettra de modifier les horaires dans la table.
+Il faudra un GET pour récupérer les menus de la table, un PUT pour les modifier de la table, un DELETE pour en supprimer et un POST pour envoyer un nouveau plat.
 Il faudra un GET pour récupérer les photos de la table, un PUT pour les modifier de la table, un DELETE pour les supprimer et un POST pour envoyer les nouvelles photos.
-Il faudra un GET pour récupérer le numéro de téléphone et l'adresse mail de la table, un PUT pour les modifier de la table et un POST pour envoyer les nouvelles données.
-Il faudra un GET pour récupérer le rayon de livraison, un PUT pour le modifier de la table et un POST pour envoyer la nouvelle donnée dans la table.
+Il faudra un GET pour récupérer le numéro de téléphone et l'adresse mail de la table, un PUT pour les modifier de la table.
+Il faudra un GET pour récupérer le rayon de livraison, un PUT pour le modifier de la table.
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
