@@ -1,4 +1,4 @@
-# 3. Blbl
+# 3. 
 > En tant que patron du restaurant, 
 <br>je voudrais collecter des statistiques à propos des visiteurs 
 > <br>afin d’adapter au mieux mes services.
@@ -8,27 +8,48 @@
 
 <h3>1. Objectif et intérêt de la US</h3>
 
-La US permet à l'administrateur d'avoir un retour quant à l'activité de son site, afin de pouvoir s'améliorer pour essayer d'attirer plus de monde. <br>
-C'est un outil très utile dans le cadre du marketing, afin de mesurer le retour sur investissement de différentes actions marketing. <br>
-L'administrateur peut également vérifier que son site est un bon invertissement.
+Un espace dans lequel le client peut visualiser l'ensemble de sa commande avant de la valider. Dans cette zone, il a encore la possibilité de modifier sa commande (supprimer un article, en augmenter la quantité). <br><br>
+
+Le client pourra y vérifier la somme par article (quantité x prix) ainsi que le total de la commande.<br><br>
+
+Un espace dans lequel le client va pouvoir configurer ses paramètres de commande. Le client devra choisir une heure de livraison et un moyen de réception de la commande (A domicile ou A enlever en magasin):<br><br>
+
+Si il choisit de sélectionner la livraison à domicile, le client devra renseigner les paramètres suivants (les champs à remplir n'apparaissent que lorsque le bouton radio a été activé):<br>
+- Adresse du client.
+- Commentaire sur l'adresse (Indications supplémentaires si difficile à trouver).
+- Moyen de payement (Liquide, Bancontact, Visa..).
+Si il choisit de sélectionner la livraison à domicile, il n'aura pas de champs supplémentaires à renseigner.
+Un espace commentaire est déployé pour accompagner la commande dans lequel il sera indiqué un quelconque commentaire alimentaire (Une allergie, un aliment que l'on aime pas...)<br>
+
+Deux boutons seront finalement mis à la disposition du client :<br>
+- Le premier est "Envoyer" c'est pour validation la commande. (retour à l'accueil avec un mail de confirmation de commande)
+- Le second est "Annuler" c'est pour annuler la commande (retour à l'accueil sans mail de confirmation de commande)
+> 
+La mise en page :
+- Mise en évidence du résumé de la commande et du prix.
+- Cadre des commentaires accessibles.
+- Indictions sur la commande regroupées.
 
 <h3>2. Critères d'acceptation</h3>
 
-En tant qu'administrateur, 
-<br>je m'attends à ce que lorsque je vais sur la page des statistiques, 
-<br>je puisse voir des statistiques du nombre de personnes allant sur le site.
+En tant que client, je m'attends à ce que lorsque je clique sur le bouton "envoyer", je sois redirigé vers la page d'accueil et qu'il reçoive un mail de validation.<br><br>
+En tant que client, je m'attends à ce que lorsque je sur le bouton "supprimer", je sois redirigé vers la page d'accueil sans recevoir de mail de validation.<br><br>
+En tant que client, je m'attends à ce que lorsque je modifie les quantités de ses articles, le total s'adapte dans le recapitulatif de commande. <br><br>
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
 
-Pour réaliser cette requête, il est nécessaire de d'abord avoir un domaine joignable, afin que les gens puissent s'y rendre. <br>
-L'implémentation de la page d'accueil est également nécessaire afin qu'ils aient une page sur laquelle atterir. <br>
-De plus, il faut se renseigner à propos de Google Analitics, et puis l'implémenter.
-
-
+Avant que cette page soit fonctionnelle, la gestion des comptes client doit être opérationnelle.<br><br>
+Avant que cette page soit fonctionnelle, la barre de navigation doit être mise en place. <br><br>
+Avant que cette page soit fonctionnelle, l'API rest doit être mise en place.<br><br>
+Avant que cette page soit fonctionnelle, elle doit être connecté : <br>	
+- Au serveur 
+- A la bade donnée
+- A la page du Menu 
+Pour que le client puisse acceder à cette page : Il doit être connecté à son compte.<br> 
 <h3>4. Emplacement de la fonctionnalité</h3>
 
-Les informations concernant cette US se trouvent sur une partie de la page reprenant différentes statistiques (/statistiques). <br>
-Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
+Cette page est disponible depuis la page menu (accessible dans la bannière de validation lorsque l'on clique sur Menu) lorsque l'on clique sur le bouton valider commande.<br><br>
+Cette page est disponible depuis l'URL. <br>
 
 
 <h3>5. Maquettes</h3>
@@ -43,30 +64,43 @@ Le compteur de visiteur est implémenté dans le code html de la page d'accueil.
 
 <h3>6. Développement des différents champs présents</h3>
 
-Afficher un graphe qui reprend l'activité du site (possibilité par journée, par semaine, par mois et par an). <br>
-Les données affichées sont proviennent de google analitics
-
+- Un incrémenteur pour les quantités d'articles (dans le tableau de commande). 
+- Un menu déroulant pour selectionner l'heure à laquelle la commande doit être prête. (Required)  
+- Deux boutons radio (A domicile ou A enlever en magasin) pour selectionner le type de livraison. (Required)
+- Si le bouton A domicile à été selectionner => Apparitions de 2 champs textes : 
+	- Adresse de livraison (Contient par défault l'adresse du client enregistré dans son compte) (Required - 50 caracteres) 
+	- Commentaire sur l'adresse (Facultatif - 100 caractères)
+                                             => Apparition de 3 boutons radios : 
+	- Les 3 moyens de payements ( Liquide, Bankcontact, Visa) (Required)
+- Un champ text de commentaire sur la commande (Facultatif - 200 caracteres) 
+- Deux boutons (Annuler et Commander) 
 
 <h3>7. API</h3>
 
-Utilisation de google analitics (se fait via un code à placer dans le html)
-
+Fonction Récupérer les valeurs de la table Intermédiaire (Get)<br><br>
+Fonction Modifier les quantités dans la table Intermédiaire (Put)<br><br>
+Fonction Envoyer l'entièreté des informations ( Informations client et Information commande) dans la Table des commandes lorsque l'on clique sur le bouton Commander. (Post)<br><br>
+Fonction Supprimer la ligne de la table Intermédiaire lorsque l'on clique sur le bouton Commander et le bouton Annuler. (Delete) <br><br>
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
-Il faut travailler avec Google Analitics et l'implémenter dans le code.
-
+Il n'y a pas de librairies à utiliser pour cette page. 
 
 <h3>9. En cas de réussite</h3>
 
-En cas de réussite, les statistiques affichent le nombre de personnes présente sur le site (possibilité par journée, par semaine, par mois et par an). <br>
-Par défaut, c'est par journée que cela s'affiche. <br>
-De plus, les données sont stockées dans la base de données.
-
+Frontend : <br>
+En cas de validation, le client sera redirigé vers la page d'accueil du restaurent et recevra un mail de confirmation de sa commande. <br>
+En cas d'annulation, le client sera redirigé vers la page d'accueil du restaurent mais ne recevra pas de mail de confirmation. <br>
+Si le client n'effectue aucune action et quitte la page, la commade reste enregistré dans une table intermédiaire ce qui fait qu'il retrouvera sa commande intact en revenant sur la page. <br><br>
+Backend : <br>
+Lors de la validation de la commande, les données vont s'enregistrer dans la base de donnée (table des commandes) et le serveur de mail génère un mail automatique reprenant le résumé de la commande. 
+(même or validation)
 
 <h3>10. En cas d'erreur</h3>
 
-En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
+Un message est généré sur la page du client lui indiquant la nature du problème : <br>
+- Le problème vient de lui : Il n'a pas renseigné tous les champs ? Il a entré une adresse non valide ?
+- Le problème vient de chez nous : On lui dit que le problème ne vient pas de lui et que nous mettons tout en compte pour régler le problème au plus vite ( Envoyer un mail lorsque le site est de nouveau accessible ? )
 
 </details>
 
