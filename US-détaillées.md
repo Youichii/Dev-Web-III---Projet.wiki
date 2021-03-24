@@ -121,14 +121,17 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 
 <h3>6. Développement des différents champs présents</h3>
 
-- Deux champs text (matin et soirée) pour chaque jour de la semaine. Les champs seront remplis par défaut avec les heures actuelles.
-- Un champ text pour le titre de chaque plat
-- Un champs text pour le descriptif de chaque plat
-- Un champs text pour le prix de chaque plat
-- idem pour les boissons
-- Un bouton "Modifier" de type onsubmit à la fin du formulaire pour enregistrer les modifications et les apporter à la base de données.
--Un bouton pour importer des photos depuis l'ordinateur.
-
+<br>- Deux champs text (matin et soirée) pour chaque jour de la semaine. Les champs seront remplis par défaut avec les heures actuelles.
+<br>- Un champ text pour le titre de chaque plat
+<br>- Un champs text pour le descriptif de chaque plat
+<br>- Un champs text pour le prix de chaque plat
+<br>- idem pour les boissons
+<br>- Un bouton pour importer des photos depuis l'ordinateur.
+<br>- Un bouton "Modifier" de type onsubmit pour enregistrer les horaires,
+<br>- Un bouton "Modifier" de type onsubmit pour enregistrer les menus,
+<br>- Un bouton "Modifier" de type onsubmit pour enregistrer les photos.
+Lorsqu'on clique sur un bouton "Modifier", les modifications seront directement envoyées à la base de données. Cette dernière remplacera les anciennes informations par les nouvelles.
+ 
 
 <h3>7. API</h3>
 
