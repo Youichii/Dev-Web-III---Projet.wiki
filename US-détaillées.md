@@ -432,3 +432,6 @@ Le champs “commentaire” de chaque client, doit contenir l’attribut nécess
 Si la recherche de personnes spécifiques avec la barre de recherche n’aboutit à aucune personne, un message doit s’afficher précisant que, par exemple, “cette recherche ne correspond à aucune personne”. 
 
 </details>
+
+
+<h6>L'ensemble des user stories peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/User-stories]].</h6>
