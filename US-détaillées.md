@@ -14,9 +14,9 @@ L'administrateur peut également vérifier que son site est un bon invertissemen
 
 <h3>2. Critères d'acceptation</h3>
 
-> En tant qu'administrateur, 
+En tant qu'administrateur, 
 <br>je m'attends à ce que lorsque je vais sur la page des statistiques, 
-> <br>je puisse voir des statistiques du nombre de personnes allant sur le site.
+<br>je puisse voir des statistiques du nombre de personnes allant sur le site.
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
 
