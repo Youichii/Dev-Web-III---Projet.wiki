@@ -310,21 +310,37 @@ Il est également à noter que lorsqu’un client sera blacklisté, il pourra to
 
 <h3>2. Critères d'acceptation</h3>
 
-En tant que patron je m’attends à avoir accès à “communauté” lorsque je me connecte avec des identifiants avec des accès d’administrateur 
+> En tant que patron, <br>
+> Je m’attends à avoir accès à “communauté”<br>
+> lorsque je me connecte avec des identifiants avec des accès d’administrateur 
 
-En tant que patron, je m’attends à être correctement redirigé vers la page de mes clients lorsque je clic sur le bouton “communauté” de la navigation 
+> En tant que patron,<br>
+> Je m’attends à être correctement redirigé vers la page de mes clients<br>
+> Lorsque je clic sur le bouton “communauté” de la navigation 
 
-En tant que patron, je m’attends à voir tous mes clients avec leurs informations à jours lorsque je suis sur la page de la communauté 
+> En tant que patron,<br>
+> Je m’attends à voir tous mes clients avec leurs informations à jours<br>
+> Lorsque je suis sur la page de la communauté 
 
-En tant que patron je m’attends à ce que les clients que je désire blacklister et leur(s) commentaire(s) personnel s’affichent correctement en fonction de ce que j’ai choisi lorsque j’appuie sur le bouton “enregistrer” du client choisi 
+> En tant que patron,
+> Je m’attends à ce que les clients que je désire blacklister et leur(s) commentaire(s) personnel s’affichent correctement en fonction de ce que j’ai choisi
+> Lorsque j’appuie sur le bouton “enregistrer” du client choisi 
 
-En tant que patron, je m’attends à ce que les clients que j’ai blacklisté ne peuvent plus passer commande lorsqu’ils se connectent sur le compte 
+> En tant que patron,<br> 
+> Je m’attends à ce que les clients que j’ai blacklisté ne peuvent plus passer commande<br> 
+> lorsqu’ils se connectent sur le compte 
 
-En tant que patron, je m’attends à ce que le client soit averti par mail lorsqu’il se fait blacklister 
+> En tant que patron,<br> 
+> Je m’attends à ce que le client soit averti par mail<br> 
+> Lorsqu’il se fait blacklister 
 
-En tant que patron, je m’attends à ce que les clients défilent correctement lorsque je clic sur les flèches de navigation de la page 
+> En tant que patron,<br> 
+> Je m’attends à ce que les clients défilent correctement<br>
+> Lorsque je clic sur les flèches de navigation de la page 
 
-En tant que patron, je m’attends à ce que les bons clients s’affichent lorsque j’effectue une recherche d’un client (ou groupe de clients) dans la barre de recherche 
+> En tant que patron,
+> Je m’attends à ce que les bons clients s’affichent
+> Lorsque j’effectue une recherche d’un client (ou groupe de clients) dans la barre de recherche 
 
 <h3>3. Prérequis à la réalisation de cette US</h3>
 
