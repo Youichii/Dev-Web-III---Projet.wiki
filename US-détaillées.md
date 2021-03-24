@@ -289,10 +289,10 @@ En cas d'erreur, un message d'erreur s'affiche au lieu du graphe.
 
 
 
-# 14. Blbl
-> En tant que patron du restaurant, 
-<br>je voudrais collecter des statistiques à propos des visiteurs 
-> <br>afin d’adapter au mieux mes services.
+# 14. Communauté
+> En tant que patron du restaurant,
+> Je souhaite pouvoir retrouver tous les comptes clients 
+> Afin de pouvoir gérer la communauté.
 
 <details>
 <summary>Détails de la user story</summary>
@@ -323,7 +323,7 @@ Il est également à noter que lorsqu’un client sera blacklisté, il pourra to
 > Lorsque je suis sur la page de la communauté 
 
 > En tant que patron,
-> Je m’attends à ce que les clients que je désire blacklister et leur(s) commentaire(s) personnel s’affichent correctement en fonction de ce que j’ai choisi
+> Je m’attends à ce que les clients que je désire blacklister et leur(s) commentaire(s) personnel s’affichent correctement en fonction de ce que j’ai choisi<br>
 > Lorsque j’appuie sur le bouton “enregistrer” du client choisi 
 
 > En tant que patron,<br> 
