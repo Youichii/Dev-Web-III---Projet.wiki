@@ -146,6 +146,7 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 
 <details>
 <summary>voir plus</summary>
+
 ![maquette](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Capture_d%E2%80%99%C3%A9cran_2021-02-24_%C3%A0_10.28.05.png)
 
 </details>
