@@ -56,7 +56,7 @@ Cette page est disponible depuis l'URL. <br>
 <details>
 <summary>voir plus</summary>
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Maquette_Panier_us3.png)
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Maquette_Panier_us3.png)
 
 </details>
 
@@ -146,7 +146,7 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 
 <details>
 <summary>voir plus</summary>
-![maquette](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/Capture_d’écran_2021-02-24_à_10.28.05.png)
+![maquette](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Capture_d%E2%80%99%C3%A9cran_2021-02-24_%C3%A0_10.28.05.png)
 
 </details>
 
@@ -269,7 +269,7 @@ Les permissions nécessaires sont identifiées par un username et password spéc
 <details>
 <summary>voir plus</summary>
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/frontend/src/img/Stat.jpg)
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Stat.jpg)
 
 </details>
 
@@ -385,7 +385,7 @@ La US sera codée dans /client/public/communaute.html et /client/src/communaute.
 <details>
 <summary>voir plus</summary>
 
-![maquette_logo](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/maquette_commu.png)
+![maquette_logo](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/maquette_commu.png)
 
 </details>
 
