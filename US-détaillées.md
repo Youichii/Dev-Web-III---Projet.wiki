@@ -183,17 +183,17 @@ Menus:
 - DELETE afin de supprimer un plat de la table avec l'URL /old-menu/id/{}
 
 Photos:
--GET afin de récupérer les photos de la table /pictures
--PUT afin de modifier les photos de la table avec l'URL /new-picture/id/{id}
--DELETE afin de supprimer des photos de la table avec l'url /old-picture/id/{id}
+- GET afin de récupérer les photos de la table /pictures
+- PUT afin de modifier les photos de la table avec l'URL /new-picture/id/{id}
+- DELETE afin de supprimer des photos de la table avec l'url /old-picture/id/{id}
 
 Contacts:
--GET afin de récupérer le numéro de téléphone et l'adresse mail de la table avec l'URL /contact/tel/{tel}/mail/{mail}
--PUT afin de les modifier de la table avec l'URL /new-contact/new_tel/{new_tel}/new_mail/{new_mail}
+- GET afin de récupérer le numéro de téléphone et l'adresse mail de la table avec l'URL /contact/tel/{tel}/mail/{mail}
+- PUT afin de les modifier de la table avec l'URL /new-contact/new_tel/{new_tel}/new_mail/{new_mail}
 
 Rayon de livraison:
--GET pour récupérer le rayon de livraison de la table avec l'URL /distance
--PUT afin de la modifier de la table avec l'URL avec l'URL /new-distance
+- GET pour récupérer le rayon de livraison de la table avec l'URL /distance
+- PUT afin de la modifier de la table avec l'URL avec l'URL /new-distance
 
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
