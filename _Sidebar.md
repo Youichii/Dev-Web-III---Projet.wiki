@@ -16,7 +16,7 @@
 <h1>Informations supplémentaires</h1>
 
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Arborescence-fichiers">Arborescence des dossiers</a>
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git">Workflow Git choisi</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git">Workflow Git</a>
 * <a href="Outils utilisés par les membres du groupe pour interagir avec GitHub">Choix interactions avec GitHub</a>
 
 
