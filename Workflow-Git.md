@@ -3,7 +3,7 @@
 Le workflow git choisi par l'équipe s'appelle **Git Feature Branch Workflow**. <br>
 Cela consiste à créer une branche dédiée pour chaque fonctionnalité sur laquelle un développeur doit travailler. Lorsque la fonctionnalité est terminée, le développeur peut alors fusionner sa branche respective avec la branche principale (master dans notre cas).
 
-![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/WorkflowGit.PNG)
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/WorkflowGit.PNG)
 
 Il est important que les branches de fonctionnalitées aient des noms descriptifs, pour donner un objectif clair et très ciblé à chaque branche.
 
