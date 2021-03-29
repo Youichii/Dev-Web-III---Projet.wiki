@@ -329,3 +329,9 @@ C’est un autre éditeur de texte. Son plus gros souci c’est qu’il n’a pa
 
 <h6>Les sources concernant Visual Studio Code peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#visual-studio-code]].</h6>
 </details>
+
+### Linter
+
+![LSLINT_LOGO](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/ESLINT_logo.png)
+
+Dans VS Code, nous avons installé une extension appelée "ESLint" qui nous servira de Linter commun pour tous lorsque nous codons en JS. C'est le linter le plus répandu et le mieux noté pour le code en JavaScript et offre une vérification du code très large.
