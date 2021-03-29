@@ -16,7 +16,7 @@
 <h3>Workflow Git</h3>
 
 * https://zepel.io/blog/5-git-workflows-to-improve-development/
-* http://www.cristal.univ-lille.fr/TPGIT/workflows/
+* https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
 
 
 <h3>Choix hiérarchie des fichiers selon Node.js</h3>
