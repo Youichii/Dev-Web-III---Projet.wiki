@@ -172,11 +172,29 @@ L'accès à la page HTML "Modifications" sera visible sur la bannière uniquemen
 Lorsqu'on clique sur un bouton "Modifier" ou "Supprimer", les modifications seront directement envoyées à la base de données. Cette dernière remplacera les anciennes informations par les nouvelles.
 
 <h3>7. API</h3>
-Il faudra un GET pour récupérer les horaires de la table. Un PUT permettra de modifier les horaires dans la table.
-Il faudra un GET pour récupérer les menus de la table, un PUT pour les modifier de la table, un DELETE pour en supprimer et un POST pour envoyer un nouveau plat.
-Il faudra un GET pour récupérer les photos de la table, un PUT pour les modifier de la table, un DELETE pour les supprimer et un POST pour envoyer les nouvelles photos.
-Il faudra un GET pour récupérer le numéro de téléphone et l'adresse mail de la table, un PUT pour les modifier de la table.
-Il faudra un GET pour récupérer le rayon de livraison, un PUT pour le modifier de la table.
+
+Horaire: 
+- GET afin de récupérer les horaires de la table avec l'URL /timetable
+- PUT afin de modifier les horaires de la table avec l'URL /new-timetable.
+
+Menus:
+- GET afin de récupérer les menus de la table avec l'URL /menu/{id}
+- PUT afin de modifier les menus dans la table avec l'URL /new-menu/id/{id}/name/{name}/price/{price}/desc/{desc}
+- DELETE afin de supprimer un plat de la table avec l'URL /old-menu/id/{}
+
+Photos:
+-GET afin de récupérer les photos de la table /pictures
+-PUT afin de modifier les photos de la table avec l'URL /new-picture/id/{id}
+-DELETE afin de supprimer des photos de la table avec l'url /old-picture/id/{id}
+
+Contacts:
+-GET afin de récupérer le numéro de téléphone et l'adresse mail de la table avec l'URL /contact/tel/{tel}/mail/{mail}
+-PUT afin de les modifier de la table avec l'URL /new-contact/new_tel/{new_tel}/new_mail/{new_mail}
+
+Rayon de livraison:
+-GET pour récupérer le rayon de livraison de la table avec l'URL /distance
+-PUT afin de la modifier de la table avec l'URL avec l'URL /new-distance
+
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
