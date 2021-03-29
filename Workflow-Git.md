@@ -1,16 +1,17 @@
 # Workflow Git
 
-Le workflow git choisit par l'équipe s'appelle **Master-only**. <br>
-Cela consiste à travailler en permanence dans le main, autremement dit à travailler dans la branche principale.
+Le workflow git choisi par l'équipe s'appelle **Git Feature Branch Workflow**. <br>
+Cela consiste à créer une branche dédiée pour chaque fonctionnalité sur laquelle un développeur doit travailler. Lorsque la fonctionnalité est terminée, le développeur peut alors fusionner sa branche respective avec la branche principale (master dans notre cas).
 
+[photo]
 
-Pour des projets simples, avec peu de contributeurs, l'utilisation de la seule branche 'master' peut convenir.<br>
-Mais il y a plusieurs implications auxquelles il faut faire attention :
-* une seule personne travaille sur une évolution donnée
-* il faut répartir le travail afin de limiter au maximum les risques de conflits
-* la durée d'écriture d'une évolution doit être courte, là aussi pour éviter les risques de conflits
+Il est important que les branches de fonctionnalitées aient des noms descriptifs, pour donner un objectif clair et très ciblé à chaque branche.
 
-Comme il n'y a qu'une seule branche, il n'y a pas vraiment de processus ici. Cela permet de commencer à travailler avec Git sans effort. 
+<br>
+Cette encapsulation permet à plusieurs développeurs de travailler facilement sur une fonctionnalité particulière sans perturber la base de code principale. On peut travailler sur le code sans avoir à se soucier des conflits de code. Cela signifie également que la branche principale ne contiendra jamais de code cassé, ce qui est un avantage considérable pour les environnements d'intégration continue.
+
+<br><br>
+De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branche est initialisée. Cela signifie que la branche ne peut pas être fusionnée avec la branche principale tant qu'elle n'est pas marquée "Ready for review" par la personne responsable. Lorsque la fonctionnalité est prête, il suffit alors de changer l'état en "Ready for review", ensuite de cliquer sur "Merge Pull Request" et de l'accompagner d'un commentaire.
 
 
 [[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#workflow-git]]
