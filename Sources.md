@@ -106,9 +106,9 @@
 
 
 <h3>API</h3>
-
-* https://learning.postman.com/docs/publishing-your-api/documenting-your-api/#documenting-an-existing-collection
-* https://www.gekko.fr/les-bonnes-pratiques-a-suivre-pour-developper-des-apis-rest/
+(1) https://dzone.com/articles/postman-for-api-testing-pros-cons-and-alternative
+(2) https://learning.postman.com/docs/publishing-your-api/documenting-your-api/#documenting-an-existing-collection
+(3) https://www.gekko.fr/les-bonnes-pratiques-a-suivre-pour-developper-des-apis-rest/
 
 ### US Détaillée
 
