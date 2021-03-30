@@ -65,51 +65,39 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     </tr>
     <tr>
         <td>GET</td>
-        <td>/loading-basket?user={}</td>
+        <td>/orders/{user-ID}</td>
         <td>200 OK</td>
-        <td>Récupérer les aliments sélectionnés par le <br> client</td>
+        <td>Récupérer la commande d’un utilisateur</td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/quantity</td>
+        <td>/orders/quantity</td>
         <td>201 Created</td>
-        <td>Modifier la quantité d'un article sélectionné <br> par le client</td>
+        <td>Modifier la quantité d’un article</td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/validation</td>
+        <td>/users/{user-ID}/informations</td>
         <td>200 OK</td>
-        <td>Valider la commande sélectionnée</td>
+        <td>Récupérer les informations d’un utilisateur</td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/informations?id={}</td>
+        <td>/users/mails</td>
         <td>200 OK</td>
-        <td>Récupérer les informations à propos d'un client</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/opinions</td>
-        <td>200 OK</td>
-        <td>Récupérer les commentaires des clients</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/verify-newuser</td>
-        <td>200 OK</td>
-        <td>Vérifier que l'adresse mail n'existe pas déjà <br> lors de l'inscription</td>
+        <td>Récupérer les mails et mot de passe de tous <br> les utilisateurs</td>
     </tr>
     <tr>
         <td>POST</td>
-        <td>/user?name={} <br> &firstname={}&address={} <br> &birthday={}&phone={} <br> &mail={}&sexe={}&mdp={}</td>
+        <td>/user</td>
         <td>200 OK</td>
-        <td>Ajouter un utilisateur</td>
+        <td>Créer un utilisateur</td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/verify-user</td>
+        <td>/users/search?mail={user-mail}&password={user-pwd}</td>
         <td>200 OK</td>
-        <td>Vérifier les identifiants du client lors de sa <br> connexion</td>
+        <td>Récupérer le client lié aux informations précisées</td>
     </tr>
     <tr>
         <td>GET</td>
@@ -121,19 +109,19 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>GET</td>
         <td>/orders</td>
         <td>200 OK</td>
-        <td>Récupérer les différents types de commandes <br> (à faire, en cours, et envoyées)</td>
+        <td>Récupérer toutes les commandes (à faire, en <br> cours, envoyées)</td>
     </tr>
     <tr>
         <td>POST</td>
-        <td>/new-table?new={} <br> &id-command={}</td>
+        <td>/orders</td>
         <td>201 Created</td>
-        <td>Ajout d'une nouvelle commande, avec les <br> informations nécessaires (commande + informations client)</td>
+        <td>Ajouter une commande</td>
     </tr>
     <tr>
         <td>DELETE</td>
-        <td>/old-table?old={} <br> &id-command={}</td>
+        <td>/orders</td>
         <td>204 No Content</td>
-        <td>Suppression d'une ancienne commande</td>
+        <td>Supprimer une commande</td>
     </tr>
     <tr>
         <td>GET</td>
