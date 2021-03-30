@@ -332,6 +332,6 @@ C’est un autre éditeur de texte. Son plus gros souci c’est qu’il n’a pa
 
 ### Linter
 
-![LSLINT_LOGO](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/EVERYTHING_BUT_REACT/DocumentsWiki/ESLINT_logo.png)
+![LSLINT_LOGO](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/ESLINT_logo.png)
 
 Dans VS Code, nous avons installé une extension appelée "ESLint" qui nous servira de Linter commun pour tous lorsque nous codons en JS. C'est le linter le plus répandu et le mieux noté pour le code en JavaScript et offre une vérification du code très large.
