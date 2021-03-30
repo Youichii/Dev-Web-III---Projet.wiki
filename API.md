@@ -1,6 +1,32 @@
 # API documentation
 
-Lien vers la [[documentation de l'API|https://crimson-station-106120.postman.co/workspace/Team-ChickNFish~bec4cac2-887e-46c8-8c2d-c35500578eb6/documentation/15047648-888c1f35-f865-4015-8225-3ab1099ce472]] fournie par Postman.
+Pour documenter et détailler notre API au mieux, nous avons décidé d'utiliser la plateforme de collaboration pour le développement d'API [[Postman|https://www.postman.com/]].
+
+
+**Postman** est d'abord connu comme une extension de navigateur pour la validation des API. Il est ensuite devenu l'outil de choix pour le développement, le test et la gestion des API pour les professionnels de l'assurance qualité. Postman peut fonctionner sur plusieurs systèmes d'exploitation, de Windows à Mac OS en passant par Linux. 
+Postman possède plusieurs avantages ([[1|https://dzone.com/articles/postman-for-api-testing-pros-cons-and-alternative]]) ;
+
+>_Convivialité_ <br>
+Grâce à une interface simple, il est possible de créer rapidement de suites de tests en remplissant des modèles.
+>
+
+>_Accessibilité_ <br>
+Il est également possible pour les utilisateurs de Postman d'accéder à leurs fichiers de manière transparente en se connectant à leur compte sur un appareil sur lequel est installée l'application Postman ou l'extension de navigateur Postman.
+>
+
+>_Fonctionnalités diverses_ <br>
+Postman prend en charge toutes les méthodes HTTP possibles, la sauvegarde de la progression, la conversion des API en code, le changement de l'environnement de développement des API, et bien d'autres. 
+>
+
+>_Capacités de suivi des demandes_ <br>
+Pour la réponse HTTP dans Postman, il prend en charge plusieurs codes d'état afin que les utilisateurs puissent vérifier la réponse. Il s'agit de Successful requests, Empty response, Bad request, et Unauthorized access, pour n'en citer que quelques-uns. 
+>
+
+<br>
+
+***
+
+<br>
 
 Vous retrouverez ci-dessous un premier aperçu des différents endpoints présents dans l'API. <br>
 Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci|https://crimson-station-106120.postman.co/workspace/Team-ChickNFish~bec4cac2-887e-46c8-8c2d-c35500578eb6/documentation/15047648-888c1f35-f865-4015-8225-3ab1099ce472]] (il est nécessaire d'avoir été invité pour pouvoir voir la page). <br><br>
