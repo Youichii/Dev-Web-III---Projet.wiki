@@ -59,7 +59,7 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     </tr>
     <tr>
         <td>POST</td>
-        <td>/add?id={}</td>
+        <td>/add/{user-ID}</td>
         <td>201 Created</td>
         <td>Ajouter un élément du menu au panier</td>
     </tr>
