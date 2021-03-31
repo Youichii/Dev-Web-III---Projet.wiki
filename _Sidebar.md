@@ -18,6 +18,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Arborescence-fichiers">Arborescence des dossiers</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git">Workflow Git</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub">Choix interactions avec GitHub</a>
+* [Fonctionnement du groupe](https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s)
 
 
 
