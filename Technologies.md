@@ -1,4 +1,4 @@
-# Back-End
+# Backend
 
 <details>
 <summary>NodeJS</summary>
@@ -136,7 +136,7 @@ Total.Js est un framework JS qui possède des modules qui permettent une meilleu
 
 
 
-# Framework Front-End
+# Frontend
 
 <details>
 <summary>React</summary>
