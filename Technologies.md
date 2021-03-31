@@ -125,12 +125,11 @@ Il permet la configuration de réponses aux requêtes HTTP, définit une table d
 ### Alternatives 
 
 > **a. Hapi.js**<br>
-Hapi.js est un framework qui a été conçu pour surmonter les inconvénients de Express.js. C’est un bon framework pour créer des services et des API, reconnu pour sa stabilité et sa fiabilité. 
+Hapi.js est un framework qui a été conçu pour surmonter les inconvénients de Express.js. C’est un bon framework pour créer des services et des API, reconnu pour sa stabilité et sa fiabilité. Cependant, il impose au développeur d'utiliser les plug in specifics.  
 >  
 
 > **b. Total.Js**<br>
-Total.Js est un framework JS qui possède des modules qui permettent une meilleure répartition du travail dans un grand projet et a une capacité de prototypage rapide. Mais comme Express, il donne accès à de nombreuses bibliothèques et offre une rapidité de développement au développeur. 
-> 
+Total.Js est un framework JS qui possède des modules qui permettent une meilleure répartition du travail dans un grand projet et a une capacité de prototypage rapide. Mais comme Express, il donne accès à de nombreuses bibliothèques et offre une rapidité de développement au développeur. Cependant, en comparaison avec Express il reste moins perfectionné dans le routing et moins populaire et donc possède moins de documentation 
 
 <h6>Les sources concernant Express.js peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#sources-expressjs]].</h6>
 </details>
