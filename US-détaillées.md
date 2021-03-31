@@ -77,10 +77,10 @@ Cette page est disponible depuis l'URL. <br>
 
 <h3>7. API</h3>
 
-Fonction Récupérer les valeurs de la table Intermédiaire (Get)<br><br>
-Fonction Modifier les quantités dans la table Intermédiaire (Put)<br><br>
-Fonction Envoyer l'entièreté des informations ( Informations client et Information commande) dans la Table des commandes lorsque l'on clique sur le bouton Commander. (Post)<br><br>
-Fonction Supprimer la ligne de la table Intermédiaire lorsque l'on clique sur le bouton Commander et le bouton Annuler. (Delete) <br><br>
+Fonction Récupérer les valeurs de la table Intermédiaire (Get) (end-point:/orders/{user-ID})<br><br>
+Fonction Modifier les quantités dans la table Intermédiaire (Put) (endpoint:/orders/quantity)<br><br>
+Fonction Envoyer l'entièreté des informations ( Informations client et Information commande) dans la Table des commandes lorsque l'on clique sur le bouton Commander. (Post) (endpoint: /orders) <br><br>
+Fonction Supprimer la ligne de la table Intermédiaire lorsque l'on clique sur le bouton Commander et le bouton Annuler. (Delete) (endpoint : /orders)<br><br>
 
 <h3>8. Librairies nécessaires / particularités techniques</h3>
 
