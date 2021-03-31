@@ -114,6 +114,7 @@
 * (5) https://idratherbewriting.com/learnapidoc/docapis_doc_parameters.html
 * (6) https://www.postman.com/postman/workspace/postman-public-workspace/documentation/12959542-c8142d51-e97c-46b6-bd77-52bb66712c9a
 * (7) https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html
+* (8) https://learning.postman.com/docs/sending-requests/requests/
 
 ### US Détaillée
 
