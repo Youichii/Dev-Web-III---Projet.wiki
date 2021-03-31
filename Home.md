@@ -1,2 +1,49 @@
 Ce projet est réalisé dans le cadre du cours de programmation de 2ème année, dans le bachelier en Technologie de l'Informatique à l'EPHEC - Louvain-la-Neuve. Ce dernier est développé par 4 élèves (Clémentine, Aurélien, Noelle et Cécile), et encadré par 1 professeur (Mme Van Den Schrieck).
 Le projet consiste en la création d'un site web répondant au besoin d'un client réel.
+
+<br>
+
+Vous retrouverez ci-dessous un menu vous permettant de naviguer facilement à travers le wiki et vers des liens extérieurs en lien avec notre projet
+_(/!\ certains liens nécessitent une invitation)_ ;
+
+**R0** : _lien vers l'application et lien vers la vidéo de présentation_
+
+**R1** : [[Description du projet|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Description%20projet]] - [[Cahier des charges|https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/CahierCharge2021_ChickNFish.pdf]]
+
+**R2** : [[US générales|https://github.com/Youichii/Dev-Web-III---Projet/wiki/User-stories]] - [[US detaillées|https://github.com/Youichii/Dev-Web-III---Projet/wiki/US-d%C3%A9taill%C3%A9es]]
+
+**R3** : [[Backend|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies#back-end]]
+
+**R4** : [[Frontend|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies#framework-front-end]]
+
+**R5** : _présentation architecture, fonctionnement du site et techniques de déploiement_
+
+**R6** : _diagramme de classes_
+
+**R7** : [[MySQL|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies#base-de-donn%C3%A9es]]
+
+**R8** : _diagramme DB_
+
+**R9** : [[API|https://github.com/Youichii/Dev-Web-III---Projet/wiki/API]]
+
+**R10**	: _manuel d'installation (et non d'utilisation)_
+
+**R11** : [[Trello|https://trello.com/b/lSXRMihT/projet-dev]] - [[Clockify|https://clockify.me/projects/601e90f785b4530e2ed71ba0/edit]] - _Site_
+
+**R12** : [[Workflow Git|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git]] - [[Interactions avec GitHub|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub]]
+
+**R13** : _présentation tests unitaires (fonctionnement, test coverage, outils utilisés...), d'intégration, end to end_
+
+**R14** : _présentation aspects sécurité, avec petite analyse de sécurité_
+
+**R15** : _présentation de tout aspect qui met en valeur votre projet (par exemple des aspects devops, ou toute approche ou travail intéressant non repris dans les autres points)_
+
+**R16** : [[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources]]
+
+**R17** : [[Interactions client|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Client]]
+
+**R18** : [[Organisation groupe|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s]]
+
+**R19** : _explication de ce qui a été réalisé pour respecter le cadre légal (GDPR, propriété intellectuelle, …)_
+
+**R20** : [[Conclusions personnelles|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Conclusion-personnelle]]
