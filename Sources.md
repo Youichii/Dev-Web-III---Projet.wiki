@@ -106,13 +106,13 @@
 
 
 <h3>API</h3>
-(1) https://dzone.com/articles/postman-for-api-testing-pros-cons-and-alternative
-(2) https://learning.postman.com/docs/publishing-your-api/documenting-your-api/#documenting-an-existing-collection
-(3) https://www.gekko.fr/les-bonnes-pratiques-a-suivre-pour-developper-des-apis-rest/
-(4) https://api.gouv.fr/documentation/api_bdm
-(5) https://idratherbewriting.com/learnapidoc/docapis_doc_parameters.html
-(6) https://www.postman.com/postman/workspace/postman-public-workspace/documentation/12959542-c8142d51-e97c-46b6-bd77-52bb66712c9a
-(7) https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html
+* (1) https://dzone.com/articles/postman-for-api-testing-pros-cons-and-alternative
+* (2) https://learning.postman.com/docs/publishing-your-api/documenting-your-api/#documenting-an-existing-collection
+* (3) https://www.gekko.fr/les-bonnes-pratiques-a-suivre-pour-developper-des-apis-rest/
+* (4) https://api.gouv.fr/documentation/api_bdm
+* (5) https://idratherbewriting.com/learnapidoc/docapis_doc_parameters.html
+* (6) https://www.postman.com/postman/workspace/postman-public-workspace/documentation/12959542-c8142d51-e97c-46b6-bd77-52bb66712c9a
+* (7) https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html
 
 ### US Détaillée
 
