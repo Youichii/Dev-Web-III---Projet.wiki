@@ -143,25 +143,25 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-food?id={} <br> &name={}&price={} <br> &desc={}</td>
+        <td>/new-menu/id/{id} <br> /name/{name}/price/{price} <br> &desc={}</td>
         <td>201 Created</td>
         <td>Modification des plats du site</td>
     </tr>
     <tr>
         <td>DELETE</td>
-        <td>/old-menu?id={}</td>
+        <td>/old-menu/id/{id}</td>
         <td>204 No Content</td>
         <td>Suppression d'un plat du restaurant</td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-pictures?id={}</td>
+        <td>/new-pictures/id/{id}</td>
         <td>201 Created</td>
         <td>Modification des photos du restaurant</td>
     </tr>
     <tr>
         <td>DELETE</td>
-        <td>/old-picture?id={}</td>
+        <td>/old-picture/id/{id}</td>
         <td>204 No Content</td>
         <td>Suppression d'une photo du restaurant</td>
     </tr>
