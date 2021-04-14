@@ -7,10 +7,19 @@
 * https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1 -> suite de vidéos pour comprendre le fonctionnement de React
 * https://github.com/iamshaunjp/Complete-React-Tutorial/tree/main -> lien github mis en avant dans le lien ci-dessus
 * https://www.postman.com/downloads/ -> téléchargement postman 
+* https://www.w3schools.com/css/css_grid.asp -> compréhension du grid pour du responsive
+* https://www.w3.org/Style/Examples/007/fonts.fr.html -> différentes polices en css
+* https://www.w3schools.com/js/js_htmldom_elements.asp -> compréhension du DOM
+* https://tutorialehtml.com/fr/html-zones-de-texte/ -> compréhension textarea
 
 <h3>Reprise de code</h3>
 
 * https://www.developpez.net/forums/d564107/javascript/general-javascript/script-transformer-minutes-heures-minutes/ -> code conversion minutes en heures - minutes
+* https://codepen.io/ehermanson/pen/KwKWEv -> inspiration pour connexion / inscription
+* https://webypress.fr/30-modeles-et-exemples-de-tableaux-css3-et-html-simples-2019/ -> inspiration tableau page staff / panier
+* https://freshdesignweb.com/css-registration-form-templates/ -> inspiration pour connexion / inscription
+* https://www.w3schools.com/howto/howto_css_custom_scrollbar.asp -> inspiration + compréhension scrollbar
+* https://www.cssscript.com/animated-input-spinner-pure-javascript-csscss3/ -> inspiration input number
 
 
 <h3>Workflow Git</h3>
