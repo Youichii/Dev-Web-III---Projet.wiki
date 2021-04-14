@@ -11,6 +11,7 @@
 * https://www.w3.org/Style/Examples/007/fonts.fr.html -> différentes polices en css
 * https://www.w3schools.com/js/js_htmldom_elements.asp -> compréhension du DOM
 * https://tutorialehtml.com/fr/html-zones-de-texte/ -> compréhension textarea
+* https://fr.w3docs.com/snippets/css/comment-desactiver-le-redimensionnement-de-lelement-textarea.html -> compréhension textarea
 
 <h3>Reprise de code</h3>
 
@@ -20,6 +21,7 @@
 * https://freshdesignweb.com/css-registration-form-templates/ -> inspiration pour connexion / inscription
 * https://www.w3schools.com/howto/howto_css_custom_scrollbar.asp -> inspiration + compréhension scrollbar
 * https://www.cssscript.com/animated-input-spinner-pure-javascript-csscss3/ -> inspiration input number
+* https://stackoverflow.com/questions/16156594/how-to-change-border-color-of-textarea-on-focus -> reprise code bordure textarea
 
 
 <h3>Workflow Git</h3>
