@@ -22,7 +22,7 @@
 * https://www.w3schools.com/howto/howto_css_custom_scrollbar.asp -> inspiration + compréhension scrollbar
 * https://www.cssscript.com/animated-input-spinner-pure-javascript-csscss3/ -> inspiration input number
 * https://stackoverflow.com/questions/16156594/how-to-change-border-color-of-textarea-on-focus -> reprise code bordure textarea
-
+* https://eu.boohoo.com/shipping -> inspiration barre d'avancement panier
 
 <h3>Workflow Git</h3>
 
