@@ -12,6 +12,8 @@
 * https://www.w3schools.com/js/js_htmldom_elements.asp -> compréhension du DOM
 * https://tutorialehtml.com/fr/html-zones-de-texte/ -> compréhension textarea
 * https://fr.w3docs.com/snippets/css/comment-desactiver-le-redimensionnement-de-lelement-textarea.html -> compréhension textarea
+* https://www.pierre-giraud.com/html-css-apprendre-coder-cours/espace-retour-ligne/ -> compréhension espaces et tabulations en html
+
 
 <h3>Reprise de code</h3>
 
