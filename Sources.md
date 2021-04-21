@@ -13,6 +13,8 @@
 * https://tutorialehtml.com/fr/html-zones-de-texte/ -> compréhension textarea
 * https://fr.w3docs.com/snippets/css/comment-desactiver-le-redimensionnement-de-lelement-textarea.html -> compréhension textarea
 * https://www.pierre-giraud.com/html-css-apprendre-coder-cours/espace-retour-ligne/ -> compréhension espaces et tabulations en html
+* https://forum.freecodecamp.org/t/node-api-returns-status-0-when-i-try-it-from-the-browser-everything-fine-with-postman/373810 -> CORS policy
+* https://jasonwatmore.com/post/2020/02/01/react-fetch-http-post-request-examples -> fetch paramètres
 
 
 <h3>Reprise de code</h3>
