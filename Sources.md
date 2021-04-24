@@ -15,6 +15,12 @@
 * https://www.pierre-giraud.com/html-css-apprendre-coder-cours/espace-retour-ligne/ -> compréhension espaces et tabulations en html
 * https://forum.freecodecamp.org/t/node-api-returns-status-0-when-i-try-it-from-the-browser-everything-fine-with-postman/373810 -> CORS policy
 * https://jasonwatmore.com/post/2020/02/01/react-fetch-http-post-request-examples -> fetch paramètres
+* https://www.pierre-giraud.com/html-css-apprendre-coder-cours/line-height-letter-word-spacing/ -> compréhension ligne-height
+* http://dev.petitchevalroux.net/css/barrer-texte-css.118.html -> barrer du texte css
+* https://www.w3schools.com/cssref/css3_pr_mediaquery.asp -> condition css pour responsive (media)
+* https://askcodez.com/desactiver-la-valeur-par-defaut-dedition-de-la-saisie-de-texte.html -> empecher modif input type number / texte
+* https://www.1formatik.com/5738/comment-supprimer-et-annuler-une-propriete-css -> annuler une propriété css
+* https://www.video-game-codeur.fr/detecter-taille-ecran-javascript/ -> récupérer taille page
 
 
 <h3>Reprise de code</h3>
