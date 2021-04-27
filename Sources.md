@@ -22,6 +22,10 @@
 * https://www.1formatik.com/5738/comment-supprimer-et-annuler-une-propriete-css -> annuler une propriété css
 * https://www.video-game-codeur.fr/detecter-taille-ecran-javascript/ -> récupérer taille page
 
+* https://www.pluralsight.com/guides/render-window-resize-react -> interception immédiate du changement de la taille de la fenêtre
+* https://openclassrooms.com/fr/courses/1959476-administrez-vos-bases-de-donnees-avec-mysql/1968030-obtenez-la-date-lheure-actuelle -> date + heure courantes en sql
+* https://www.commentcamarche.net/contents/586-javascript-l-objet-string#methode-ital-substring-ital -> reprise morceau chaine de caractère 
+
 
 <h3>Reprise de code</h3>
 
