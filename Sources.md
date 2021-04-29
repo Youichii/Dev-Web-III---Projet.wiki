@@ -21,10 +21,11 @@
 * https://askcodez.com/desactiver-la-valeur-par-defaut-dedition-de-la-saisie-de-texte.html -> empecher modif input type number / texte
 * https://www.1formatik.com/5738/comment-supprimer-et-annuler-une-propriete-css -> annuler une propriété css
 * https://www.video-game-codeur.fr/detecter-taille-ecran-javascript/ -> récupérer taille page
-
 * https://www.pluralsight.com/guides/render-window-resize-react -> interception immédiate du changement de la taille de la fenêtre
 * https://openclassrooms.com/fr/courses/1959476-administrez-vos-bases-de-donnees-avec-mysql/1968030-obtenez-la-date-lheure-actuelle -> date + heure courantes en sql
-* https://www.commentcamarche.net/contents/586-javascript-l-objet-string#methode-ital-substring-ital -> reprise morceau chaine de caractère 
+* https://www.commentcamarche.net/contents/586-javascript-l-objet-string#methode-ital-substring-ital -> reprise morceau/partie d'une chaine de caractères
+* https://www.toutjavascript.com/reference/ref-string.touppercase.php -> identification d'un caractère minuscule 
+* https://waytolearnx.com/2019/09/verifier-si-un-champ-est-un-nombre-en-javascript.html -> identification d'un caractère étant un nombre
 
 
 <h3>Reprise de code</h3>
@@ -37,6 +38,8 @@
 * https://www.cssscript.com/animated-input-spinner-pure-javascript-csscss3/ -> inspiration input number
 * https://stackoverflow.com/questions/16156594/how-to-change-border-color-of-textarea-on-focus -> reprise code bordure textarea
 * https://eu.boohoo.com/shipping -> inspiration barre d'avancement panier
+* https://askcodez.com/verifier-les-caracteres-speciaux-dans-la-chaine-de.html -> identification d'un caractère spécial
+
 
 <h3>Workflow Git</h3>
 
