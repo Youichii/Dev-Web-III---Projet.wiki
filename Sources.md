@@ -40,7 +40,8 @@
 * https://stackoverflow.com/questions/16156594/how-to-change-border-color-of-textarea-on-focus -> reprise code bordure textarea
 * https://eu.boohoo.com/shipping -> inspiration barre d'avancement panier
 * https://askcodez.com/verifier-les-caracteres-speciaux-dans-la-chaine-de.html -> identification d'un caractère spécial
-
+* https://stackoverflow.com/questions/61083813/how-to-avoid-internal-autofill-selected-style-to-be-applied -> couleur de fond sur valeurs entrées par défaut (inscr - connexion)
+* https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-text-fill-color -> couleur de texte sur les valeurs entrées par défaut
 
 <h3>Workflow Git</h3>
 
