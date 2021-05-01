@@ -14,4 +14,24 @@ Cette encapsulation permet à plusieurs développeurs de travailler facilement s
 De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branche est initialisée. Cela signifie que la branche ne peut pas être fusionnée avec la branche principale tant qu'elle n'est pas marquée "Ready for review" par la personne responsable. Lorsque la fonctionnalité est prête, il suffit alors de changer l'état en "Ready for review", ensuite de cliquer sur "Merge Pull Request" et de l'accompagner d'un commentaire.
 
 
+<details>
+<summary>Fonctionnalités</summary>
+
+* Banner
+* BannerPatro
+* CarteRestaurant
+* Communauté
+* Connexion
+* Historique
+* Informations-HTML
+* Inscription
+* Newsletter
+* PageStaff
+* Panier
+* ProfilPrive-HTML
+* Statistiques
+
+</details>
+
+
 [[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#workflow-git]]
