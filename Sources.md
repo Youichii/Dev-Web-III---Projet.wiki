@@ -26,6 +26,7 @@
 * https://www.commentcamarche.net/contents/586-javascript-l-objet-string#methode-ital-substring-ital -> reprise morceau/partie d'une chaine de caractères
 * https://www.toutjavascript.com/reference/ref-string.touppercase.php -> identification d'un caractère minuscule 
 * https://waytolearnx.com/2019/09/verifier-si-un-champ-est-un-nombre-en-javascript.html -> identification d'un caractère étant un nombre
+* https://www.youtube.com/watch?v=rhzKDrUiJVk -> .match()
 
 
 <h3>Reprise de code</h3>
