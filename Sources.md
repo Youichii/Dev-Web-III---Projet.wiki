@@ -27,6 +27,7 @@
 * https://www.toutjavascript.com/reference/ref-string.touppercase.php -> identification d'un caractère minuscule 
 * https://waytolearnx.com/2019/09/verifier-si-un-champ-est-un-nombre-en-javascript.html -> identification d'un caractère étant un nombre
 * https://www.youtube.com/watch?v=rhzKDrUiJVk -> .match()
+* https://create-react-app.dev/docs/running-tests/ -> récupérer le coverage de test
 
 
 <h3>Reprise de code</h3>
