@@ -32,7 +32,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R12** : [[Workflow Git|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git]] - [[Interactions avec GitHub|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub]]
 
-**R13** : _présentation tests unitaires (fonctionnement, test coverage, outils utilisés...), d'intégration, end to end_
+**R13** : [[Tests|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Test]]
 
 **R14** : _présentation aspects sécurité, avec petite analyse de sécurité_
 
