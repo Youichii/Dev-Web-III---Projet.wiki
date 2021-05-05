@@ -31,7 +31,7 @@ Nous avons ensuite vérifié les _tests coverage_ des tests effectués et ils so
 
 ## Tests d'intégration
 
-Ces tests ont étés réalisés dans Postman ......
+Ces tests ont été réalisés dans Postman ......
 
 ## Tests End 2 End
 
