@@ -18,7 +18,7 @@ Il également possible de tester l'API avec ces libraires mais Postman est plus 
 
 ## Postman
 
-Pour les tests d'intégrations de l'API, nous utiliserons l'application Postman. Nous démarrerons notre serveur et lancerons un liste de tests sur plusieurs requêtes pour montrer notre maîtrise du testing. Dans Postman, nous verrons directement le résultat fourni sans modifier nos données présentes dans la DB.
+Pour les tests d'intégrations de l'API, nous utiliserons l'application Postman. Nous démarrerons notre serveur et lancerons un liste de tests sur plusieurs requêtes pour montrer notre maîtrise du testing. Dans Postman, nous verrons directement le résultat fourni sans modifier nos données présentes dans la DB. On peut choisir parmi une liste de _snippets_ (= fragments) qui permettent de réaliser des tests préconçu sur nos requêtes.
 
 
 # Réalisation
@@ -31,7 +31,7 @@ Nous avons ensuite vérifié les _tests coverage_ des tests effectués et ils so
 
 ## Tests d'intégration
 
-Ces tests ont été réalisés dans Postman ......
+Ces tests ont été réalisés dans Postman. Grâce à une fonctionnalité de l'application, nous pouvons choisir la requête que nous voulons et dans la partie _"test"_ . Nous avons donc testé le _status code_ retourné par la requête (validé à chaque fois) ainsi que le JSON retourné. Nous avons testé une dizaine d'API, avec tous des tests concluants.
 
 ## Tests End 2 End
 
