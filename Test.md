@@ -27,6 +27,8 @@ Pour les tests d'intégrations de l'API, nous utiliserons l'application Postman.
 
 Une majeure partie de nos components ont été testés. Au niveau de leur rendu sur la page, de leur correspondance quant à leurs noms d'attribut (default.props / paramètres définis) et du retour de leur fonction (si ils en possèdent et qu'elles n'impliquent pas l'API). Nous avons également réalisé un Snapshot de plusieurs d'entre eux, permettant d'enregistrer dans un sous dossier du _Current directory_ , un fichier texte qui affiche le code html du _component_ lorsque le snapshot à été réalisé, on peut ensuite comparer ce snapshot à plusieurs autres snapshots pour comparer les codes HTML et voir quelles modifications auraient été apportées.
 
+Nous avons ensuite vérifié les _tests coverage_ des tests effectués et ils sont situés dans les 80% en moyenne.
+
 ## Tests d'intégration
 
 Ces tests ont étés réalisés dans Postman ......
