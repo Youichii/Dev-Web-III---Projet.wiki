@@ -13,9 +13,24 @@ On peut également faire des _snapshot_ d'un composant, càd une capture de l'é
 Ensuite, afin de tester notre  _Test Coverage_ il nous suffira de lancer la commande _npm test -- --coverage_ afin d'avoir un aperçu du pourcentage de code testé.
 
 
-Enfin, pour lancer les tests, il suffit de faire la commance __npm test_ et ensuite appuyé sur _"a"_ pour tous les lancer.
+Enfin, pour lancer les tests, il suffit de faire la commande __npm test_ et ensuite appuyé sur _"a"_ pour tous les lancer.
 Il également possible de tester l'API avec ces libraires mais Postman est plus adapté dans ce cas.
 
 ## Postman
 
 Pour les tests d'intégrations de l'API, nous utiliserons l'application Postman. Nous démarrerons notre serveur et lancerons un liste de tests sur plusieurs requêtes pour montrer notre maîtrise du testing. Dans Postman, nous verrons directement le résultat fourni sans modifier nos données présentes dans la DB.
+
+
+# Réalisation
+
+## Tests unitaires
+
+Une majeure partie de nos components ont été testés. Au niveau de leur rendu sur la page, de leur correspondance quant à leurs noms d'attribut (default.props / paramètres définis) et du retour de leur fonction (si ils en possèdent et qu'elles n'impliquent pas l'API). Nous avons également réalisé un Snapshot de plusieurs d'entre eux, permettant d'enregistrer dans un sous dossier du _Current directory_ , un fichier texte qui affiche le code html du _component_ lorsque le snapshot à été réalisé, on peut ensuite comparer ce snapshot à plusieurs autres snapshots pour comparer les codes HTML et voir quelles modifications auraient été apportées.
+
+## Tests d'intégration
+
+Ces tests ont étés réalisés dans Postman ......
+
+## Tests End 2 End
+
+//à faire
