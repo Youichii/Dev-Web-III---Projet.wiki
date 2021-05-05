@@ -11,7 +11,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/US-d%C3%A9taill%C3%A9es">User stories détaillées</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies">Technologies choisies</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/API">API</a>
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Test">Tests</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Test">Testing</a>
 
 
 <h1>Informations supplémentaires</h1>
