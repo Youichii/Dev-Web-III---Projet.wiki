@@ -28,6 +28,14 @@
 * https://waytolearnx.com/2019/09/verifier-si-un-champ-est-un-nombre-en-javascript.html -> identification d'un caractère étant un nombre
 * https://www.youtube.com/watch?v=rhzKDrUiJVk -> .match()
 * https://create-react-app.dev/docs/running-tests/ -> récupérer le coverage de test
+* https://codeshack.io/basic-login-system-nodejs-express-mysql/ -> établir une session - cookie
+* https://www.youtube.com/watch?v=sTHWNPVNvm8 -> établir une session - cookie 
+* https://alligator.io/nodejs/express-cookies/ -> cookie express
+* https://stackoverflow.com/questions/20814940/express-change-session-every-request -> cookie http
+* https://stackoverflow.com/questions/40543372/set-withcredentials-to-the-new-es6-built-in-http-request-api-fetch -> withCredential fetch
+* https://stackoverflow.com/questions/36292537/what-is-an-opaque-response-and-what-purpose-does-it-serve -> no cors
+* https://stackoverflow.com/questions/5573256/how-to-end-a-session-in-expressjs -> fermeture d'une session / cookie
+* https://flaviocopes.com/express-cookies/ -> durée de vie d'un cookie
 
 
 <h3>Reprise de code</h3>
