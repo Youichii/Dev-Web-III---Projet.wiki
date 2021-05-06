@@ -28,6 +28,7 @@
 * https://waytolearnx.com/2019/09/verifier-si-un-champ-est-un-nombre-en-javascript.html -> identification d'un caractère étant un nombre
 * https://www.youtube.com/watch?v=rhzKDrUiJVk -> .match()
 * https://create-react-app.dev/docs/running-tests/ -> récupérer le coverage de test
+* https://github.com/expressjs/session -> détail du module express-session
 * https://codeshack.io/basic-login-system-nodejs-express-mysql/ -> établir une session - cookie
 * https://www.youtube.com/watch?v=sTHWNPVNvm8 -> établir une session - cookie 
 * https://alligator.io/nodejs/express-cookies/ -> cookie express
