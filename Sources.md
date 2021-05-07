@@ -52,6 +52,9 @@
 * https://askcodez.com/verifier-les-caracteres-speciaux-dans-la-chaine-de.html -> identification d'un caractère spécial
 * https://stackoverflow.com/questions/61083813/how-to-avoid-internal-autofill-selected-style-to-be-applied -> couleur de fond sur valeurs entrées par défaut (inscr - connexion)
 * https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-text-fill-color -> couleur de texte sur les valeurs entrées par défaut
+* https://webypress.fr/20-exemples-impressionnants-de-navbar-bootstrap-gratuit-2019/ -> idées bannières
+* https://www.iconfinder.com/iconsets/black-white-social-media -> icône réseaux sociaux
+
 
 <h3>Workflow Git</h3>
 
