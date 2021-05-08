@@ -37,6 +37,9 @@
 * https://stackoverflow.com/questions/36292537/what-is-an-opaque-response-and-what-purpose-does-it-serve -> no cors
 * https://stackoverflow.com/questions/5573256/how-to-end-a-session-in-expressjs -> fermeture d'une session / cookie
 * https://flaviocopes.com/express-cookies/ -> durée de vie d'un cookie
+* https://practicalprogramming.fr/test-api-avec-postman -> lancer des test automatiquement sur Postman
+* https://stackoverflow.com/questions/50715532/how-to-set-the-request-body-via-postmans-pre-request-script -> envoyer une requête dans les tests Postman
+* https://medium.com/@mnu/automatiser-les-tests-dint%C3%A9gration-de-votre-api-avec-postman-et-newman-1051546f3ffe -> automatiser test postman
 
 
 <h3>Reprise de code</h3>
