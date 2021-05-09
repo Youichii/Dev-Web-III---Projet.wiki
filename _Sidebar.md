@@ -12,6 +12,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies">Technologies choisies</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/API">API</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Test">Testing</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Securite">Sécurité</a>
 
 
 <h1>Informations supplémentaires</h1>
