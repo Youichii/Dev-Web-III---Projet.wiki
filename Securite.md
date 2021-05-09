@@ -15,7 +15,35 @@
 <details>
 <summary>Sécurité logicielle</summary></br>
 
- ## Librairies </br>
+## Cross Site Scripting
+
+Lorsqu'on injecte du contenu dans une page on donne accès à son contenu car elle est interprétée par la navigateur. 
+
+### Les risques
+
+- Redirection (fishing)
+- Vol de session/ cookies
+- Actions involontaires
+- Défacement de site web
+- Déni de service.
+
+XSS permanent: utilisateur entre du JS ou HTML dans un input qui est affiché dans une page web
+XSS stocké: données sont stockées sur un serveur et afficheées
+DOM-XSS: XSS coté client
+
+### Les solutions
+
+- Utiliser un framework qui évite les failles XSS (ex React )
+- Valider les données venant des requêtes HTTP
+- OWASP
+
+
+
+## Librairies 
+## Sources
+
+Cours Dev-WebIII- Sécurité
+
 </details>
 
 
