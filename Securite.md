@@ -1,6 +1,6 @@
 # SECURITE
 
-<details>
+
 <summary>Sécurité logicielle</summary></br>
 
  ## Librairies </br>
