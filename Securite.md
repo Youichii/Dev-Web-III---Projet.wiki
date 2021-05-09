@@ -1,10 +1,10 @@
 # SECURITE
 
-
+<details>
 <summary>Sécurité logicielle</summary></br>
 
  ## Librairies </br>
-
+</details>
 
 <details>
 <summary>Analyse de la sécurtié</summary
@@ -26,4 +26,6 @@ Risque = probabilité d'occurence de la menace x impact de la menace
 ## 7.Risques résiduels
 
 ## 8. Maintenance
+
+</details>
 
