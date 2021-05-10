@@ -40,9 +40,11 @@
 * https://practicalprogramming.fr/test-api-avec-postman -> lancer des test automatiquement sur Postman
 * https://stackoverflow.com/questions/50715532/how-to-set-the-request-body-via-postmans-pre-request-script -> envoyer une requête dans les tests Postman
 * https://medium.com/@mnu/automatiser-les-tests-dint%C3%A9gration-de-votre-api-avec-postman-et-newman-1051546f3ffe -> automatiser test postman
+* https://stackoverflow.com/questions/58653990/how-change-the-sender-name-of-a-mail-with-nodemailer -> nom de source dans les mails
+* https://nodemailer.com/message/ -> html dans les mails
 
 
-<h3>Reprise de code</h3>
+<h3>Reprise de code ou autre</h3>
 
 * https://www.developpez.net/forums/d564107/javascript/general-javascript/script-transformer-minutes-heures-minutes/ -> code conversion minutes en heures - minutes
 * https://codepen.io/ehermanson/pen/KwKWEv -> inspiration pour connexion / inscription
@@ -58,6 +60,7 @@
 * https://webypress.fr/20-exemples-impressionnants-de-navbar-bootstrap-gratuit-2019/ -> idées bannières
 * https://blog.designcrowd.fr/article/1347/Cr%C3%A9er-un-Bon-Design-de-Barre-de-Menu-de-Navigation -> idées de bannières
 * https://www.iconfinder.com/iconsets/black-white-social-media -> icône réseaux sociaux
+* https://duckduckgo.com/?q=png+van+icon&t=brave&iar=images&iax=images&ia=images&iai=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fpicons-basic-3%2F57%2Fbasic3-021_delivery_van-512.png -> icone camionnette livraison
 
 
 <h3>Workflow Git</h3>
