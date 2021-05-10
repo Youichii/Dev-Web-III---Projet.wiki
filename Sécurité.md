@@ -15,9 +15,22 @@
 <details>
 <summary>Sécurité logicielle</summary></br>
 
+
+Les applications web sont des cibles principales pour les cyberattaques. 
+LEs attaques peuvent être de plusieurs types et façons. Elles vont dépendre des vulnérabilités qui sont les suivantes:
+
+
+
 ## Cross Site Scripting
 
-Lorsqu'on injecte du contenu dans une page on donne accès à son contenu car elle est interprétée par la navigateur. 
+Le Cross Site Scripting est une injection de code du coté client. L'attaque exécute des codes malveillants qui on été écrit dans la page web ou l'application. Un site présente ce type de vulnérabilité si les utilisateurs doivent entrer des données qui sont ensuite générés. Les attaques XSS se répartissent en 3 type:
+
+* XSS permanent: utilisateur entre du JS ou HTML dans un input qui est affiché dans une page web. Ce contenu n'est pas stocké, il est directement livré par l'url.
+
+* XSS stocké: envoie un contenu malicieux sur le serveur de l'application. Ainsi ce contenu sera renvoyé dans le navigateur.
+
+DOM-XSS: XSS coté client
+
 
 ### Les risques
 
@@ -27,9 +40,11 @@ Lorsqu'on injecte du contenu dans une page on donne accès à son contenu car el
 - Défacement de site web
 - Déni de service.
 
-XSS permanent: utilisateur entre du JS ou HTML dans un input qui est affiché dans une page web
-XSS stocké: données sont stockées sur un serveur et afficheées
-DOM-XSS: XSS coté client
+
+### Exemples d'attaques
+
+Lors d'un input un utilisateur malveillant peut injecter dans le champ un code dans le script qui peut être généré ensuite par le page. Il suffit de taper un code du type:
+http://site-non-secure.scurity/home.go?message=<script>codeMalveillant()</script>. Ce code pourrait voler les cookies par exemple et les rediriger vers un autre serveur.
 
 ### Les solutions
 
@@ -37,12 +52,61 @@ DOM-XSS: XSS coté client
 - Valider les données venant des requêtes HTTP
 - OWASP
 
+### Framework pour la prévention XSS
 
+- JSX Data Binding
+- 3rd Party Librairies
+- Summing Up
+
+## Les injections SQL
+
+Cette faille permet aux utilisateurs malveillants d'interagir avec la base de données par une requête. Bien sûr s'en suivra une perte ou un vol de données. 
+
+exemple: 
+
+Si nous avons dans un code une requête du type;
+SELECT idCLients from Client Where name = 'Jean' and PASSWORD = 'f02368945726d5fc2a14eb576f7276c0';
+
+Si lors d'un input un utilisateur entre comme nom Jean';--
+le suite de la requête (and PASSWORD = 'f02368945726d5fc2a14eb576f7276c0';) sera ignorer car les'--' sont un commentaire en SQL. 
+
+## Faille par force brute
+
+Cette techniques consiste à trouver le mot de passe d'un compte en essayant toute les combinaisons possibles, hachées ou non. 
+
+### Protection
+
+Les techniques les plus simples et efficaces de protéger notre site contre ce type t'attaques est de:
+
+- Masquer les pages de connexion à l'administrateur
+- Ne pas utiliser des noms du types "admin"
+- Limiter les tentatives de connexions en bannissant des adresse IP
+- Utiliser des mots de passes les plus complexes possible afin d'augment le temps de recherche des utilisateurs malveillants. 
+
+## Failles d'inclusion
+
+### Faille LFI (Local File Inclusion)
+
+Elle permet de lire le contenu des fichiers présent sur le serveur. L'inclusion étant déjà présente sur le serveur. 
+
+### Faille RFI (Remote File Inclusion)
+
+Elle permet d'inclure un fichier distant et d'exécuter un code, d'accéder et voler des données
+
+### Faille Upload
+
+L'utilisateur charge un fichier avec une extension qui exécute un code. IL suffit de
 
 ## Librairies 
 ## Sources
 
-Cours Dev-WebIII- Sécurité
+- Cours Dev-WebIII- Sécurité
+- https://www.acunetix.com/websitesecurity/cross-site-scripting/
+- https://searchsecurity.techtarget.com/magazineContent/A-new-framework-for-preventing-XSS-attacks
+- https://dev.to/spukas/preventing-xss-in-react-applications-5f5j
+- https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/
+
+
 
 </details>
 
