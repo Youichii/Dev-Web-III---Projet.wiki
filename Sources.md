@@ -169,3 +169,17 @@
 ### US Détaillée
 
 [us détaillée](https://onedrive.live.com/edit.aspx?resid=1EEA3E906BC00559%212130&nd=1)
+
+
+<h3>Sécurité - Règles légales et GDPR</h3>
+
+* (1) https://www.webrankinfo.com/dossiers/droit-internet/obligations-legales-belgique
+* (2) https://www.cgv-pro.fr/mentions-legales-explications
+* (3) https://www.legalstart.fr/fiches-pratiques/relations-commerciales/mentions-legales-site-internet/#ancre1
+* (4) https://www.wonder.legal/fr/modele/cgu-cgv-site
+* (5) https://www.fredericlejeune.be/lancer-un-site-web-e-commerce-cgu-cgv-mentions-legales-privacy-statement/
+* (6) https://www.captaincontrat.com/articles-gestion-entreprise/charte-donnees-personnelles-site
+* (7) https://www.ionos.fr/digitalguide/sites-internet/droit-dinternet/politique-de-confidentialite-sur-internet/
+* (8) https://fr.wikipedia.org/wiki/Politique_de_confidentialit%C3%A9
+* (9) https://mediaserver.cnam.fr/static/mediaserver/docs/cookies/PolitiquedeCookiesUbiCast.html
+* (10) https://www.cookiepolicygenerator.com/cookies-policy-google-analytics/
