@@ -58,6 +58,12 @@ http://site-non-secure.scurity/home.go?message=<script>codeMalveillant()</script
 - 3rd Party Librairies
 - Summing Up
 
+### Protection
+
+Notre frontend est écrit en Language JavaSript avec le framework React. L'architecture de code React nous prémunie déjà de quelques attaques. En effet les chaînes de caractères sont rare en React, les évènement sont gérer d'un façon plus complexe qu'en simple JavaScript. 
+
+dangerouslySetInnerHTML
+
 ## Les injections SQL
 
 Cette faille permet aux utilisateurs malveillants d'interagir avec la base de données par une requête. Bien sûr s'en suivra une perte ou un vol de données. 
@@ -93,9 +99,6 @@ Elle permet de lire le contenu des fichiers présent sur le serveur. L'inclusion
 
 Elle permet d'inclure un fichier distant et d'exécuter un code, d'accéder et voler des données
 
-### Faille Upload
-
-L'utilisateur charge un fichier avec une extension qui exécute un code. IL suffit de
 
 ## Librairies 
 ## Sources
