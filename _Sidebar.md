@@ -12,7 +12,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies">Technologies choisies</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/API">API</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Test">Testing</a>
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Securite">Sécurité</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9">Sécurité</a>
 
 
 <h1>Informations supplémentaires</h1>
@@ -21,7 +21,6 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git">Workflow Git</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub">Choix interactions avec GitHub</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s">Bonnes pratiques</a>
-
 
 
 <h1>Liens</h1>
