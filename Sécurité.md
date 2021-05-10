@@ -70,3 +70,5 @@ Risque = probabilité d'occurence de la menace x impact de la menace
 
 </details>
 
+# Règles légales et GDPR
+
