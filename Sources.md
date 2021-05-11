@@ -42,6 +42,7 @@
 * https://medium.com/@mnu/automatiser-les-tests-dint%C3%A9gration-de-votre-api-avec-postman-et-newman-1051546f3ffe -> automatiser test postman
 * https://stackoverflow.com/questions/58653990/how-change-the-sender-name-of-a-mail-with-nodemailer -> nom de source dans les mails
 * https://nodemailer.com/message/ -> html dans les mails
+* https://askcodez.com/comment-installer-une-police-dans-le-serveur.html -> utiliser une police téléchargée
 
 
 <h3>Reprise de code ou autre</h3>
@@ -63,6 +64,8 @@
 * https://duckduckgo.com/?q=png+van+icon&t=brave&iar=images&iax=images&ia=images&iai=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fpicons-basic-3%2F57%2Fbasic3-021_delivery_van-512.png -> icone camionnette livraison
 * https://www.prada.com/fr/fr.html -> Inspiration de bannière de cookies
 * https://www.lavenir.net/ -> Autre inspiration de bannière de cookies
+* https://stackoverflow.com/questions/11371550/change-hover-css-properties-with-javascript -> changer la classe d'un élément via JS
+* https://dafontfamily.com/benton-sans-font-free-download/ -> télécharger la police benton-sans
 
 
 <h3>Workflow Git</h3>
