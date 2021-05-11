@@ -61,8 +61,11 @@ http://site-non-secure.scurity/home.go?message=<script>codeMalveillant()</script
 ### Protection
 
 Notre frontend est écrit en Language JavaSript avec le framework React. L'architecture de code React nous prémunie déjà de quelques attaques. En effet les chaînes de caractères sont rare en React, les évènement sont gérer d'un façon plus complexe qu'en simple JavaScript. 
+Cependant il existe encore des risques. Afin de s'en prévenir il faudra faire attention à :
 
-dangerouslySetInnerHTML
+- La validation des données entrées par les utilisateurs.
+- De filtrer ces données lors des inputs en bannissant des mots-clés qui pourraient s'introduisent dans le code.
+- l'échappement de caractères qui transforme des caractères tel que < en '&#60. Il existe une librairie en React pour cela qui est React Escape Outside.
 
 ## Les injections SQL
 
@@ -75,6 +78,16 @@ SELECT idCLients from Client Where name = 'Jean' and PASSWORD = 'f02368945726d5f
 
 Si lors d'un input un utilisateur entre comme nom Jean';--
 le suite de la requête (and PASSWORD = 'f02368945726d5fc2a14eb576f7276c0';) sera ignorer car les'--' sont un commentaire en SQL. 
+
+Il est également possible de manipuler les cookies même si ces derniers nés sont pas accessibles aux utilisateurs. En effet les cookies peuvent contenir des données et être encodées en hexadécimal ou hachées. Si des utilisateurs malveillants découvrent le codage, ils peuvent injecter des commandes. 
+
+### Protection
+
+- Filtrer les données en entrée (par des fonctions de validations, des expressions rationnelles, des modules de validations, ...)
+- Faire des requêtes paramètres (pour valider le type et la longueur)
+- Eviter les procédures dynamiques pour éviter de tronquer les requêtes.
+
+
 
 ## Faille par force brute
 
@@ -99,8 +112,19 @@ Elle permet de lire le contenu des fichiers présent sur le serveur. L'inclusion
 
 Elle permet d'inclure un fichier distant et d'exécuter un code, d'accéder et voler des données
 
+## Sécurité API
 
-## Librairies 
+Les API sont également sujet à des failles de sécurité. En effet un utilisateurs peut modifier les chemins présents dans l'URL vers un autre chemin et tomber sur des fichiers.
+
+### Protection
+
+Pour s'en protéger il faut 
+- Désactiver la liste des répertoires du serveur et ne pas afficher les fichiers de sauvegarde. 
+- Limiter l'accès à l'API
+
+Nous pouvons utiliser la librairie ESAPI (OWASP Entreprise Security API) qui est open source et permet au programmeur d'écrire de façon à limiter les risques.
+
+
 ## Sources
 
 - Cours Dev-WebIII- Sécurité
@@ -108,7 +132,7 @@ Elle permet d'inclure un fichier distant et d'exécuter un code, d'accéder et v
 - https://searchsecurity.techtarget.com/magazineContent/A-new-framework-for-preventing-XSS-attacks
 - https://dev.to/spukas/preventing-xss-in-react-applications-5f5j
 - https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/
-
+- https://owasp.org/www-project-enterprise-security-api/#
 
 
 </details>
