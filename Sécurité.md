@@ -133,7 +133,7 @@ Nous pouvons utiliser la librairie ESAPI (OWASP Entreprise Security API) qui est
 - https://dev.to/spukas/preventing-xss-in-react-applications-5f5j
 - https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/
 - https://owasp.org/www-project-enterprise-security-api/#
-
+- https://www.arsouyes.org/blog/2020/31_SQL_Injection
 
 </details>
 
