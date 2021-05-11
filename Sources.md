@@ -61,6 +61,8 @@
 * https://blog.designcrowd.fr/article/1347/Cr%C3%A9er-un-Bon-Design-de-Barre-de-Menu-de-Navigation -> idées de bannières
 * https://www.iconfinder.com/iconsets/black-white-social-media -> icône réseaux sociaux
 * https://duckduckgo.com/?q=png+van+icon&t=brave&iar=images&iax=images&ia=images&iai=https%3A%2F%2Fcdn2.iconfinder.com%2Fdata%2Ficons%2Fpicons-basic-3%2F57%2Fbasic3-021_delivery_van-512.png -> icone camionnette livraison
+* https://www.prada.com/fr/fr.html -> Inspiration de bannière de cookies
+* https://www.lavenir.net/ -> Autre inspiration de bannière de cookies
 
 
 <h3>Workflow Git</h3>
