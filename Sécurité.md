@@ -6,6 +6,7 @@
 
 <details>
 <summary>Voir plus</summary>
+
 1. Premièrement un mot de passe fort est un priorité pour sécurisé sa base de donnée. Il a besoin d'au moins 12 caractères avec des majuscules, minuscules, caractères spéciaux (%$!?) et des nombres.
 
 1. Mettre un limite de tentative de connexion dans le fichier my.cnf (max_connect_errors) afin de changer le nombre limite de connexions avec erreurs avant de se faire _timed out_
