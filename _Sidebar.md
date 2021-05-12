@@ -21,6 +21,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git">Workflow Git</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub">Choix interactions avec GitHub</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s">Bonnes pratiques</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Liens-et-du-fonctionnements">Liens et fonctionnement</a>
 
 
 <h1>Liens</h1>
