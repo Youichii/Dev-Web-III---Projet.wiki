@@ -1,15 +1,11 @@
-# SECURITE
+# Sécurité serveur
+
+
+
+# Sécurité DB
 
 <details>
-
-<summary>Sécurité serveur </summary>
-
-</details>
-
-<details>
-
-<summary>Sécurité DB </summary>
-
+<summary>Voir plus</summary>
 1. Premièrement un mot de passe fort est un priorité pour sécurisé sa base de donnée. Il a besoin d'au moins 12 caractères avec des majuscules, minuscules, caractères spéciaux (%$!?) et des nombres.
 1. Mettre un limite de tentative de connexion dans le fichier my.cnf (max_connect_errors) afin de changer le nombre limite de connexions avec erreurs avant de se faire _timed out_
 1. Pour éviter de subir des injections SQL, dans notre backend node.js, lorsqu'on passe des paramètres dans nos requêtes SQL, il ne faut pas utiliser ${nomVariable} mais _'?'_ et déterminer ensuite ce que chaque '?' doit être remplacé par.
@@ -19,14 +15,16 @@
 
 </details>
 
+
+# Sécurité logicielle
+
+Les applications web sont des cibles principales pour les cyberattaques. <br>
+Les attaques peuvent être de plusieurs types et façons. 
+
 <details>
-<summary>Sécurité logicielle</summary></br>
+<summary>Voir plus</summary><br>
 
-
-Les applications web sont des cibles principales pour les cyberattaques. 
-Les attaques peuvent être de plusieurs types et façons. Elles vont dépendre des vulnérabilités qui sont les suivantes:
-
-
+Ces attaques vont dépendre des vulnérabilités qui sont les suivantes:
 
 ## Cross Site Scripting
 
@@ -131,42 +129,9 @@ Pour s'en protéger il faut
 
 Nous pouvons utiliser la librairie ESAPI (OWASP Entreprise Security API) qui est open source et permet au programmeur d'écrire de façon à limiter les risques.
 
-
-## Sources
-
-- Cours Dev-WebIII- Sécurité
-- https://www.acunetix.com/websitesecurity/cross-site-scripting/
-- https://searchsecurity.techtarget.com/magazineContent/A-new-framework-for-preventing-XSS-attacks
-- https://dev.to/spukas/preventing-xss-in-react-applications-5f5j
-- https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/
-- https://owasp.org/www-project-enterprise-security-api/#
-- https://www.arsouyes.org/blog/2020/31_SQL_Injection
-
+<br> Sources : (Cours Dev-WebIII- Sécurité) ([[2|https://www.acunetix.com/websitesecurity/cross-site-scripting/]]) ([[3|https://searchsecurity.techtarget.com/magazineContent/A-new-framework-for-preventing-XSS-attacks]]) ([[4|https://dev.to/spukas/preventing-xss-in-react-applications-5f5j]]) ([[5|https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/]]) ([[6|https://owasp.org/www-project-enterprise-security-api/#]]) ([[7|https://www.arsouyes.org/blog/2020/31_SQL_Injection]])
 </details>
 
-
-<details>
-<summary>Analyse de la sécurtié</summary
-
-## 1.Types de bien à protéger
-
-## 2.Les menaces
-
-## 3. Les risques associés aux menaces 
-
-Risque = probabilité d'occurence de la menace x impact de la menace
-
-## 4. Classement des menaces en fonction du risque
-
-## 5. Les contre-mesures
-
-## 6.Mise en place des contre-mesures
-
-## 7.Risques résiduels
-
-## 8. Maintenance
-
-</details>
 
 # Règles légales et GDPR
 Vous retrouverez ci-dessous les différentes informations quant à la recherche et à la mise en place des différents éléments pour se conformer aux règles légales et au GDPR.
@@ -176,7 +141,6 @@ Vous retrouverez ci-dessous les différentes informations quant à la recherche 
 
 Il existe différents documents juridiques qu'il est nécessaire de préciser sur un site web.
 Notamment : 
-
 
 ### Mention légale
 > Les Mentions Légales informent les visiteurs d’un site internet sur de nombreux aspects. <br>
