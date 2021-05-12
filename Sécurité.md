@@ -55,13 +55,12 @@ http://site-non-secure.scurity/home.go?message=<script>codeMalveillant()</script
 
 - Utiliser un framework qui évite les failles XSS (ex React )
 - Valider les données venant des requêtes HTTP
-- OWASP
+
 
 ### Framework pour la prévention XSS
 
-- JSX Data Binding
+- JSX Data Binding pour gérer les événements 
 - 3rd Party Librairies
-- Summing Up
 
 ### Protection
 
