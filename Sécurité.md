@@ -249,4 +249,29 @@ Troisièmement, l'utilisateur a la possibilité de ```supprimer son compte``` de
 </details>
 
 
+# Outils pour tester la sécurité du site
+Pour tester la sécurité de notre site, notre choix s'est porté sur deux applications en ligne. 
+
+<details>
+<summary>The Mole</summary><br> 
+
+The Mole est un outil automatique d'exploitation des injections SQL. C'est en fournissant un lien vulnérable ou bien une adresse valide du site ciblé que l'on pourra tester l'injection. Il va permettre de tester la sécurisation de la base de . donnée. Cet outil permet de se prémunir des attaques SQL _(SQLi (Injection SQL) est une ancienne technique où le hacker exécute le instructions SQL malveillantes pour reprendre le site Web. Il est considéré comme vulnérabilité de gravité élevée.)_
+
+__Avantages__ : 
+- Test les cookies 
+
+</details>
+
+<details>
+<summary>Websecurify</summary><br>
+
+Websecurify est un environnement de tests de sécurité intégré tournant sur Windows, Linux et Mac.  Il va identifier des vulnérabilités d'une application web en utilisant des routines avancées de votre navigateur.
+
+__Avantages__ : 
+- Supporté par plusieurs OS.
+- Contrôle automatisé mais comporte aussi un mode manuel. 
+              
+</details>
+
+
 <h6>Toutes les sources quant au différents aspects de la sécurité peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#s%C3%A9curit%C3%A9---r%C3%A8gles-l%C3%A9gales-et-gdpr]].</h6>
