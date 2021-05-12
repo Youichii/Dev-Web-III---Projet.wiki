@@ -188,3 +188,13 @@
 * (8) https://fr.wikipedia.org/wiki/Politique_de_confidentialit%C3%A9
 * (9) https://mediaserver.cnam.fr/static/mediaserver/docs/cookies/PolitiquedeCookiesUbiCast.html
 * (10) https://www.cookiepolicygenerator.com/cookies-policy-google-analytics/
+
+
+<h3>Sécurité logicielle</h3>
+* (1) Cours Dev-WebIII- Sécurité
+* (2) https://www.acunetix.com/websitesecurity/cross-site-scripting/
+* (3) https://searchsecurity.techtarget.com/magazineContent/A-new-framework-for-preventing-XSS-attacks
+* (4) https://dev.to/spukas/preventing-xss-in-react-applications-5f5j
+* (5) https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/
+* (6) https://owasp.org/www-project-enterprise-security-api/#
+* (7) https://www.arsouyes.org/blog/2020/31_SQL_Injection
