@@ -218,25 +218,30 @@ Dans un second temps, plusieurs ```documents juridiques``` ont pu être génér�
 Pour tester la sécurité de notre site, notre choix s'est porté sur deux applications en ligne. 
 
 <details>
-<summary>The Mole</summary><br> 
+<summary>The Mole</summary> 
 
 The Mole est un outil automatique d'exploitation des injections SQL. C'est en fournissant un lien vulnérable ou bien une adresse valide du site ciblé que l'on pourra tester l'injection. Il va permettre de tester la sécurisation de la base de . donnée. Cet outil permet de se prémunir des attaques SQL _(SQLi (Injection SQL) est une ancienne technique où le hacker exécute le instructions SQL malveillantes pour reprendre le site Web. Il est considéré comme vulnérabilité de gravité élevée.)_
 
 __Avantages__ : 
 - Test les cookies 
 
+Lien : https://github.com/tiankonguse/themole.git
+
 </details>
+
 
 <details>
-<summary>Websecurify</summary><br>
+<summary>Mocha</summary>
 
-Websecurify est un environnement de tests de sécurité intégré tournant sur Windows, Linux et Mac.  Il va identifier des vulnérabilités d'une application web en utilisant des routines avancées de votre navigateur.
+Mocha est un framework de test JavaScript riche en fonctionnalités s'exécutant sur Node.js et dans le navigateur. Il effectue des tests asynchrones. Les tests Mocha s'exécutent en série, permettant des rapports flexibles et précis, tout en mappant les exceptions non détectées aux cas de test corrects. 
+
 
 __Avantages__ : 
-- Supporté par plusieurs OS.
-- Contrôle automatisé mais comporte aussi un mode manuel. 
-              
-</details>
+- Test en même temps le frontend et le backend 
 
+              
+Lien : https://github.com/mochajs/mocha.git
+
+</details>
 
 <h6>Toutes les sources quant au différents aspects de la sécurité peuvent être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#s%C3%A9curit%C3%A9---r%C3%A8gles-l%C3%A9gales-et-gdpr]].</h6>
