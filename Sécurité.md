@@ -15,9 +15,15 @@
 
 1. Créer des comptes d'accès avec des privilèges minimums à la base de données 
 
+1. Changer le port par défaut de l'accès à la DB (3306) pour éviter les attaques aléatoires
+
 1. Si notre site est déployé en continue, il faudra également fournir un monitoring continu sur les activités de la base de données afin de tracker toutes menaces
 
-1. Crypter les connexions à MySQL car elles ne le sont pas par défaut
+1. Crypter les connexions à MySQL car elles ne le sont pas par défaut 
+
+1. Créer un backup de la base de données à intervalles régulières avec la commande (_mysqldump mysql-database > databaseName-database-backup.sql_)
+
+
 
 </details>
 
