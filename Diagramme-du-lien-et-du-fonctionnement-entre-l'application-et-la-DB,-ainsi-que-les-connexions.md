@@ -2,7 +2,7 @@
 
 
 # 1. Connexion entre le backend et la base de donnée
-Le backend établie une connection à la base de donnée grâce au frameWork Express.js. 
+Le backend établie une connection à la base de donnée via Node.js qui tourne avec le frameWork Express.js. 
 ```js
 const db = mysql.createConnection({
   host: 'localhost',
