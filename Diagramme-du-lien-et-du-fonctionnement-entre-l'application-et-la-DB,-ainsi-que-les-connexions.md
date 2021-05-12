@@ -2,9 +2,7 @@ image::https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%2
 
 
 # 1. Connexion entre le backend et la base de donnée
-
-
-
+Le backend établie une connection à la base de donnée grâce au frameWork Express.js. 
 ```js
 const db = mysql.createConnection({
   host: 'localhost',
@@ -21,7 +19,7 @@ app.listen(3001, () => {
 Le client effectue une action sur le site, par exemple, il clique sur un bouton, il change de page, il ajoute un produit ect... L'action arrive dans le script javascrit du frontend qui tourne avec le frameWork React.js. 
 
 # 3. Execution de l'Api 
-Le script Js envoie execute la requête qui est transmise au serveur Node.js. 
+Le script Js execute la requête qui est transmise au serveur Node.js. 
 ```js 
   var remplirVille = {method : 'GET',
         headers:{'Content-type':'application/json'}
@@ -35,14 +33,14 @@ Le script Js envoie execute la requête qui est transmise au serveur Node.js.
         })
 ```
 
-
-
 # 4. Execution de la requête SQL dans la base de donnée
+La base de donnée recoit l'API et execute la requête lié (POST, PUT, DELETE, GET).
 
 # 5. Retour de la requête au Backend. 
 La base de donnée renvoie le résultat de la requête (si il y en a un) sous forme d'une valeur JSON. 
 
 # 6. Passage du script JSON du backend au frontend 
+Récupération des valeurs sous forme d'un tableau JSON qui est inséré dans un useState afin de pouvoir être utilisé dans tout le script. 
 
 ```js 
  db.query(sqlInsert,[IdCommande], (err, result) => {
@@ -50,4 +48,7 @@ La base de donnée renvoie le résultat de la requête (si il y en a un) sous fo
     res.send(result);
   })
 ```
+
+# 7. Reaction de la page frontEnd
+Le résultat de la requête du client est affiché si celle si le demandait.   
 
