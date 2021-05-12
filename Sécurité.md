@@ -7,10 +7,15 @@
 <details>
 <summary>Voir plus</summary>
 1. Premièrement un mot de passe fort est un priorité pour sécurisé sa base de donnée. Il a besoin d'au moins 12 caractères avec des majuscules, minuscules, caractères spéciaux (%$!?) et des nombres.
+
 1. Mettre un limite de tentative de connexion dans le fichier my.cnf (max_connect_errors) afin de changer le nombre limite de connexions avec erreurs avant de se faire _timed out_
+
 1. Pour éviter de subir des injections SQL, dans notre backend node.js, lorsqu'on passe des paramètres dans nos requêtes SQL, il ne faut pas utiliser ${nomVariable} mais _'?'_ et déterminer ensuite ce que chaque '?' doit être remplacé par.
+
 1. Créer des comptes d'accès avec des privilèges minimums à la base de données 
+
 1. Si notre site est déployé en continue, il faudra également fournir un monitoring continu sur les activités de la base de données afin de tracker toutes menaces
+
 1. Crypter les connexions à MySQL car elles ne le sont pas par défaut
 
 </details>
