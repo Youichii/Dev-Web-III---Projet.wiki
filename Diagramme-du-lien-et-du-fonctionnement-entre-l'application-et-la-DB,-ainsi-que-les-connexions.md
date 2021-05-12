@@ -1,4 +1,4 @@
-image::https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/Sch%C3%A9ma_Interconnexion.png[Légende]
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/Sch%C3%A9ma_Interconnexion.png)
 
 
 # 1. Connexion entre le backend et la base de donnée
