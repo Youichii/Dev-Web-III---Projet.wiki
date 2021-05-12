@@ -34,7 +34,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R13** : [[Testing|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Testing]]
 
-**R14** : _présentation aspects sécurité, avec petite analyse de sécurité_
+**R14** : [[Sécurité|https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9]]
 
 **R15** : _présentation de tout aspect qui met en valeur votre projet (par exemple des aspects devops, ou toute approche ou travail intéressant non repris dans les autres points)_
 
@@ -44,6 +44,6 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R18** : [[Organisation groupe|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s]]
 
-**R19** : _explication de ce qui a été réalisé pour respecter le cadre légal (GDPR, propriété intellectuelle, …)_
+**R19** : [[Règles léglaes|https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9#r%C3%A8gles-l%C3%A9gales-et-gdpr]]
 
 **R20** : [[Conclusions personnelles|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Conclusion-personnelle]]
