@@ -211,8 +211,6 @@ Dans un second temps, plusieurs ```documents juridiques``` ont pu être génér�
 * Les **CONDITIONS GENERALES D'UTILISATION** ont pu être générées grâce au site [[LegalPlace|https://www.legalplace.fr/contrats/conditions-generales-d-utilisation/]] et peuvent être retrouvées dans le pied de page du site web.
 * La **POLITIQUE DE COOKIES** a pu être générée grâce au site [[Privacy Policy|https://app.privacypolicies.com/]], et peut être retrouvée dans la bannière de prévention des cookies lors de l'arrivée sur le site, également sur le pied de page du site web (la [[politique de cookies|https://www.privacypolicies.com/live/544cc1d9-8359-45cf-a543-ab63691364cf]] en question).
 
-Troisièmement, l'utilisateur a la possibilité de ```supprimer son compte``` depuis son profil privé, afin de pouvoir respecter ça.
-
 </details>
 
 
