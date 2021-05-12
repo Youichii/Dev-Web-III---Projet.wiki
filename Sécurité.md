@@ -203,7 +203,7 @@ Différents éléments ont pu être mis en place afin de respecter au mieux les 
 
 Le premier élément mis en place est une ```bannière``` indiquant aux utilisateurs arrivants sur la page d'accueil que le site utilise des cookies. Dans notre cas, leur utilisation est obligatoire.
 
-Dans un second temps, plusieurs ```documents juridiques``` ont pu être générés grâce à divers sites. Malheureusement, une bonne écriture de ces documents est payante, dès lors il est possible que pas mal d'informations soient manquantes ou fausses dans nos documents, bien que nous ayons essayé de correspondre aux mieux à nos informations.
+Dans un second temps, plusieurs ```documents juridiques``` ont pu être générés grâce à des générateurs automatiques. Bien sûr, il est conseillé de faire appel à un professionnel, cependant pour le cas présent, nous avons rassemblé un ensemble d’éléments qui servent de point de départ, mais ils ne sont bien entendu pas dans leur version définitive. Les informations sont approximatives ; 
 
 * Les **MENTIONS LEGALES** ont pu être générées grâce au site [[Générateur de Mentions Légales|https://www.generer-mentions-legales.com/download.php?ref=vsc4gp8bkt4cnlq7tankjmxjt9rqu8&e=o]], et peuvent être retrouvées dans le pied de page du site web.
 * La **POLITIQUE DE CONFIDENTIALITE** a pu être générée via le site [[Privacy Policy|https://app.privacypolicies.com/]], et peut être retrouvée lors de l'inscription et également dans le pied de page du site web (la [[politique de confidentialité|https://www.privacypolicies.com/live/5b2841b7-4ad5-46a7-ac31-25ea7960e6f3]] en question).
