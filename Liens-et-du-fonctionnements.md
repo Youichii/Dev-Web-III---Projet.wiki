@@ -1,3 +1,5 @@
+Diagramme du lien et du fonctionnement entre l'application et la DB, ainsi que les connexions
+
 ![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/Sch%C3%A9ma_Interconnexion.png)
 
 
