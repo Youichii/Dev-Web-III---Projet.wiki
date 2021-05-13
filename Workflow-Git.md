@@ -43,6 +43,8 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
 * 24. Deploiement ------------ JAMAIS MERGER
 * 25. Déploiement ------------ JAMAIS MERGER
 * 26. Historique_Refactoring
+* 27. Cookies_ProfilPrive
+* 28. TestDeploiement
 
 </details>
 
