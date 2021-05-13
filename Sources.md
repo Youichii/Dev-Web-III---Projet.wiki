@@ -43,6 +43,9 @@
 * https://stackoverflow.com/questions/58653990/how-change-the-sender-name-of-a-mail-with-nodemailer -> nom de source dans les mails
 * https://nodemailer.com/message/ -> html dans les mails
 * https://askcodez.com/comment-installer-une-police-dans-le-serveur.html -> utiliser une police téléchargée
+* https://medium.com/bb-tutorials-and-thoughts/how-to-develop-and-build-react-app-with-nodejs-bc06fa1c18f3 -> déployer l'application sur un VPS
+* https://www.phusionpassenger.com/library/deploy/nginx/deploy/nodejs/ -> déployer avec Nginx
+* https://gist.github.com/bradtraversy/cd90d1ed3c462fe3bddd11bf8953a896 -> déployer avec Nginx et pm2
 
 
 <h3>Reprise de code ou autre</h3>
