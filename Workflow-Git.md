@@ -25,26 +25,26 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
 * 6. Historique -------------- MERGE - FINIE
 * 7. Informations-HTML ------- MERGE - FINIE
 * 8. Inscription ------------- MERGE - FINIE
-* 9. Newsletter
+* 9. Newsletter -------------- MERGE - FINIE
 * 10. PageStaff -------------- MERGE - FINIE
 * 11. Panier ----------------- MERGE - FINIE
 * 12. ProfilPrive-HTML ------- MERGE - FINIE
 * 13. Statistiques ----------- MERGE - FINIE
 * 14. CorrectionMerge -------- MERGE - FINIE
 * 15. Accueil ---------------- MERGE - FINIE
-* 16. Communautee_Refactoring 
+* 16. Communautee_Refactoring  MERGE - FINIE
 * 17. Menu_Refactoring
 * 18. Navlinks --------------- A FAIRE
 * 19. Refactoring ------------ MERGE - FINIE
 * 20. ReglesLegales ---------- MERGE - FINIE
 * 21. Testing ---------------- JAMAIS MERGER
 * 22. ValidationMail --------- MERGE - FINIE
-* 23. ConnexionCookie
+* 23. ConnexionCookie -------- MERGE - FINIE
 * 24. Deploiement ------------ JAMAIS MERGER
 * 25. Déploiement ------------ JAMAIS MERGER
-* 26. Historique_Refactoring
+* 26. Historique_Refactoring - MERGE - FINIE
 * 27. Cookies_ProfilPrive
-* 28. TestDeploiement
+* 28. TestDeploiement -------- JAMAIS MERGER
 
 </details>
 
