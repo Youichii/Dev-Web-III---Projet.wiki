@@ -46,6 +46,8 @@
 * https://medium.com/bb-tutorials-and-thoughts/how-to-develop-and-build-react-app-with-nodejs-bc06fa1c18f3 -> déployer l'application sur un VPS
 * https://www.phusionpassenger.com/library/deploy/nginx/deploy/nodejs/ -> déployer avec Nginx
 * https://gist.github.com/bradtraversy/cd90d1ed3c462fe3bddd11bf8953a896 -> déployer avec Nginx et pm2
+* https://fr.wikipedia.org/wiki/JSDoc -> JSDoc
+* https://www.inforbiro.com/blog/mysql-cant-specify-target-table-for-update-in-from-clause -> erreur sql lors d'une modification de la DB
 
 
 <h3>Reprise de code ou autre</h3>
