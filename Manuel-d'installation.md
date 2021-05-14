@@ -1,21 +1,7 @@
 1. sudo apt install nodejs (https://linuxconfig.org/how-to-install-node-js-on-linux)
 2. sudo apt install npm (https://www.geeksforgeeks.org/installation-of-node-js-on-linux/)
-3. npm install -g nodechef-cli (https://www.nodechef.com/docs/node/deploy)
-4. mkdir dev
-5. git clone https://github.com/Youichii/Dev-Web-III---Projet.git (https://www.technipages.com/how-to-clone-a-git-repository-in-linux)
-7. app.use(express.static(path.join(__dirname, '../frontend/build'))); (index.js)
-8. rajouter quire path
-9. rajouter le app.get('/', (req,res) => {
-  res.sendFile(path.join(__dirname, '../frontend/build/index.html'));
-});
-10. "proxy": "http://localhost:3001" rajouter dans package.json frontend
-11. supprimer les liens devant les http://localhost labla
-6. npm run build (dans le frontend dans VS)
-12. curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
-13. git clone https://github.com/Youichii/Dev-Web-III---Projet.git
-14. cd frontend puis npm install 
-15. npm run build
-16 backend npm install 
+##3. npm install -g nodechef-cli (https://www.nodechef.com/docs/node/deploy)
+
 17. sudo oufw disable
 18. sudo npm i pm2 -g
 19? pm2 start index.js (lancer le truc en bg)
@@ -114,15 +100,6 @@ server {
 27. sudo service nginx status
 
 
-
-
-
-apres chaque git :
-	faire npm install (côte frontend)
-	cote backend : npm install express
-	
-	
-	
 	
 	
 28. mkdir db
@@ -213,3 +190,20 @@ sudo curl -L "https://github.com/docker/compose/releases/download/1.29.1/docker-
 sudo chmod +x /usr/local/bin/docker-compose
 
 --> https://docs.docker.com/compose/install/
+
+
+
+Une fois que toute la partie installation technique est faite, il va être possible de déployer la partie code ;
+4. mkdir dev
+7. app.use(express.static(path.join(__dirname, '../frontend/build'))); (index.js)
+8. rajouter quire path
+rajouter le app.get('/', (req,res) => {
+  res.sendFile(path.join(__dirname, '../frontend/build/index.html'));
+});
+6. npm run build (dans le frontend dans VS)
+12. curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+
+13. git clone https://github.com/Youichii/Dev-Web-III---Projet.git (https://www.technipages.com/how-to-clone-a-git-repository-in-linux)
+14. cd frontend puis npm install 
+15. npm run build
+16. backend npm install 
