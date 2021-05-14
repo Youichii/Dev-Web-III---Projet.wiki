@@ -14,6 +14,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Test">Testing</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9">Sécurité</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9---cours-th%C3%A9orique">Sécurité V2</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Manuel-d'installation">Manuel d'installation</a>
 
 
 <h1>Informations supplémentaires</h1>
