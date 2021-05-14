@@ -26,7 +26,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R9** : [[API|https://github.com/Youichii/Dev-Web-III---Projet/wiki/API]]
 
-**R10**	: _manuel d'installation (et non d'utilisation)_
+**R10**	: [[Manuel d'installation|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Manuel-d'installation]]
 
 **R11** : [[Trello|https://trello.com/b/lSXRMihT/projet-dev]] - [[Clockify|https://clockify.me/projects/601e90f785b4530e2ed71ba0/edit]] - _Site_
 
