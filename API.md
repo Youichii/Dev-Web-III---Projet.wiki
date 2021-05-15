@@ -41,177 +41,315 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     </tr>
     <tr>
         <td>GET</td>
-        <td>/opinions</td>
-        <td>200 OK</td>
-        <td>Récupérer les commentaires des clients</td>
+        <td>/api/orders/{IdCommande}</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/pictures</td>
-        <td>200 OK</td>
-        <td>Récupérer les photos de nourriture</td>
+        <td>/api/users/{IdClient}/address</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/menu</td>
-        <td>200 OK</td>
-        <td>Récupérer les différents composants du <br> menu</td>
-    </tr>
-    <tr>
-        <td>POST</td>
-        <td>/add/{user-ID}</td>
-        <td>201 Created</td>
-        <td>Ajouter un élément du menu au panier</td>
+        <td>/api/orders</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/orders/{user-ID}</td>
-        <td>200 OK</td>
-        <td>Récupérer la commande d’un utilisateur</td>
+        <td>/api/hours</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/orders/users/{IdClient}</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/orders/quantity</td>
-        <td>201 Created</td>
-        <td>Modifier la quantité d’un article</td>
+        <td>/api/orders/{IdCommande}/foods/{IdProduit}</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
-        <td>GET</td>
-        <td>/users/{user-ID}/informations</td>
-        <td>200 OK</td>
-        <td>Récupérer les informations d’un utilisateur</td>
+        <td>PUT</td>
+        <td>/api/orders/states</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
-        <td>GET</td>
-        <td>/users/mails</td>
-        <td>200 OK</td>
-        <td>Récupérer les mails et mot de passe de tous <br> les utilisateurs</td>
-    </tr>
-    <tr>
-        <td>POST</td>
-        <td>/user</td>
-        <td>200 OK</td>
-        <td>Créer un utilisateur</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/users/search?mail={user-mail}&password={user-pwd}</td>
-        <td>200 OK</td>
-        <td>Récupérer le client lié aux informations précisées</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/informations</td>
-        <td>200 OK</td>
-        <td>Récupérer les informations du restaurant <br> (préciser?)</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/orders</td>
-        <td>200 OK</td>
-        <td>Récupérer toutes les commandes (à faire, en <br> cours, envoyées)</td>
-    </tr>
-    <tr>
-        <td>POST</td>
-        <td>/orders</td>
-        <td>201 Created</td>
-        <td>Ajouter une commande</td>
+        <td>PUT</td>
+        <td>/api/orders</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>DELETE</td>
-        <td>/orders</td>
-        <td>204 No Content</td>
-        <td>Supprimer une commande</td>
+        <td>/api/orders</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>POST</td>
+        <td>/api/users</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
-        <td>/history</td>
-        <td>200 OK</td>
-        <td>Récupérer l'historique de toutes les commandes</td>
+        <td>/api/client/{IdClient}</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/coord/horaires</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/coordoonees</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-timetable</td>
-        <td>201 Created</td>
-        <td>Modification de l'horaire du site</td>
+        <td>/api/client/mail</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-distance</td>
-        <td>201 Created</td>
-        <td>Modification du rayon de livraison du site</td>
+        <td>/api/client/phone</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-menu/id/{id} <br> /name/{name}/price/{price} <br> &desc={}</td>
-        <td>201 Created</td>
-        <td>Modification des plats du site</td>
-    </tr>
-    <tr>
-        <td>DELETE</td>
-        <td>/old-menu/id/{id}</td>
-        <td>204 No Content</td>
-        <td>Suppression d'un plat du restaurant</td>
+        <td>/api/client/adress</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-pictures/id/{id}</td>
-        <td>201 Created</td>
-        <td>Modification des photos du restaurant</td>
-    </tr>
-    <tr>
-        <td>DELETE</td>
-        <td>/old-picture/id/{id}</td>
-        <td>204 No Content</td>
-        <td>Suppression d'une photo du restaurant</td>
+        <td>/api/client/username</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/new-contact</td>
-        <td>201 Created</td>
-        <td>Modification du contact du site</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/age-stat</td>
-        <td>200 OK</td>
-        <td>Récupérer les statistiques à propos de l'âge</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/localisation-stat</td>
-        <td>200 OK</td>
-        <td>Récupérer les statistiques à propos de la <br> localisation</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/sexe-stat</td>
-        <td>200 OK</td>
-        <td>Récupérer les statistiques à propos du sexe</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/community</td>
-        <td>200 OK</td>
-        <td>Récupérer les informations publiques de tous les <br> comptes clients</td>
-    </tr>
-    <tr>
-        <td>GET</td>
-        <td>/client-filter</td>
-        <td>200 OK</td>
-        <td>Récupérer un certains groupe de clients sur base <br> du filtre imposé</td>
+        <td>/api/coord/horaires</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
-        <td>/client-update</td>
-        <td>201 Created</td>
-        <td>Ecriture d'un commentaire à propos d'un client</td>
+        <td>/api/coord/mail</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
-        <td>GET</td>
-        <td>/private</td>
-        <td>200 OK</td>
-        <td>Récupérer les informations privées d'un client</td>
+        <td>PUT</td>
+        <td>/api/coord/tel</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>PUT</td>
+        <td>/api/coord/address</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>POST</td>
+        <td>/api/menu</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>SUITE</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
 </table>
 
