@@ -46,6 +46,7 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
 * 27. Cookies_ProfilPrive
 * 28. TestDeploiement -------- JAMAIS MERGER
 * 29. BanniereCookie --------- MERGE - FINIE
+* 29. LienInterpage ---------- MERGE - FINIE
 
 </details>
 
