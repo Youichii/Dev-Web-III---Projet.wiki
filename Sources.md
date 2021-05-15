@@ -71,6 +71,7 @@
 * https://www.lavenir.net/ -> Autre inspiration de bannière de cookies
 * https://stackoverflow.com/questions/11371550/change-hover-css-properties-with-javascript -> changer la classe d'un élément via JS
 * https://dafontfamily.com/benton-sans-font-free-download/ -> télécharger la police benton-sans
+* https://github.com/Mastermindzh/react-cookie-consent -> bannière de cookies pré-existante
 
 
 <h3>Workflow Git</h3>
