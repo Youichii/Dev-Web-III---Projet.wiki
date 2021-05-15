@@ -194,6 +194,8 @@
 * (8) https://fr.wikipedia.org/wiki/Politique_de_confidentialit%C3%A9
 * (9) https://mediaserver.cnam.fr/static/mediaserver/docs/cookies/PolitiquedeCookiesUbiCast.html
 * (10) https://www.cookiepolicygenerator.com/cookies-policy-google-analytics/
+* (11) (https://cherrypulp.com/fr/gdpr-4-regles-a-suivre-pour-mettre-votre-site-aux-normes/)
+* (12) https://www.follow-us.eu/gdpr-to-do-list-pour-un-site-web-conforme-2/
 
 
 <h3>Sécurité logicielle</h3>
