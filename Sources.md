@@ -196,6 +196,7 @@
 
 
 <h3>Sécurité logicielle</h3>
+
 * (1) Cours Dev-WebIII- Sécurité
 * (2) https://www.acunetix.com/websitesecurity/cross-site-scripting/
 * (3) https://searchsecurity.techtarget.com/magazineContent/A-new-framework-for-preventing-XSS-attacks
@@ -206,4 +207,5 @@
 
 
 <h3>Manuel d'installation</h3>
+
 * à remplir
