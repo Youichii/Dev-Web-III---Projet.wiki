@@ -1,25 +1,44 @@
-1. sudo apt install nodejs (https://linuxconfig.org/how-to-install-node-js-on-linux)
-2. sudo apt install npm (https://www.geeksforgeeks.org/installation-of-node-js-on-linux/)
-##3. npm install -g nodechef-cli (https://www.nodechef.com/docs/node/deploy)
+# Manuel d'installation
 
-17. sudo oufw disable
-18. sudo npm i pm2 -g
-19? pm2 start index.js (lancer le truc en bg)
-20. sudo apt install nginx (installer nginw)
-21. sudo nano /etc/nginx/sites-available/default
-	server {
-    #root   /home/debian/react-flask-app/build;
-    #server_name  coach.l1-2.ephec-ti.be;
-    error_log  /etc/nginx/error.log;
-    access_log  /etc/nginx/access.log;
-	location / {
-		proxy_pass http://localhost:5000; #whatever port your app runs on
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-	}
+Vous retrouverez ci-dessous les différentes étapes d'installation afin de déployer notre application ;
+
+## Node.js - React
+Afin de déployer notre application au niveau du code : 
+
+
+##### 1. Il est nécessaire de posséder Node.js, qu'il est donc possible d'installer grâce à la commande suivante (a) :
+> sudo apt install nodejs
+
+
+##### 2. Il est également nécessaire de possèder npm, qu'il est possible d'installer grâce à la commande suivante (b) :
+> sudo apt install npm 
+
+
+##### 3. Nous installons ensuite PM2, qui va nous permettre de lancer Node.js en arrière plan par après ;
+> sudo npm i pm2 -g
+
+
+##### 4. Il est ensuite nécessaire d'installer un serveur web. Nous avons décidé d'utiliser Nginx. Les commandes qui suivent permettent de l'installer ainsi que de le configurer :
+> sudo apt install nginx
+
+
+##### 5. Il faut ensuite modifier le fichier ```/etc/nginx/sites-available/default.conf``` et y placer les bonnes informations ;
+<details>
+<summary>&emsp; Voir la configuration</summary>
+
+```
+server {
+	server_name  chicknfish.l2-1.ephec-ti.be;
+	error_log  /etc/nginx/error.log;
+	access_log  /etc/nginx/access.log;
+        location / {
+                proxy_pass http://localhost:3001; #whatever port your app runs on
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection 'upgrade';
+                proxy_set_header Host $host;
+                proxy_cache_bypass $http_upgrade;
+        }
     #location /api {
     #    include proxy_params;
     #    proxy_pass http://localhost:5000;
@@ -28,7 +47,16 @@
     #error_page  404              /404.html;
     # redirect server error pages to the static page /50x.html
 }
-22. modifier nginx.conf 
+```
+
+</details>
+
+
+##### 6. Le fichier nginx.conf est également à modifier ;
+<details>
+<summary>&emsp; Voir la configuration</summary>
+
+```
 user  nginx;
 worker_processes  auto;
 
@@ -69,41 +97,89 @@ http {
     add_header X-Frame-Options "SAMEORIGIN";
     add_header X-XSS-Protection "1; mode=block";
 }
+```
 
-23. sudo useradd -s /bin/false www
-24. useradd -s /bin/false www (vérifier la syntaxe)
-25. sudo service nginx restart
-26 default.conf 
-server {
-    #root   /home/debian/react-flask-app/build;
-    server_name  chicknfish.l2-1.ephec-ti.be;
-    error_log  /etc/nginx/error.log;
-    access_log  /etc/nginx/access.log;
-        location / {
-                proxy_pass http://localhost:3001; #whatever port your app runs on
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-        }
-    #location /api {
-    #    include proxy_params;
-    #    proxy_pass http://localhost:5000;
-    #}
+</details>
 
-    #error_page  404              /404.html;
-    # redirect server error pages to the static page /50x.html
-}
+##### 7. Il est alors nécessaire de redémarrer NGINX 
+> sudo service nginx restart
 
 
-27. sudo service nginx status
+##### 8. Une fois que toute la partie installation technique est faite, il va être possible de déployer la partie code. Nous commençons par exécuter la commande suivante ;
+> curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 
 
-	
-	
-28. mkdir db
-29. nano docker-compose.yml
+#### Nous clonons ensuite le github adéquat, qui possède le code (e) : 
+> git clone https://github.com/Youichii/Dev-Web-III---Projet.git
+
+
+##### 9. Ensuite, il est nécessaire que le fichier ```index.js``` présent dans le backend possède les lignes suivantes : 
+
+<details>
+<summary>Voir plus</summary>
+
+```shell
+var path = require('path'); 
+app.use(express.static(path.join(__dirname, '../frontend/build'))); (index.js)
+app.get('/', (req,res) => {
+  res.sendFile(path.join(__dirname, '../frontend/build/index.html'));
+});
+```
+</details>
+
+
+##### 10. Pour être sûr que le backend possède toutes ses dépendances, nous tapons la commande suivante depuis le dossier backend : 
+npm install 
+
+
+##### 11. Ensuite, nous nous déplaçons dans le côté frontend, et appliquons la même commande :
+> npm install 
+
+
+##### 12. Nous devons ensuite, depuis le dossier frontend, build le code, et ce, grâce à la commande suivante :
+npm run build
+
+
+##### 13. Il est dès lors possible de lancer Node.js grâce à la commande suivante ;
+> pm2 start index.js
+
+Où ```index.js``` est le fichier principal de Node.js
+
+
+
+## DB
+Afin déployer notre code au niveau de la base de données : 
+
+##### 14. Il faut commencer par installer docker (c) ;
+> sudo apt-get remove docker docker-engine docker.io containerd runc
+
+> sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
+
+> curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+> echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+>
+ 
+> sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+ 
+##### 15. Après cela, il faut installer docker-compose (d)
+> sudo curl -L "https://github.com/docker/compose/releases/download/1.29.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+> sudo chmod +x /usr/local/bin/docker-compose
+
+
+##### 16. Ensuite, il faut créer un directory qui accueillera toutes les données concernant la base de données ; 
+> mkdir db
+
+
+##### 17. On y crée un fichier ```docker-compose.yml``` dans lequel on va placer les informations suivantes : 
+
+<details>
+<summary>Voir plus</summary>
+
+```shell 
 version: "2"
 
 services:
@@ -131,79 +207,56 @@ networks:
           config:
               - subnet: 172.16.0.0/24
                 gateway:  172.16.0.254
+```
+</details>
 
-30. create dockerfile
+
+##### 18. Ensuite, nous créons un répertoire ```DB```
+> mkdir DB
+
+
+##### 19. Dans ce répertoire, on va créer le fichier ```Dockerfile```, dans lequel on place les informations suivantes : 
+
+<details>
+<summary>Voir plus</summary>
+
+```shell 
 FROM mysql:latest
 
 COPY db.sql /docker-entrypoint-initdb.d/
+```
+
+</details>
 
 
-31. create db.sql
-CREATE USER 'test'@'localhost' IDENTIFIED BY 'mdp';
-CREATE USER 'test'@'135.125.101.212' IDENTIFIED BY 'mdp';
+##### 20. Ensuite nous créons, toujours dans le répertoire DB, le fichier db.sql, dans lequel nous plaçons les informations suivantes : 
 
+<details>
+<summary>Voir plus</summary>
+
+```shell
+CREATE USER 'test'@'localhost' IDENTIFIED BY '*****';
+CREATE USER 'test'@'135.125.101.212' IDENTIFIED BY '*****';
 
 CREATE DATABASE db_chicknfish;
 
 GRANT ALL PRIVILEGES ON db_chicknfish.*  TO 'test'@'localhost';
 GRANT ALL PRIVILEGES ON db_chicknfish.*  TO 'test'@'135.125.101.212';
 
-
 USE db_chicknfish;
+```
+</details>
 
-CREATE TABLE jeux(
-    id_jeu INTEGER NOT NULL AUTO_INCREMENT,
-    nom_jeu CHAR(40) NOT NULL,
-    prix DECIMAL(5,2) NOT NULL,
-    PRIMARY KEY(id_jeu)
-);
-
-INSERT INTO jeux (nom_jeu, prix)
-VALUES ("cheval en bois", 32.50)
-
-32. installer docker 
-sudo apt-get remove docker docker-engine docker.io containerd runc
-
-sudo apt-get install \
-    apt-transport-https \
-    ca-certificates \
-    curl \
-    gnupg \
-    lsb-release
-	
-curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-
-echo \
-  "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian \
-  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-  
- sudo apt-get install docker-ce docker-ce-cli containerd.io
- 
- 
---> https://docs.docker.com/engine/install/debian/
- 
-
-33. installer docker-compose 
-sudo curl -L "https://github.com/docker/compose/releases/download/1.29.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-
-
-sudo chmod +x /usr/local/bin/docker-compose
-
---> https://docs.docker.com/compose/install/
+Ensuite, il va être nécessaire de créer les différentes tables, ainsi que les données qui s'y trouveront.
 
 
 
-Une fois que toute la partie installation technique est faite, il va être possible de déployer la partie code ;
-4. mkdir dev
-7. app.use(express.static(path.join(__dirname, '../frontend/build'))); (index.js)
-8. rajouter quire path
-rajouter le app.get('/', (req,res) => {
-  res.sendFile(path.join(__dirname, '../frontend/build/index.html'));
-});
-6. npm run build (dans le frontend dans VS)
-12. curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+# Sources
+(a) (https://linuxconfig.org/how-to-install-node-js-on-linux)
+(b) (https://www.geeksforgeeks.org/installation-of-node-js-on-linux/)
+(c) https://docs.docker.com/engine/install/debian/
+(d) https://docs.docker.com/compose/install/
+(e) (https://www.technipages.com/how-to-clone-a-git-repository-in-linux)
 
-13. git clone https://github.com/Youichii/Dev-Web-III---Projet.git (https://www.technipages.com/how-to-clone-a-git-repository-in-linux)
-14. cd frontend puis npm install 
-15. npm run build
-16. backend npm install 
+
+<h6>Les différentes sources utilisées peuvent être retrouvées à cette [[page-ci|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#manuel-dinstallation]].</h6>
