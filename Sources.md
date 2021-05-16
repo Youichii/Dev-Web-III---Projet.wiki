@@ -48,6 +48,9 @@
 * https://gist.github.com/bradtraversy/cd90d1ed3c462fe3bddd11bf8953a896 -> déployer avec Nginx et pm2
 * https://fr.wikipedia.org/wiki/JSDoc -> JSDoc
 * https://www.inforbiro.com/blog/mysql-cant-specify-target-table-for-update-in-from-clause -> erreur sql lors d'une modification de la DB
+* https://tutorialdeep.com/knowhow/apply-opacity-background-color-css/ -> transparence css
+* https://css-tricks.com/focusing-background-image-precise-location-percentages/ -> images css
+* https://stackoverflow.com/questions/63657431/react-how-to-redirect-in-react -> redirection en React
 
 
 <h3>Reprise de code ou autre</h3>
