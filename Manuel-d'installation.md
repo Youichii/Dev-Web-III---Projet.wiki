@@ -6,23 +6,16 @@ Vous retrouverez ci-dessous les différentes étapes d'installation afin de dép
 Afin de déployer notre application au niveau du code : 
 
 
-##### 1. Il est nécessaire de posséder Node.js, qu'il est donc possible d'installer grâce à la commande suivante (a) :
-> sudo apt install nodejs
+1. Il est nécessaire de posséder Node.js, qu'il est donc possible d'installer grâce à la commande suivante (a) :
+
+2. Il est également nécessaire de possèder npm, qu'il est possible d'installer grâce à la commande suivante (b) :
+
+3. Nous installons ensuite PM2, qui va nous permettre de lancer Node.js en arrière plan par après ;
+
+4. Il est ensuite nécessaire d'installer un serveur web. Nous avons décidé d'utiliser Nginx. Les commandes qui suivent permettent de l'installer ainsi que de le configurer :
 
 
-##### 2. Il est également nécessaire de possèder npm, qu'il est possible d'installer grâce à la commande suivante (b) :
-> sudo apt install npm 
-
-
-##### 3. Nous installons ensuite PM2, qui va nous permettre de lancer Node.js en arrière plan par après ;
-> sudo npm i pm2 -g
-
-
-##### 4. Il est ensuite nécessaire d'installer un serveur web. Nous avons décidé d'utiliser Nginx. Les commandes qui suivent permettent de l'installer ainsi que de le configurer :
-> sudo apt install nginx
-
-
-##### 5. Il faut ensuite modifier le fichier ```/etc/nginx/sites-available/default.conf``` et y placer les bonnes informations ;
+5. Il faut ensuite modifier le fichier ```/etc/nginx/sites-available/default.conf``` et y placer les bonnes informations ;
 <details>
 <summary>&emsp; Voir la configuration</summary>
 
@@ -52,7 +45,7 @@ server {
 </details>
 
 
-##### 6. Le fichier nginx.conf est également à modifier ;
+6. Le fichier nginx.conf est également à modifier ;
 <details>
 <summary>&emsp; Voir la configuration</summary>
 
@@ -101,19 +94,13 @@ http {
 
 </details>
 
-##### 7. Il est alors nécessaire de redémarrer NGINX 
-> sudo service nginx restart
+7. Il est alors nécessaire de redémarrer NGINX 
 
+8a. Une fois que toute la partie installation technique est faite, il va être possible de déployer la partie code. Nous commençons par exécuter la commande suivante ;
 
-##### 8. Une fois que toute la partie installation technique est faite, il va être possible de déployer la partie code. Nous commençons par exécuter la commande suivante ;
-> curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+8b. Nous clonons ensuite le github adéquat, qui possède le code (e) : 
 
-
-#### Nous clonons ensuite le github adéquat, qui possède le code (e) : 
-> git clone https://github.com/Youichii/Dev-Web-III---Projet.git
-
-
-##### 9. Ensuite, il est nécessaire que le fichier ```index.js``` présent dans le backend possède les lignes suivantes : 
+9. Ensuite, il est nécessaire que le fichier ```index.js``` présent dans le backend possède les lignes suivantes : 
 
 <details>
 <summary>Voir plus</summary>
@@ -128,53 +115,76 @@ app.get('/', (req,res) => {
 </details>
 
 
-##### 10. Pour être sûr que le backend possède toutes ses dépendances, nous tapons la commande suivante depuis le dossier backend : 
-npm install 
+10. Pour être sûr que le backend possède toutes ses dépendances, nous tapons la commande suivante depuis le dossier backend : 
 
+11. Ensuite, nous nous déplaçons dans le côté frontend, et appliquons la même commande :
 
-##### 11. Ensuite, nous nous déplaçons dans le côté frontend, et appliquons la même commande :
-> npm install 
+12. Nous devons ensuite, depuis le dossier frontend, build le code, et ce, grâce à la commande suivante : 
 
-
-##### 12. Nous devons ensuite, depuis le dossier frontend, build le code, et ce, grâce à la commande suivante :
-npm run build
-
-
-##### 13. Il est dès lors possible de lancer Node.js grâce à la commande suivante ;
-> pm2 start index.js
+13. Il est dès lors possible de lancer Node.js grâce à la commande suivante ;
 
 Où ```index.js``` est le fichier principal de Node.js
 
+***
 
+<details>
+<summary>Détails des commandes côté Node.js - React</summary><br>
+
+```shell
+(1) sudo apt install nodejs
+```
+
+```shell
+(2) sudo apt install npm
+```
+
+```shell
+(3) sudo npm i pm2 -g
+```
+
+```shell
+(4) sudo apt install nginx
+```
+
+```shell
+(7) sudo service nginx restart
+```
+
+```shell
+(8a) curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+```
+
+```shell
+(8b) git clone https://github.com/Youichii/Dev-Web-III---Projet.git
+```
+
+```shell
+(10) npm install
+```
+
+```shell
+(11) npm install
+```
+
+```shell
+(12) npm run build
+```
+
+```shell
+(13) pm2 start index.js
+```
+</details>
 
 ## DB
 Afin déployer notre code au niveau de la base de données : 
 
-##### 14. Il faut commencer par installer docker (c) ;
-> sudo apt-get remove docker docker-engine docker.io containerd runc
+14. Il faut commencer par installer docker (c) ;
 
-> sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
+15. Après cela, il faut installer docker-compose (d)
 
-> curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+16. Ensuite, il faut créer un directory qui accueillera toutes les données concernant la base de données ; 
 
-> echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian \
-  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
->
- 
-> sudo apt-get install docker-ce docker-ce-cli containerd.io
-
- 
-##### 15. Après cela, il faut installer docker-compose (d)
-> sudo curl -L "https://github.com/docker/compose/releases/download/1.29.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-
-> sudo chmod +x /usr/local/bin/docker-compose
-
-
-##### 16. Ensuite, il faut créer un directory qui accueillera toutes les données concernant la base de données ; 
-> mkdir db
-
-
-##### 17. On y crée un fichier ```docker-compose.yml``` dans lequel on va placer les informations suivantes : 
+17. On y crée un fichier ```docker-compose.yml``` dans lequel on va placer les informations suivantes : 
 
 <details>
 <summary>Voir plus</summary>
@@ -211,11 +221,9 @@ networks:
 </details>
 
 
-##### 18. Ensuite, nous créons un répertoire ```DB```
-> mkdir DB
+18. Ensuite, nous créons un répertoire ```DB```
 
-
-##### 19. Dans ce répertoire, on va créer le fichier ```Dockerfile```, dans lequel on place les informations suivantes : 
+19. Dans ce répertoire, on va créer le fichier ```Dockerfile```, dans lequel on place les informations suivantes : 
 
 <details>
 <summary>Voir plus</summary>
@@ -229,7 +237,7 @@ COPY db.sql /docker-entrypoint-initdb.d/
 </details>
 
 
-##### 20. Ensuite nous créons, toujours dans le répertoire DB, le fichier db.sql, dans lequel nous plaçons les informations suivantes : 
+20. Ensuite nous créons, toujours dans le répertoire DB, le fichier db.sql, dans lequel nous plaçons les informations suivantes : 
 
 <details>
 <summary>Voir plus</summary>
@@ -249,6 +257,40 @@ USE db_chicknfish;
 
 Ensuite, il va être nécessaire de créer les différentes tables, ainsi que les données qui s'y trouveront.
 
+***
+
+<details>
+<summary>Détails des commandes côté DB</summary><br>
+
+```shell
+(14) 
+sudo apt-get remove docker docker-engine docker.io containerd runc
+
+sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
+
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+
+```shell
+(15) 
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+sudo chmod +x /usr/local/bin/docker-compose
+```
+
+```shell
+(16) mkdir db
+```
+
+```shell
+(18) mkdir DB
+```
+</details>
 
 
 # Sources
