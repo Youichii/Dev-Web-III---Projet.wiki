@@ -6,7 +6,7 @@ Le projet consiste en la création d'un site web répondant au besoin d'un clien
 Vous retrouverez ci-dessous un menu vous permettant de naviguer facilement à travers le wiki et vers des liens extérieurs en lien avec notre projet
 _(/!\ certains liens nécessitent une invitation)_ ;
 
-**R0** : _lien vers l'application et lien vers la vidéo de présentation_
+**R0** : [[Application|http://chicknfish.l2-1.ephec-ti.be/]] _+ lien vers la vidéo de présentation_
 
 **R1** : [[Description du projet|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Description%20projet]] - [[Cahier des charges|https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/CahierCharge2021_ChickNFish.pdf]]
 
@@ -28,7 +28,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R10**	: [[Manuel d'installation|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Manuel-d'installation]]
 
-**R11** : [[Trello|https://trello.com/b/lSXRMihT/projet-dev]] - [[Clockify|https://clockify.me/projects/601e90f785b4530e2ed71ba0/edit]] - _Site_
+**R11** : [[Trello|https://trello.com/b/lSXRMihT/projet-dev]] - [[Clockify|https://clockify.me/projects/601e90f785b4530e2ed71ba0/edit]] - [[Site|http://chicknfish.l2-1.ephec-ti.be/]]
 
 **R12** : [[Workflow Git|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git]] - [[Interactions avec GitHub|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub]]
 
