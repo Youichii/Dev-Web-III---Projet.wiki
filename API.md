@@ -100,6 +100,36 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td></td>
     </tr>
     <tr>
+        <td>GET</td>
+        <td>/api/connect-users/{mail}/{pwd}</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/connexion</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/deconnexion</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>POST</td>
+        <td>/api/valider_commande</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>POST</td>
+        <td>/api/commande_prete</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td></td>
         <td></td>
         <td></td>
@@ -196,8 +226,104 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td></td>
     </tr>
     <tr>
-        <td>SUITE</td>
+        <td>GET</td>
+        <td>/api/users</td>
         <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/comment</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/menu</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/historical</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/usernom/{Nom}</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/categories</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/years</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/loadingBasket/{IdCommande}</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/filterNom</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/filterVille</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/usersstatus/{IdClient}</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>GET</td>
+        <td>/api/usersville/{Ville}</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>PUT</td>
+        <td>/api/changingquantity</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>PUT</td>
+        <td>/api/status</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>POST</td>
+        <td>/api/comment</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>POST</td>
+        <td>/api/intermediateBasket</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>DELETE</td>
+        <td>/api/comment</td>
         <td></td>
         <td></td>
     </tr>
@@ -214,140 +340,44 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>GET</td>
+        <td>/api/comment</td>
         <td></td>
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>GET</td>
+        <td>/api/pictures</td>
         <td></td>
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>GET</td>
+        <td>/api/age-stat</td>
         <td></td>
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>GET</td>
+        <td>/api/genre-stat</td>
         <td></td>
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>GET</td>
+        <td>/api/localisation-stat</td>
         <td></td>
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>PUT</td>
+        <td>/api/users/{IdClient}/comment</td>
         <td></td>
         <td></td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
+        <td>POST</td>
+        <td>/api/newsletter</td>
         <td></td>
         <td></td>
     </tr>
