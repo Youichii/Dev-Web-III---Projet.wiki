@@ -51,6 +51,7 @@
 * https://tutorialdeep.com/knowhow/apply-opacity-background-color-css/ -> transparence css
 * https://css-tricks.com/focusing-background-image-precise-location-percentages/ -> images css
 * https://stackoverflow.com/questions/63657431/react-how-to-redirect-in-react -> redirection en React
+* http://www.journaldunet.com/developpeur/tutoriel/css/050121-css-bordures-cadre-image.shtml -> encadrer une image en css
 
 
 <h3>Reprise de code ou autre</h3>
