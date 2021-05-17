@@ -355,19 +355,19 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>GET</td>
         <td>/api/age-stat</td>
         <td></td>
-        <td></td>
+        <td>Renvoie le nombre de clients des différents genres</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/genre-stat</td>
         <td></td>
-        <td></td>
+        <td>Renvoie le nombre de clients des différent âges</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/localisation-stat</td>
         <td></td>
-        <td></td>
+        <td>Renvoie le nombre de clients des différentes villes</td>
     </tr>
     <tr>
         <td>PUT</td>
