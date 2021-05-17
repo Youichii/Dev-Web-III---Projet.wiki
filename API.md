@@ -369,6 +369,13 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td></td>
         <td>Renvoie le nombre de clients des différentes villes</td>
     </tr>
+
+    <tr>
+        <td>GET</td>
+        <td>/api/avis</td>
+        <td></td>
+        <td>Renvoie le prénom du client et l'avis qu'il a laissé</td>
+    </tr>
     <tr>
         <td>PUT</td>
         <td>/api/users/{IdClient}/comment</td>
