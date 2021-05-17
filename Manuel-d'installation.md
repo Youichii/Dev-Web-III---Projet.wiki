@@ -2,7 +2,7 @@
 
 Vous retrouverez ci-dessous les différentes étapes d'installation afin de posséder les bibliothèques nécessaires au bon déployement de notre application.
 
-## Node.js - React
+## Backend - Frontend
 Afin de déployer notre application au niveau du code, il est nécessaire d'installer plusieurs éléments. Vous trouverez une première partie détaillant les différentes dépendances à avoir, et une seconde partie détaillant chaque commande nécessaire à la réalisation de l'étape. <br> 
 
 
@@ -31,7 +31,7 @@ Afin de déployer notre application au niveau du code, il est nécessaire d'inst
 ***
 
 <details>
-<summary>Détails des commandes côté Node.js - React</summary><br>
+<summary>DETAILS DES COMMANDES</summary><br>
 
 ```shell
 (1) sudo apt install nodejs
@@ -79,7 +79,7 @@ Afin de déployer notre application au niveau du code, il est nécessaire d'inst
 </details>
 
 ## DB
-Afin déployer notre code au niveau de la base de données : 
+Afin de déployer notre application au niveau de la base de données, il est nécessaire d'installer plusieurs éléments. Vous trouverez une première partie détaillant les différentes dépendances à avoir, et une seconde partie détaillant chaque commande nécessaire à la réalisation de l'étape.
 
 12. Il faut commencer par installer ```docker```. (c)
 
@@ -90,7 +90,7 @@ Afin déployer notre code au niveau de la base de données :
 ***
 
 <details>
-<summary>Détails des commandes côté DB</summary><br>
+<summary>DETAILS DES COMMANDES</summary><br>
 
 ```shell 
 (12) sudo apt-get remove docker docker-engine docker.io containerd runc
