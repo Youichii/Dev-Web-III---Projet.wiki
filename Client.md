@@ -7,7 +7,19 @@ Il y a travaille depuis 2017.
 
 # Interactions client
 
+## Premier échange
+
 <a href="https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/InteractionClientPublic.pdf">Echange mail client</a>
 
 Lors du lancement du projet, nous avons contacté le gérant du Chick 'N' Fish afin lui proposer un site web pour son restaurant. Le contact avec notre client était facile. Nous avons eu des échanges par téléphone et mail. Nous l'avons également rencontré.
 Nous lui avons envoyé par mail des questions afin d'avoir un fil conducteur. 
+
+## Suite des échanges
+
+Le contact avec le client a été particulièrement facile car ce dernier est le mari d'une membre du groupe Noelle Khazoum. Après chaque réunion et après en avoir discuter avec tout le groupe, elle lui faisait un bref rapport de l'état d'avancement du son site. S'il y a des remarques ou autre elle en fait directement part aux membre du groupe.
+
+Monsieur Kariakous a participé à quelques réunions du groupe via Discord avec Noelle. Lors  de ses réunions les étudiants lui on montré le design du site ainsi que les différentes fonctionnalités qu'il pouvait y trouver. 
+
+Le groupe a bien rempli les demandes du client, en effet ce dernier avait été assez clair et précis sur ses demandes pour le site de son restaurant. De plus les étudiants n'ont pas rencontrés de difficulté et ont réussi répondre aux besoins de Monsieur Kariakous. 
+
+Une démonstration du site final avec le client est prévue pour le 25 mai 2020. L'heure est encore à définir. 
