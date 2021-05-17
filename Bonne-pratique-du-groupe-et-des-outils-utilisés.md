@@ -36,17 +36,18 @@ Le groupe communique à l'aide de différents outils:
 
 Des réunions sont régulièrement programmées. On utilise comme outils Discord dans le quel nous avons notre propre serveur. C'est également sur Discord que le groupe partage des liens, des documents ou des tutoriels lié à l'avancement du projet.
 
-##Trello
+## Trello
 
 Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin des réunions tous les étudiants sont au courant des tâches qu'ils doivent réaliser. Chaque membre du groupe crée ses cartes correspondant à des User Story, des tâches techniques ou encore des tâches diverses et les places dans les colonnes adéquates.
 
-##Clockify
+## Clockify
 
  Afin de vérifier la répartition du travail un Clockify a été mis en place. Pour le projet 8 tâches on été créées (documentation, analyse, réunion, frontend, backend application, backend base de données, formation et testing). Le Clockify est lancé par chaque membre lorsqu'il travail sur sa tâche.
 
-##GitHub
+## GitHub
 
-GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que nous travaillons sur les codes et partageons notre travail. Les étudiants font régulièrement des commits. Pour plus d'information quant au fonctionnement de travail sur le GitHub vous pouvez cliquer <a href="#">ici</a>. Il y a également dans la partie <a href="#">wiki</a> du GitHub toute la documentation et les analyses du projet
+GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que nous travaillons sur les codes et partageons notre travail. Les étudiants font régulièrement des commits. Des branches ont été créées pour chaque fonctionnalité et pour chaque US. Les membres du groupe travaille sur leurs branches respectives en suivant une cohérence et une hiérarchie de fichiers. Lorsque toutes les demandes de la fonctionnalité ou bien que les User Stories ont été implémentés, leur branche est merge dans le main. Le merge se fait avec les quatre étudiants afin de vérifier que leur partie n'est pas en conflit avec les nouveautés.
+ Il y a également dans la partie <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki">wiki</a> du GitHub toute la documentation et les analyses du projet
 
 
 
