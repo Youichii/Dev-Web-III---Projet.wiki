@@ -33,7 +33,7 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
 * 14. CorrectionMerge -------- MERGE - FINIE
 * 15. Accueil ---------------- MERGE - FINIE
 * 16. Communautee_Refactoring  MERGE - FINIE
-* 17. Menu_Refactoring
+* 17. Menu_Refactoring ------- MERGE - FINIE
 * 18. Navlinks --------------- A FAIRE
 * 19. Refactoring ------------ MERGE - FINIE
 * 20. ReglesLegales ---------- MERGE - FINIE
@@ -43,10 +43,12 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
 * 24. Deploiement ------------ JAMAIS MERGER
 * 25. Déploiement ------------ JAMAIS MERGER
 * 26. Historique_Refactoring - MERGE - FINIE
-* 27. Cookies_ProfilPrive
+* 27. Cookies_ProfilPrive ---- MERGE - FINIE
 * 28. TestDeploiement -------- JAMAIS MERGER
 * 29. BanniereCookie --------- MERGE - FINIE
 * 29. LienInterpage ---------- MERGE - FINIE
+* 30. DocString
+* 31. RefactoringBanner
 
 </details>
 
