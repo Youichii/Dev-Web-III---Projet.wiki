@@ -52,6 +52,7 @@
 * https://css-tricks.com/focusing-background-image-precise-location-percentages/ -> images css
 * https://stackoverflow.com/questions/63657431/react-how-to-redirect-in-react -> redirection en React
 * http://www.journaldunet.com/developpeur/tutoriel/css/050121-css-bordures-cadre-image.shtml -> encadrer une image en css
+* https://reactgo.com/react-change-favicon/ -> changer le favicon
 
 
 <h3>Reprise de code ou autre</h3>
@@ -76,6 +77,7 @@
 * https://stackoverflow.com/questions/11371550/change-hover-css-properties-with-javascript -> changer la classe d'un élément via JS
 * https://dafontfamily.com/benton-sans-font-free-download/ -> télécharger la police benton-sans
 * https://github.com/Mastermindzh/react-cookie-consent -> bannière de cookies pré-existante
+* https://www.creation-de-site-pas-cher.fr/exemple/exemples-de-bas-de-page-pour-site-internet/ -> inspiration footer
 
 
 <h3>Workflow Git</h3>
