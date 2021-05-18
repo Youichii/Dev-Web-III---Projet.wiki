@@ -50,7 +50,7 @@ Nous avons ensuite personnalisé certains dossier afin d'avoir un travail de gro
 * .jpg .png .jpeg : différents formats d'image que l'on peut retrouver
 
 
-## Autre
+## Autres
 
 * .gitignore : fichier qui reprends l'ensemble des fichiers à ne pas inclure lors d'un commit sur Github
 * .vscode : paramètres propre au VisualStudio de chacun
