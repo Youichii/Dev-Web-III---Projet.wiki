@@ -120,33 +120,78 @@
 <details>
 <summary>&emsp; Voir plus</summary><br>
 
-* Becrypt
-* React (contre XSS)
-* ? dans requêtes
-* Mdp 12 caractères, ...
-* Https
+<details>
+<summary>&emsp;&emsp; React</summary><br>
+
+L'architecture du code React nous permet de nous prémunir de certaines attaques, comme le XXS. Par exemple, les chaînes de caractères sont rare en React. Les évènement sont également gérés d'un façon plus complexe qu'avec du simple JavaScript.
+
+</details>
+
+
+<details>
+<summary>&emsp;&emsp; Placeholder Node.js</summary><br>
+(a)
+Afin de se protéger contre les injections SQL, nous utilisons des placeholders pour nos requêtes SQL. Cela consiste à mettre des "?" à la place des paramètres à rentrer, et puis de préciser ces paramètres dans une liste. Cette modification garantit que les valeurs d'entrée sont échappées, et donc empêche une attaque par injection SQL ici. Exemple : 
+
+```shell
+app.put('/api/exemple', (req, res) => {
+  const var1= req.body.var1;
+  const var2= req.body.var2;
+  
+  const sqlInsert = 'UPDATE tableexemple SET colonne1 = ? where colonne2 = ?';
+  db.query(sqlInsert, [var1, var2]);
+})
+```
+Le premier paramètre correspond au premier point d'interrogation, et le second paramètre correspond au second point d'interrogation.
+
+</details>
+
+
+<details>
+<summary>&emsp;&emsp; Mots de passe inscription</summary><br>
+
+Lors de l'inscription, l'utilisateur doit créer un mot de passe. Afin de sécuriser au mieux, les utilisateurs doivent entrer un mot de passe de 12 caractères minimum, et qui comporte au moins une lettre minuscule, une lettre majuscule, un chiffre et un caractère spécial.
+
+</details>
+
+
+<details>
+<summary>&emsp;&emsp; HTTPS</summary><br>
+
+Afin de sécuriser au mieux notre site web, nous avons mis en place HTTPS (voir cette [[page-ci|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Manuel-d'installation#serveur-web]] pour l'implémentation).
+
+</details>
+
+
+<details>
+<summary>&emsp;&emsp; Connexion</summary><br>
+
+Lors de la connexion, le moins d'informations possibles sont transmises à l'utilisateur. Il ne sait pas si c'est le mot de passe où le nom d'utilisateur qui est faux
+
+</details>
+
+
+
+<details>
+<summary>&emsp;&emsp; Voir plus</summary><br>
+
+</details>
+
+* Becrypt ?
 * La génération des Ids de session coté serveur de manière aléatoire avec suffisamment d’entropie, ne pas les afficher dans les URLs et les invalider après logout, inaction ou time-out. Vérifier comment elle se fait.
-* UFW ?
+
 * Fail2Ban ?
 * Permissions adéquates
 * Mot de passe fort db
 * port de la DB changé
-* GDPR
-* Lors de la connexion pas trop d'informations
+* GDPR https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR
 
+* UFW ?
 * Captcha ?
 </details>
 
 
 # Risques résiduels
-
-<details>
-<summary>&emsp; Voir plus</summary>
-</details>
-
-
-# Mise en place de la maintenance
-(plan de suivi, monitoring, stratégies de réaction/mitigation, ...)
 
 <details>
 <summary>&emsp; Voir plus</summary>
@@ -159,3 +204,4 @@
 * https://www.martinfowler.com/articles/web-security-basics.html
 * https://www.esecurityplanet.com/networksecurity/6-database-security-bestpractices.html
 * https://en.wikipedia.org/wiki/Penetration_test
+* (a) https://blog.sqreen.com/preventing-sql-injection-in-node-js-and-other-vulnerabilities/
