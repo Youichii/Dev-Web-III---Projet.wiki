@@ -26,6 +26,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Arborescence-des-fichiers">Architecture début projet</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Architecture-du-site">Architecture fin projet</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Fonctionnement-du-site">Fonctionnement du site</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/D%C3%A9ploiement-du-site">Déploiement du site</a>
 
 
 <h1>Liens</h1>
