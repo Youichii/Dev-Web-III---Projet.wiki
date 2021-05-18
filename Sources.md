@@ -2,6 +2,9 @@
 
 <h3>Sources utiles à la compréhension de certains éléments</h3>
 
+<details>
+<summary>Voir les sources</summary>
+
 * https://nodejs.developpez.com/tutoriels/javascript/node-js-livre-debutant/ -> découverte node.js
 * https://www.youtube.com/watch?v=w7ejDZ8SWv8&t=2734s&ab_channel=TraversyMedia -> vidéo pour comprendre le fonctionnement de React
 * https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1 -> suite de vidéos pour comprendre le fonctionnement de React
@@ -55,8 +58,13 @@
 * https://reactgo.com/react-change-favicon/ -> changer le favicon
 * https://pm2.keymetrics.io/docs/usage/quick-start/ -> utilisation PM2
 
+</details>
+
 
 <h3>Reprise de code ou autre</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://www.developpez.net/forums/d564107/javascript/general-javascript/script-transformer-minutes-heures-minutes/ -> code conversion minutes en heures - minutes
 * https://codepen.io/ehermanson/pen/KwKWEv -> inspiration pour connexion / inscription
@@ -80,21 +88,36 @@
 * https://github.com/Mastermindzh/react-cookie-consent -> bannière de cookies pré-existante
 * https://www.creation-de-site-pas-cher.fr/exemple/exemples-de-bas-de-page-pour-site-internet/ -> inspiration footer
 
+</details>
+
 
 <h3>Workflow Git</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://zepel.io/blog/5-git-workflows-to-improve-development/
 * https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow
 
+</details>
+
 
 <h3>Choix hiérarchie des fichiers selon Node.js</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://www.lauyou.com/how-to-nodejs-express-app-directory-structure/
 * https://torutsume.net/en/nodejs-express-folder-structure/
 * https://medium.com/@abhijeetgurle/file-structure-of-node-js-and-express-application-4d9fb66c8d68
 
+</details>
+
 
 <h3>Sources pour les analyses de Node.js et de ses alternatives</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * (1) https://www.easypartner.fr/blog/5-bonnes-raisons-dutiliser-node-js/
 * (2) https://graffersid.com/node-js-advantages-and-disadvantages/
@@ -119,24 +142,39 @@
 * (21) https://www.mindinventory.com/blog/python-vs-node-js/
 * (22) https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir
 
+</details>
+
 
 <h3>Sources pour le choix d'une base de données relationnelle ou non</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://waytolearnx.com/2019/03/difference-entre-sql-et-nosql.html
 * https://www.upwork.com/resources/sql-vs-nosql-databases-whats-the-difference?vt_cmp=11384804789&vt_adg=113089129402&vt_src=google&vt_kw=&vt_device=c&utm_source=google&utm_campaign=11384804789&utm_medium=paidsearch&gclid=Cj0KCQjwrsGCBhD1ARIsALILBYoniIR_hPA0foDpeWLZOk9Ze1Ztd2CnWjVkkC4FI1ay_1QBtTCDSKoaArXtEALw_wcB
 * https://www.cartelis.com/blog/choix-base-de-donnees/
 * http://www.arcadedatabase.com
 
+</details>
+
 
 <h3>Sources Express.js</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
 * https://expressjs.com
 * https://geekflare.com/fr/nodejs-frameworks/
 * https://apiko.com/blog/express-mobile-app-development/
 
+</details>
+
 
 <h3>Sources React</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://www.resourcifi.com/blog/learn-advantages-disadvantages-reactjs/
 * https://www.computertechreviews.com/advantages-of-using-react/
@@ -146,16 +184,26 @@
 * https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
 * https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs
 
+</details>
+
 
 <h3>Sources phpMyAdmin</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://www.educba.com/what-is-phpmyadmin/
 * https://stackshare.io/phpmyadmin
 * https://www.phpmyadmin.net/
 * https://docs.phpmyadmin.net/en/latest/intro.html
 
+</details>
+
 
 <h3>Sources MySQL</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://www.capterra.fr/blog/426/mysql-3-excellentes-alternatives
 * http://igm.univ-mlv.fr/~dr/XPOSE2000/FcollinMySQL/mySQLindex_fichiers/presentation.htm
@@ -164,16 +212,26 @@
 * https://fr.wikipedia.org/wiki/MySQL
 * https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
 
+</details>
+
 
 <h3>Visual Studio Code</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * https://openclassrooms.com/fr/courses/5641796-adoptez-visual-studio-comme-environnement-de-developpement/6140251-decouvrez-les-avantages-dun-ide-complet
 * https://fr.quora.com/Que-pensent-les-d%C3%A9veloppeurs-de-Visual-Studio-Code
 * https://fr.capterra.be/reviews/186634/visual-studio-code
 * https://stackshare.io/visual-studio-code
 
+</details>
+
 
 <h3>API</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * (1) https://dzone.com/articles/postman-for-api-testing-pros-cons-and-alternative
 * (2) https://learning.postman.com/docs/publishing-your-api/documenting-your-api/#documenting-an-existing-collection
@@ -184,12 +242,18 @@
 * (7) https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html
 * (8) https://learning.postman.com/docs/sending-requests/requests/
 
-### US Détaillée
+</details>
+
+
+<h3>US Détaillée</h3>
 
 [us détaillée](https://onedrive.live.com/edit.aspx?resid=1EEA3E906BC00559%212130&nd=1)
 
 
 <h3>Sécurité - Règles légales et GDPR</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * (1) https://www.webrankinfo.com/dossiers/droit-internet/obligations-legales-belgique
 * (2) https://www.cgv-pro.fr/mentions-legales-explications
@@ -204,8 +268,13 @@
 * (11) (https://cherrypulp.com/fr/gdpr-4-regles-a-suivre-pour-mettre-votre-site-aux-normes/)
 * (12) https://www.follow-us.eu/gdpr-to-do-list-pour-un-site-web-conforme-2/
 
+</details>
+
 
 <h3>Sécurité logicielle</h3>
+
+<details>
+<summary>Voir les sources</summary>
 
 * (1) Cours Dev-WebIII- Sécurité
 * (2) https://www.acunetix.com/websitesecurity/cross-site-scripting/
@@ -214,6 +283,8 @@
 * (5) https://www.vaadata.com/blog/fr/comment-renforcer-la-securite-de-vos-applications-web-pour-contrer-les-attaques-les-plus-courantes/
 * (6) https://owasp.org/www-project-enterprise-security-api/#
 * (7) https://www.arsouyes.org/blog/2020/31_SQL_Injection
+
+</details>
 
 
 <h3>Manuel d'installation</h3>
