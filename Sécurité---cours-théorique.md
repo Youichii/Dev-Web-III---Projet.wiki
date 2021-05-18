@@ -198,16 +198,30 @@ sudo ufw enable
 </details>
 
 
+<details>
+<summary>&emsp;&emsp; Fail2ban </summary><br>
+
+Nous avons également mis en place Fail2ban, qui est donc un framework de prévention contre les intrusions, dont le but est de bloquer les adresses IP inconnues qui tentent de pénétrer dans le système. Ce logiciel est recommandé, même essentiel, pour se prémunir contre toute attaque brutale contre les différents services. (c)
 
 <details>
-<summary>&emsp;&emsp; Voir plus</summary><br>
+<summary>&emsp;&emsp; Commandes</summary><br>
+
+```shell
+apt-get install fail2ban
+nano /etc/fail2ban/jail.conf (modifier le fichier selon nos besoins)
+/etc/init.d/fail2ban restart
+```
 
 </details>
 
-* Becrypt ?
-* La génération des Ids de session coté serveur de manière aléatoire avec suffisamment d’entropie, ne pas les afficher dans les URLs et les invalider après logout, inaction ou time-out. Vérifier comment elle se fait.
+<h6>PS : le Fail2ban était déjà installé sur le VPS grâce au cours d'Administration système et réseaux II.</h6>
+</details>
 
-* Fail2Ban ?
+
+
+* Becrypt ?
+* La génération des Ids de session coté serveur de manière aléatoire avec suffisamment d’entropie, ne pas les afficher dans les URLs et les invalider après logout, inaction ou time-out. Vérifier comment elle se fait. ?
+
 * Permissions adéquates
 * Mot de passe fort db
 * port de la DB changé
@@ -233,3 +247,4 @@ sudo ufw enable
 * https://en.wikipedia.org/wiki/Penetration_test
 * (a) https://blog.sqreen.com/preventing-sql-injection-in-node-js-and-other-vulnerabilities/
 * (b) https://doc.ubuntu-fr.org/ufw
+* (c) https://docs.ovh.com/fr/vps/conseils-securisation-vps/#installation-de-fail2ban
