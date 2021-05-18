@@ -435,9 +435,9 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>POST</td>
         <td>/api/newsletter</td>
+        <td>Envoie une newsletter aux clients ayant coché la case "newsletter"</td>
         <td></td>
-        <td></td>
-        <td></td>
+        <td>{Status: succes}</td>
     </tr>
 </table>
 
