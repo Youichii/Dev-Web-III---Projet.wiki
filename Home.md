@@ -16,7 +16,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R4** : [[Frontend|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies#framework-front-end]]
 
-**R5** : [Architecture](https://github.com/Youichii/Dev-Web-III---Projet/wiki/Architecture-du-site)
+**R5** : [Architecture](https://github.com/Youichii/Dev-Web-III---Projet/wiki/Architecture-du-site) & [Fonctionnement du site](https://github.com/Youichii/Dev-Web-III---Projet/wiki/Fonctionnement-du-site)
 
 **R6** : _diagramme de classes_
 
