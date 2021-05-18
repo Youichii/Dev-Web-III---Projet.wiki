@@ -334,21 +334,19 @@ http {
 
 </details>
 
-7. Une fois que toute la partie installation technique est faite, il faut ensuite ???. ```Rôle de cette commande ```
+7. Commencer par ```mettre à jour``` le VPS.
 
-8. Commencer par ```mettre à jour``` le VPS.
+8. Installer ```snapd```. ([[f|https://snapcraft.io/docs/installing-snap-on-debian]])
 
-9. Installer ```snapd```. ([[f|https://snapcraft.io/docs/installing-snap-on-debian]])
+9. S'assurer qu'on possède la ```dernière version de snapd```. ([[f|https://snapcraft.io/docs/installing-snap-on-debian]])
 
-10. S'assurer qu'on possède la ```dernière version de snapd```. ([[f|https://snapcraft.io/docs/installing-snap-on-debian]])
+10. ```Supprimer Certbot``` pour s'assurer que c'est le snap qui sera utilisé et non l'installation du gestionnaire de paquets du système d'exploitation. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
-11. ```Supprimer Certbot``` pour s'assurer que c'est le snap qui sera utilisé et non l'installation du gestionnaire de paquets du système d'exploitation. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+11. Installer ```Certbot```. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
-12. Installer ```Certbot```. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+12. S'assurer que la ```commande Certbot peut être lancée```. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
-13. S'assurer que la ```commande Certbot peut être lancée```. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
-
-14. Obtenir un ```certificat``` et faire en sorte que Certbot modifie automatiquement la configuration Nginx pour le servir, activant ainsi l'accès HTTPS en une seule étape. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+13. Obtenir un ```certificat``` et faire en sorte que Certbot modifie automatiquement la configuration Nginx pour le servir, activant ainsi l'accès HTTPS en une seule étape. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
 ***
 
@@ -360,35 +358,31 @@ http {
 ```
 
 ```shell
-(7) curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+(7) sudo apt update
 ```
 
 ```shell
-(8) sudo apt update
+(8) sudo apt install snapd
 ```
 
 ```shell
-(9) sudo apt install snapd
+(9) sudo snap install core
 ```
 
 ```shell
-(10) sudo snap install core
+(10) sudo apt-get remove certbot
 ```
 
 ```shell
-(11) sudo apt-get remove certbot
+(11) sudo snap install --classic certbot
 ```
 
 ```shell
-(12) sudo snap install --classic certbot
+(12) sudo ln -s /snap/bin/certbot /usr/bin/certbot
 ```
 
 ```shell
-(13) sudo ln -s /snap/bin/certbot /usr/bin/certbot
-```
-
-```shell
-(14) sudo certbot --nginx
+(13) sudo certbot --nginx
 ```
 
 </details>
