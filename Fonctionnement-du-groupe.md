@@ -1,4 +1,3 @@
-# Fonctionnement du groupe
 
 Le groupe a travaillé de manière efficace sur l'ensemble du projet. En effet grâce aux différents outils les communications étaient fluides et les informations se faisaient passées de façon claire.
 
