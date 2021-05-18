@@ -113,37 +113,37 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/connect-users/{mail}/{pwd}</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Crée un cookie si les informations de connexion sont correctes.</td>
+        <td>Mail <br> Mdp</td>
+        <td>IdClient <br> OU <br> {message : 'ko'}</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/connexion</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Vérifie si l'utilisateur est connecté.</td>
+        <td>/</td>
+        <td>{loggedIn:true, user:request.session.user} <br> OU <br> {loggedIn:false}</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/deconnexion</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Déconnecte l'utilisateur en supprimant la session</td>
+        <td>/</td>
+        <td>false</td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/valider_commande</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Envoie un mail au client lorsqu'il envoie sa commande, afin de lui dire qu'elle a été validée.</td>
+        <td>IdCommande, Prenom <br> HSelec, Mail </td>
+        <td>{status:"success"}</td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/commande_prete</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Envoie un mail au client lorsque sa commande est prête, et qu'il va bientôt la recevoir, ou peut venir la chercher.</td>
+        <td>IdCommande, Prenom <br> IdMethode, Mail</td>
+        <td>{status:"success"}</td>
     </tr>
     <tr>
         <td></td>
