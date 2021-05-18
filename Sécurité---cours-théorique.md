@@ -130,6 +130,10 @@
 * Fail2Ban ?
 * Permissions adéquates
 * Mot de passe fort db
+* port de la DB changé
+* GDPR
+* Lors de la connexion pas trop d'informations
+
 * Captcha ?
 </details>
 
