@@ -334,3 +334,31 @@ C’est un autre éditeur de texte. Son plus gros souci c’est qu’il n’a pa
 ![LSLINT_LOGO](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/ESLINT_logo.png)
 
 Dans VS Code, nous avons installé une extension appelée "ESLint" qui nous servira de Linter commun pour tous lorsque nous codons en JS. C'est le linter le plus répandu et le mieux noté pour le code en JavaScript et offre une vérification du code très large.
+
+# Serveur
+
+<details>
+<summary>Nginx</summary>
+Nginx est un logiciel libre de serveur web mais également un proxy inverse. C'est un système asynchrone, il utilise des changements d'état pour gérer plusieurs connexions en même temps. En effet, il découpe en plusieurs tâches la requête. Nginx couvre plus de 38% du marché au niveau des sites parmi les quels on peut trouver Google, Facebook, Linkedin, Cisco, etc.
+
+### Avantages
+Son architecture font de lui un serveur à performances élevées. De plus le consommation de mémoire est fortement réduite. Il peut ainsi traiter des milliers de connexions simultanément 
+Comme cité plus haut il inclus un proxy inversé avec mise en cache, mais aussi IPv6 et TLS/SSL. Il dispose également comme services la surveillance et le contrôle de sécurité. 
+
+### Inconvenient 
+
+Nginx est un logiciel très complet dans son ensemble. Cela fait de lui un serveur robuste est difficile à apprendre. Il faut bien avoir lu la documentation afin de maitriser les configuration de base. 
+
+### Comparaison
+
+Nginx est souvent comparé avec le serveur Apache. En effet, niveau classement Apache se trouve juste devant Nginx. Cependant Apache utilise un processus pour chaque connexion, cela veut dire que plus on a de trafic plus les connexions seront lentes et  plus il faudra l'optimiser ce qui peut couter cher. 
+
+### Sources
+
+https://fr.capterra.be/reviews/140404/nginx-plus
+
+https://web.developpez.com/actu/265652/Nginx-est-maintenant-le-serveur-web-le-plus-utilise-par-les-sites-les-plus-frequentes-au-monde-devant-Apache-et-Microsoft-IIS-selon-W3Tech/
+
+https://kinsta.com/fr/blog/nginx-vs-apache/
+
+https://www.ionos.fr/digitalguide/serveur/know-how/nginx-vs-apache/
