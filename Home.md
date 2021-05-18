@@ -18,11 +18,11 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R5** : [Architecture](https://github.com/Youichii/Dev-Web-III---Projet/wiki/Architecture-du-site) - [Fonctionnement du site](https://github.com/Youichii/Dev-Web-III---Projet/wiki/Fonctionnement-du-site) - [Déploiement](https://github.com/Youichii/Dev-Web-III---Projet/wiki/D%C3%A9ploiement-du-site)
 
-**R6** : _diagramme de classes_
+**R6** : [[Diagramme de classes|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Diagramme#diagramme-de-classes]]
 
 **R7** : [[MySQL|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Technologies#base-de-donn%C3%A9es]]
 
-**R8** : _diagramme DB_
+**R8** : [[Diagramme DB|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Diagramme#diagramme-relationnel-de-base-de-donn%C3%A9es]]
 
 **R9** : [[API|https://github.com/Youichii/Dev-Web-III---Projet/wiki/API]]
 
@@ -42,7 +42,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R17** : [[Interactions client|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Client]]
 
-**R18** : [[Organisation groupe|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s]]
+**R18** : [[Bonnes pratiques|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s]] - [[Organisation groupe|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Fonctionnement-du-groupe]]
 
 **R19** : [[Règles légales et GDPR|https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR]]
 
