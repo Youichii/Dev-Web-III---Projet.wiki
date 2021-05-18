@@ -36,12 +36,14 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <th>VERB</th>
         <th>URL</th>
-        <th>Code de retour</th>
-        <th>Description brève</th>
+        <th>Description</th>
+        <th>PRE</th>
+        <th>POST</th>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/orders/{IdCommande}</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -50,10 +52,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/users/{IdClient}/address</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/orders</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -62,10 +66,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/hours</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/orders/users/{IdClient}</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -74,16 +80,19 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/orders/{IdCommande}/foods/{IdProduit}</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/orders/states</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/orders</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -92,10 +101,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/orders</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/users</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -104,10 +115,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/connect-users/{mail}/{pwd}</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/connexion</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -116,10 +129,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/deconnexion</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/valider_commande</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -128,14 +143,17 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/commande_prete</td>
         <td></td>
         <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
         <td></td>
         <td></td>
         <td></td>
@@ -146,10 +164,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/client/{IdClient}</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/coord/horaires</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -158,10 +178,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/coordoonees</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/client/mail</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -170,10 +192,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/client/phone</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/client/adress</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -182,10 +206,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/client/username</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/coord/horaires</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -194,10 +220,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/coord/mail</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/coord/tel</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -206,20 +234,24 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/coord/address</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/menu</td>
         <td></td>
         <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
         <td></td>
         <td></td>
         <td></td>
@@ -230,110 +262,129 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/users</td>
         <td>200</td>
         <td>Récupère toutes les informations des clients inscrit sur le site pour remplir la page communauté. </td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/comment</td>
         <td>200</td>
         <td>Récupère tous les commentaire fait sur tous les clients par le patron.</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/menu</td>
         <td>200</td>
         <td>Récupère l'ensemble du contenu de la table Menu pour remplir la page Menu.</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/historical</td>
         <td>200</td>
         <td>Récupère l'ensemble du contenu de la table Historique pour remplir la page Historique. </td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usernom/{Nom}</td>
         <td>200</td>
         <td>Récupère les informations dans la table client, où le Nom vaut {Nom}.</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/categories</td>
         <td>200</td>
         <td>Récupère les catégories de la page catégorie afin de remplir les fieldset de la page Menu. </td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/years</td>
         <td>200</td>
         <td>Récupère dans la table Historique une liste sans doublons des différentes années dans lesquelles des commandes ont été passées pour remplir les fildset de la page Historique.</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/loadingBasket/{IdCommande}</td>
         <td>200</td>
         <td>Récupère toutes les articles de la table Commandes qui ont pour idCommande {IdCommande}. </td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/filterNom</td>
         <td>200</td>
         <td>Récupère une liste sans doublons du Nom de tous les clients enregistrés sur le site pour la page Communauté.</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/filterVille</td>
         <td>200</td>
         <td>Récupère une liste sans doublons des Villes de tous les clients enregistrés sur le site pour la page Communauté.</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usersstatus/{status}</td>
         <td>200</td>
         <td>Récupère les informations dans la table client, où le status vaut {status} </td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usersville/{Ville}</td>
         <td>200</td>
         <td>Récupère les informations dans la table client, où la ville vaut {ville}</td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/changingquantity</td>
         <td>200</td>
         <td>Change la quantitée d'un aliment dans la table commande si celui si a déjà été ajouté à la table dans le cadre de la même commande. </td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/status</td>
         <td>200</td>
         <td>Change le status d'un client de blacklisté à dé-blacklisté ou l'inverse lorsque le patron clique sur un bouton.</td>
+        <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/comment</td>
         <td>200</td>
         <td>Ajoute les commentaires que le patron fait sur ses clients à la table commentaire </td>
+        <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/intermediateBasket</td>
         <td>200</td>
         <td>Ajoute les articles dans la table commande lorsqu'ils passent de la quantité 0 à 1. </td>
+        <td></td>
     </tr>
     <tr>
         <td>DELETE</td>
         <td>/api/comment</td>
         <td>200</td>
         <td>Supprime les commentaires que le patron a fait sur un client losque le patron clique sur un bouton.</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
         <td></td>
         <td></td>
         <td></td>
@@ -342,6 +393,7 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/comment</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
@@ -350,34 +402,40 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/api/pictures</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/age-stat</td>
         <td></td>
         <td>Renvoie le nombre de clients des différents genres</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/genre-stat</td>
         <td></td>
         <td>Renvoie le nombre de clients des différent âges</td>
+        <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/localisation-stat</td>
         <td></td>
         <td>Renvoie le nombre de clients des différentes villes</td>
+        <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/users/{IdClient}/comment</td>
         <td></td>
         <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/newsletter</td>
+        <td></td>
         <td></td>
         <td></td>
     </tr>
