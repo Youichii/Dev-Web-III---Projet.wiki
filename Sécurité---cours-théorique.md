@@ -130,6 +130,7 @@ L'architecture du code React nous permet de nous prémunir de certaines attaques
 
 <details>
 <summary>&emsp;&emsp; Placeholder Node.js</summary><br>
+
 (a)
 Afin de se protéger contre les injections SQL, nous utilisons des placeholders pour nos requêtes SQL. Cela consiste à mettre des "?" à la place des paramètres à rentrer, et puis de préciser ces paramètres dans une liste. Cette modification garantit que les valeurs d'entrée sont échappées, et donc empêche une attaque par injection SQL ici. Exemple : 
 
@@ -142,6 +143,7 @@ app.put('/api/exemple', (req, res) => {
   db.query(sqlInsert, [var1, var2]);
 })
 ```
+
 Le premier paramètre correspond au premier point d'interrogation, et le second paramètre correspond au second point d'interrogation.
 
 </details>
@@ -171,6 +173,31 @@ Lors de la connexion, le moins d'informations possibles sont transmises à l'uti
 </details>
 
 
+<details>
+<summary>&emsp;&emsp; UFW</summary><br>
+(b)
+Nous avons également mis en place UFW, qui fournit un moyen de créer un pare-feu basé sur un hôte IPv4 ou IPv6. C'est par ce biais que nous autorisons certaines connexions, via les numéros de ports. Les ports autorisés sont le 22 (SSH) et le 443 (HTTPS), et le port interdit est le 80 (HTTP).
+
+<details>
+<summary>&emsp;&emsp; Commandes</summary><br>
+
+```shell
+sudo apt-get install ufw
+sudo ufw status
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw allow 22
+sudo ufw allow 443
+sudo ufw deny http
+sudo ufw enable
+
+```
+
+</details>
+
+</details>
+
+
 
 <details>
 <summary>&emsp;&emsp; Voir plus</summary><br>
@@ -186,7 +213,7 @@ Lors de la connexion, le moins d'informations possibles sont transmises à l'uti
 * port de la DB changé
 * GDPR https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR
 
-* UFW ?
+
 * Captcha ?
 </details>
 
@@ -205,3 +232,4 @@ Lors de la connexion, le moins d'informations possibles sont transmises à l'uti
 * https://www.esecurityplanet.com/networksecurity/6-database-security-bestpractices.html
 * https://en.wikipedia.org/wiki/Penetration_test
 * (a) https://blog.sqreen.com/preventing-sql-injection-in-node-js-and-other-vulnerabilities/
+* (b) https://doc.ubuntu-fr.org/ufw
