@@ -43,72 +43,72 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/orders/{IdCommande}</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de récupérer les détails de la commande<br>d'un client en particulier.</td>
+        <td>idCommande</td>
+        <td> IdCommande <br> IdProduit <br> Quantite <br> Prix <br> Produit </td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/users/{IdClient}/address</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de récupérer les informations concernant<br>l'adresse du client.</td>
+        <td>IdClient</td>
+        <td>Mail <br> Rue <br> Numero <br> Zip <br> Ville</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/orders</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de récupérer les éléments d'une commande.</td>
+        <td>/</td>
+        <td>IdEtat, IdCommande <br> IdClient, Prenom <br> Gsm, HLivree <br> DateCommande, Commentaire <br> IdMethode, Rue <br> Numero, Zip <br> Ville, Prix</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/hours</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de récupérer les heures de réception de<br>commande qui n'ont pas encore été choisie trop de fois.</td>
+        <td>/</td>
+        <td>HLivree</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/orders/users/{IdClient}</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de récupérer l'identifiant de commande<br>d'un client.</td>
+        <td>IdClient</td>
+        <td>IdCommande</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/orders/{IdCommande}/foods/{IdProduit}</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de modifier la quantité d'un aliment lorsque le client passe commande.</td>
+        <td>IdCommande <br> IdProduit <br> quantite</td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/orders/states</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de modifier l'état d'une commande.</td>
+        <td>IdEtat <br> idCom</td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/orders</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de compléter les informations d'une<br>commande existante.</td>
+        <td>IdCommande, IdMethode <br> Commentaire, HSelec <br> Rue, Numero <br> Zip, Ville</td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>DELETE</td>
         <td>/api/orders</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de supprimer une commande.</td>
+        <td>IdCommande</td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/users</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet d'ajouter un utilisateur.</td>
+        <td>Nom, Prenom <br> Anniversaire, Gsm <br> Mail, Genre <br> Mdp, Rue <br> Numero, Zip <br> Ville, Newsletter</td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>GET</td>
@@ -260,120 +260,120 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/users</td>
-        <td>200</td>
         <td>Récupère toutes les informations des clients inscrit sur le site pour remplir la page communauté. </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/comment</td>
-        <td>200</td>
         <td>Récupère tous les commentaire fait sur tous les clients par le patron.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/menu</td>
-        <td>200</td>
         <td>Récupère l'ensemble du contenu de la table Menu pour remplir la page Menu.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/historical</td>
-        <td>200</td>
         <td>Récupère l'ensemble du contenu de la table Historique pour remplir la page Historique. </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usernom/{Nom}</td>
-        <td>200</td>
         <td>Récupère les informations dans la table client, où le Nom vaut {Nom}.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/categories</td>
-        <td>200</td>
         <td>Récupère les catégories de la page catégorie afin de remplir les fieldset de la page Menu. </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/years</td>
-        <td>200</td>
         <td>Récupère dans la table Historique une liste sans doublons des différentes années dans lesquelles des commandes ont été passées pour remplir les fildset de la page Historique.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/loadingBasket/{IdCommande}</td>
-        <td>200</td>
         <td>Récupère toutes les articles de la table Commandes qui ont pour idCommande {IdCommande}. </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/filterNom</td>
-        <td>200</td>
         <td>Récupère une liste sans doublons du Nom de tous les clients enregistrés sur le site pour la page Communauté.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/filterVille</td>
-        <td>200</td>
         <td>Récupère une liste sans doublons des Villes de tous les clients enregistrés sur le site pour la page Communauté.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usersstatus/{status}</td>
-        <td>200</td>
         <td>Récupère les informations dans la table client, où le status vaut {status} </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usersville/{Ville}</td>
-        <td>200</td>
         <td>Récupère les informations dans la table client, où la ville vaut {ville}</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/changingquantity</td>
-        <td>200</td>
         <td>Change la quantitée d'un aliment dans la table commande si celui si a déjà été ajouté à la table dans le cadre de la même commande. </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/status</td>
-        <td>200</td>
         <td>Change le status d'un client de blacklisté à dé-blacklisté ou l'inverse lorsque le patron clique sur un bouton.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/comment</td>
-        <td>200</td>
         <td>Ajoute les commentaires que le patron fait sur ses clients à la table commentaire </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/intermediateBasket</td>
-        <td>200</td>
         <td>Ajoute les articles dans la table commande lorsqu'ils passent de la quantité 0 à 1. </td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>DELETE</td>
         <td>/api/comment</td>
-        <td>200</td>
         <td>Supprime les commentaires que le patron a fait sur un client losque le patron clique sur un bouton.</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
@@ -407,22 +407,22 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/age-stat</td>
-        <td></td>
         <td>Renvoie le nombre de clients des différents genres</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/genre-stat</td>
-        <td></td>
         <td>Renvoie le nombre de clients des différent âges</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/localisation-stat</td>
-        <td></td>
         <td>Renvoie le nombre de clients des différentes villes</td>
+        <td></td>
         <td></td>
     </tr>
     <tr>
