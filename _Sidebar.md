@@ -19,13 +19,14 @@
 
 <h1>Informations supplémentaires</h1>
 
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Arborescence-fichiers">Arborescence des dossiers</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Workflow-Git">Workflow Git</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Outils-utilis%C3%A9s-pour-interagir-avec-GitHub">Choix interactions avec GitHub</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s">Bonnes pratiques</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Liens-et-fonctionnements">Liens et fonctionnement</a>
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Architecture-du-site">Architecture</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Arborescence-des-fichiers">Architecture début projet</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Architecture-du-site">Architecture fin projet</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Fonctionnement-du-site">Fonctionnement du site</a>
+
 
 <h1>Liens</h1>
 
