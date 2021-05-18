@@ -21,11 +21,6 @@ Nous nous réunissons généralement **2 fois par semaine** :
 
 Dans certain cas, un étudiant du groupe est missionné d’effectuer une tâche et de l’expliquer aux autres par exemple dans le cas de la liaison entre GitHub et Visual Studio Code. Sinon chacun doit faire ses recherches sur les technologies choisie et les appliquer tout en comptant sur le soutient des autres membre toujours prêt à aider.  
 
-# Répartition des tâches
-
-Au début du projet, après avoir définit toutes les Users Story et les différentes tâches nous les avons réparties par ordre de difficulté. Nous avons ensuite fait une distribution équitable, ainsi chaque étudiant avait une US importante dont il était exécutant, d'autres US à difficultés moyennes, une US dont il était responsable, des tâches techniques et des tâches diverses.
-
-Chaque membre travaille sur ses tâches par ordre de priorité selon les demandes du coaching.
 
 # Les bonnes pratiques de ... :
 
