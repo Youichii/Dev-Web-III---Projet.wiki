@@ -8,7 +8,9 @@
 
 > frontend
 > > node_modules
+
 > > package.json
+
 > > public
 > > src
 > > > components
