@@ -27,12 +27,16 @@ Au début du projet, après avoir définit toutes les Users Story et les différ
 
 Chaque membre travaille sur ses tâches par ordre de priorité selon les demandes du coaching.
 
+# Les bonnes pratiques de ... :
+
+Notre groupe s'est mis d'accord sur un ensemble de bonnes pratiques qui permettent d'unifier le code. 
+Nos variables sont toutes en **français**  et en **camelCase**.  Pour respecter la bonne pratique des API, ces dernières sont en anglais.  Nous avons aussi documenté nos api et nos functions sur le modèle de docstring reprenant, le nom de l'auteur, la description de l'API/la fonction, le type de méthode pour les API et les différents paramètres avec le type ainsi que ce qu'ils representent.  
 
 # Communication et outils
 
 Le groupe communique à l'aide de différents outils:
 
-##Discord
+## Discord
 
 Des réunions sont régulièrement programmées. On utilise comme outils Discord dans le quel nous avons notre propre serveur. C'est également sur Discord que le groupe partage des liens, des documents ou des tutoriels lié à l'avancement du projet.
 
@@ -48,6 +52,8 @@ Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin
 
 GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que nous travaillons sur les codes et partageons notre travail. Les étudiants font régulièrement des commits. Des branches ont été créées pour chaque fonctionnalité et pour chaque US. Les membres du groupe travaille sur leurs branches respectives en suivant une cohérence et une hiérarchie de fichiers. Lorsque toutes les demandes de la fonctionnalité ou bien que les User Stories ont été implémentés, leur branche est merge dans le main. Le merge se fait avec les quatre étudiants afin de vérifier que leur partie n'est pas en conflit avec les nouveautés.
  Il y a également dans la partie <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki">wiki</a> du GitHub toute la documentation et les analyses du projet
+
+
 
 
 
