@@ -2,7 +2,7 @@
 
 Le groupe a travaillé de manière efficace sur l'ensemble du projet. En effet grâce aux différents outils les communications étaient fluides et les informations se faisaient passées de façon claire.
 
-Pour plus d'informations, le fonctionnement des réunions est expliqué
+Pour plus d'informations, le fonctionnement des réunions est expliqué <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilisés">ici</a>
 
 # Répartition des tâches
 
