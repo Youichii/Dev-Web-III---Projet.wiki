@@ -3,6 +3,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Description projet">Description projet</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/CahierCharge2021_ChickNFish.pdf">Cahier des charges</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Client">Interactions client</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Fonctionnement-du-groupe">Fonctionnement du groupe</a>
 
 
 <h1>Informations techniques</h1
