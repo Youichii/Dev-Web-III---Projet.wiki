@@ -24,7 +24,7 @@
 ```
 
 ***
-# Explication de l'architecture
+# Explication du choix de l'architecture
 
 Nous avons choisi cette architecture car elle permet tout d'abord de séparer facilement le code coté frontend de celui du backend. Mais c'est également celle proposée lors de l'installation de React et de Node.js (création de l'architecture "de base" avec les commandes appropriées).
 Nous avons ensuite personnalisé certains dossier afin d'avoir un travail de groupe plus propre ;
