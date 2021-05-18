@@ -1,3 +1,4 @@
+# Architecture finale du projet :
 
 ``` shell
 ├── backend
@@ -20,5 +21,8 @@
 |
 └── .gitignore
 ```
+
+***
+
 
 
