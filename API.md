@@ -407,23 +407,23 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/age-stat</td>
-        <td>Renvoie le nombre de clients des différents genres</td>
-        <td></td>
-        <td></td>
+        <td>Renvoie le nombre de clients des différents âges</td>
+        <td>/</td>
+        <td>renvoie {Age:"", nombre:""}</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/genre-stat</td>
-        <td>Renvoie le nombre de clients des différent âges</td>
-        <td></td>
-        <td></td>
+        <td>Renvoie le nombre de clients des différent genre</td>
+        <td>/</td>
+        <td>renvoie {Age:"", nombre:""</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/localisation-stat</td>
         <td>Renvoie le nombre de clients des différentes villes</td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>renvoie une liste d'objets qui ont comme clés le nom de la ville et le nombre</td>
     </tr>
     <tr>
         <td>PUT</td>
