@@ -53,6 +53,7 @@
 * https://stackoverflow.com/questions/63657431/react-how-to-redirect-in-react -> redirection en React
 * http://www.journaldunet.com/developpeur/tutoriel/css/050121-css-bordures-cadre-image.shtml -> encadrer une image en css
 * https://reactgo.com/react-change-favicon/ -> changer le favicon
+* https://pm2.keymetrics.io/docs/usage/quick-start/ -> utilisation PM2
 
 
 <h3>Reprise de code ou autre</h3>
