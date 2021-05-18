@@ -1,34 +1,23 @@
 # Biens à protéger
 
-* Les différentes données, que ce soit celles appartenant aux différents utilisateurs inscrits sur le site ou les données de notre client.
-* L'infrastructure du site, à savoir le serveur web, la base de données, et le VPS sur lequel est hébergé notre site.
-* L'application, c'est à dire le code en lui-même.
+* Les différentes ```données```, que ce soit celles appartenant aux différents utilisateurs inscrits sur le site ou les données de notre client.
+* L'```infrastructure``` du site, à savoir le serveur web, la base de données, et le VPS sur lequel est hébergé notre site.
+* L'```application```, c'est à dire le code en lui-même.
 
 
 # Vulnérabilités et menaces qui en découlent
 
 <details>
+<summary>&emsp; Voir plus</summary>
 
 ### Données
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * Déni de service
 * Accès non autorisé (lecture/écriture)
-</details>
 
 ### Infrastructure
 
-<details>
-<summary>&emsp; Voir plus</summary><br>
-</details>
 
 ### Application
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * Attaques par injection (Buffer Overflow, SQL injection, ...)
           Cette faille permet aux utilisateurs malveillants d'interagir avec la base de données par une requête. Bien sûr s'en suivra une perte ou un vol de données.
 * Authentification 
@@ -42,7 +31,7 @@
      * Injection de contenu dans une page
      * Affiché/Interprété par le navigateur
       => accès à son contenu
-</details>
+
 </details>
 
 
@@ -50,53 +39,39 @@
 (Risque = probabilité d’occurrence de la menace x impact de la menace)
 
 <details>
+<summary>&emsp; Voir plus</summary>
 
 ### Données 
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * Données inaccessibles (Disponibilité)
 * Données corrompues (Intégrité)
 * Données volées (Confidentialité)
-</details>
 
 ### Infrastructure
 
-<details>
-<summary>&emsp; Voir plus</summary><br>
-</details>
-
 ### Authentification
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * XXS
      * Redirection --> fishing
      * Vol de session/cookies
      * Actions à l’insu de la victime (envoi de messages, suppression de données)
      * Défacement de site web
      * Déni de service (ex : boucle infinie de pop-ups)
-</details>
+
 </details>
 
 
 # Classer les menaces en fonction du risque 
 
 <details>
+<summary>&emsp; Voir plus</summary>
 </details>
 
 
 # Contre-mesures identifiées
 
 <details>
+<summary>&emsp; Voir plus</summary>
 
 ### Données 
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * Accès sécurisé à la DB
 * Isolation / pas accessible publiquement (ni physiquement)
 * Accès au serveur web via utilisateurs non privilégiés
@@ -106,25 +81,15 @@
 * Minimiser la valeur des données accessibles au serveur web en utilisant un autre stockage plus sécurisé en complément
 * Sauvegarde
 * Monitoring / logging
-</details>
 
 ### Infrastructure 
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * Communications en HTTPS
 * Hardening du serveur (uniquement logiciels et services indispensables, Mises à jours, Systèmes de protection (Firewall, Proxys, IDS)
 * Tester avec des outils adéquats, comme ps, nmap, netstat…
 * Monitoring / Logs
 * Réaliser des tests pour identifier les faiblesses ([[PenTesting|https://en.wikipedia.org/wiki/Penetration_test]])
-</details>
 
 ### Application 
-
-<details>
-<summary>&emsp; Voir plus</summary><br>
-
 * SQL INJECTION
      * Valider les inputs utilisateurs (par des fonctions de validations, des expressions rationnelles, des modules de validations, ...)
      * Echappement des caractères spéciaux
@@ -146,13 +111,14 @@
      * Utiliser un framework qui évite les failles XSS « par design »
      * Valider les données venant des requêtes HTTP
      * Voir [[OWASP|https://owasp.org/www-project-top-ten/]]
-</details>
+
 </details>
 
 
 # Contre-mesures mises en place
 
-<details><br>
+<details>
+<summary>&emsp; Voir plus</summary><br>
 
 * Becrypt
 * React (contre XSS)
@@ -171,6 +137,7 @@
 # Risques résiduels
 
 <details>
+<summary>&emsp; Voir plus</summary>
 </details>
 
 
@@ -178,6 +145,7 @@
 (plan de suivi, monitoring, stratégies de réaction/mitigation, ...)
 
 <details>
+<summary>&emsp; Voir plus</summary>
 </details>
 
 
