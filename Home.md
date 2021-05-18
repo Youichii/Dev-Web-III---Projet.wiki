@@ -44,6 +44,6 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R18** : [[Organisation groupe|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilis%C3%A9s]]
 
-**R19** : [[Règles léglaes|https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9#r%C3%A8gles-l%C3%A9gales-et-gdpr]]
+**R19** : [[Règles légales et GDPR|https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR]]
 
 **R20** : [[Conclusions personnelles|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Conclusion-personnelle]]
