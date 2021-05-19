@@ -217,9 +217,14 @@ nano /etc/fail2ban/jail.conf (modifier le fichier selon nos besoins)
 <h6>PS : le Fail2ban était déjà installé sur le VPS grâce au cours d'Administration système et réseaux II.</h6>
 </details>
 
+<details>
+<summary>&emsp;&emsp; Bcrypt</summary><br>
+
+Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de passe.
+
+</details>
 
 
-* Becrypt ?
 * La génération des Ids de session coté serveur de manière aléatoire avec suffisamment d’entropie, ne pas les afficher dans les URLs et les invalider après logout, inaction ou time-out. Vérifier comment elle se fait. ?
 
 * Permissions adéquates
@@ -228,7 +233,6 @@ nano /etc/fail2ban/jail.conf (modifier le fichier selon nos besoins)
 * GDPR https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR
 
 
-* Captcha ?
 </details>
 
 
