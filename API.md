@@ -257,124 +257,124 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td></td>
         <td></td>
     </tr>
-    <tr>
+       <tr>
         <td>GET</td>
         <td>/api/users</td>
         <td>Récupère toutes les informations des clients inscrit sur le site pour remplir la page communauté. </td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>Nom <br> Prenom <br> Ville <br> GSM <br> Mail <br> Status <br></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/comment</td>
         <td>Récupère tous les commentaire fait sur tous les clients par le patron.</td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>Commentaire</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/menu</td>
         <td>Récupère l'ensemble du contenu de la table Menu pour remplir la page Menu.</td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>IdProduit <br> Produit <br> Description <br> Prix </td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/historical</td>
         <td>Récupère l'ensemble du contenu de la table Historique pour remplir la page Historique. </td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>IdHistComm <br> IdClient <br> DateCommande <br> Ville <br> Produit <br> Total </td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usernom/{Nom}</td>
         <td>Récupère les informations dans la table client, où le Nom vaut {Nom}.</td>
-        <td></td>
-        <td></td>
+        <td>Nom</td>
+        <td>Nom <br> Prenom <br> Ville <br> GSM <br> Mail <br> Status </td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/categories</td>
         <td>Récupère les catégories de la page catégorie afin de remplir les fieldset de la page Menu. </td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>IdCategorie <br> Categorie</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/years</td>
         <td>Récupère dans la table Historique une liste sans doublons des différentes années dans lesquelles des commandes ont été passées pour remplir les fildset de la page Historique.</td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>DateCommeande</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/loadingBasket/{IdCommande}</td>
         <td>Récupère toutes les articles de la table Commandes qui ont pour idCommande {IdCommande}. </td>
-        <td></td>
-        <td></td>
+        <td>idCommande</td>
+        <td>IdCommande <br> IdProduit <br> Quatntite <br></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/filterNom</td>
         <td>Récupère une liste sans doublons du Nom de tous les clients enregistrés sur le site pour la page Communauté.</td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>Nom</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/filterVille</td>
         <td>Récupère une liste sans doublons des Villes de tous les clients enregistrés sur le site pour la page Communauté.</td>
-        <td></td>
-        <td></td>
+        <td>/</td>
+        <td>Ville</td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usersstatus/{status}</td>
         <td>Récupère les informations dans la table client, où le status vaut {status} </td>
-        <td></td>
-        <td></td>
+        <td>Status </td>
+        <td>Nom <br> Prenom <br> Ville <br> GSM <br> Mail <br> Status <br></td>
     </tr>
     <tr>
         <td>GET</td>
         <td>/api/usersville/{Ville}</td>
         <td>Récupère les informations dans la table client, où la ville vaut {ville}</td>
-        <td></td>
-        <td></td>
+        <td> Ville</td>
+        <td>Nom <br> Prenom <br> Ville <br> GSM <br> Mail <br> Status <br></td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/changingquantity</td>
         <td>Change la quantitée d'un aliment dans la table commande si celui si a déjà été ajouté à la table dans le cadre de la même commande. </td>
-        <td></td>
-        <td></td>
+        <td>IdCommande <br> IdProduit <br></td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/status</td>
         <td>Change le status d'un client de blacklisté à dé-blacklisté ou l'inverse lorsque le patron clique sur un bouton.</td>
-        <td></td>
-        <td></td>
+        <td> Status <br> IdClient <br></td>
+        <td> OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>POST</td>
-        <td>/api/comment</td>
+        <td>/api/comment/td>
         <td>Ajoute les commentaires que le patron fait sur ses clients à la table commentaire </td>
-        <td></td>
-        <td></td>
+        <td>IdClient <br> Commentaire <br></td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/intermediateBasket</td>
         <td>Ajoute les articles dans la table commande lorsqu'ils passent de la quantité 0 à 1. </td>
-        <td></td>
-        <td></td>
+        <td>IdCommande <br> IdProduit <br> Quantite</td>
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td>DELETE</td>
         <td>/api/comment</td>
         <td>Supprime les commentaires que le patron a fait sur un client losque le patron clique sur un bouton.</td>
-        <td></td>
-        <td></td>
+        <td>commentaire <br> idClient</td> 
+        <td>OkPacket ([[*|https://dev.mysql.com/doc/internals/en/packet-OK_Packet.html]])</td>
     </tr>
     <tr>
         <td></td>
