@@ -15,7 +15,8 @@
 * Accès non autorisé (lecture/écriture)
 
 ### Infrastructure
-
+* Au niveau des communications
+* Au niveau du hardware
 
 ### Application
 * Attaques par injection (Buffer Overflow, SQL injection, ...)
@@ -24,13 +25,12 @@
      * Brute-force ou test massif de mots de passe connus
               Cette techniques consiste à trouver le mot de passe d'un compte en essayant toute les combinaisons possibles, hachées ou non.
      * Mots de passe faibles
-     * Procédure de récupération de mots de passe faibles
-     * Mots de passe transmis ou stockés en clair, faiblement chiffrés ou hachés
+     * Mots de passe transmis ou stockés en clair ou faiblement chiffrés
      * Récupération d’IDs de session ou des tokens d’authentification non invalidés
 * Cross Site Scripting (XSS)
      * Injection de contenu dans une page
      * Affiché/Interprété par le navigateur
-      => accès à son contenu
+      => ce qui permet d'avoir accès à son contenu
 
 </details>
 
@@ -47,6 +47,11 @@
 * Données volées (Confidentialité)
 
 ### Infrastructure
+* Au niveau de la communication, une personne tiers interceptant les communications peut voir en texte clair les informations transmises.
+* Le site peut être déprécié dans le référencement sur les moteurs de recherche, si le site n'est pas sécurisé. 
+* Le site peut perdre en crédibilité vis-à-vis des internautes. S’il comprend des formulaires à remplir ou des informations sensibles à transmettre, l’alerte de non sécurisé s’affichera, ce qui pourrait décourager certaines personnes.
+* Risque de piratage 
+* Risque de vols de données
 
 ### Authentification
 * XXS
@@ -56,13 +61,6 @@
      * Défacement de site web
      * Déni de service (ex : boucle infinie de pop-ups)
 
-</details>
-
-
-# Classer les menaces en fonction du risque 
-
-<details>
-<summary>&emsp; Voir plus</summary>
 </details>
 
 
@@ -224,15 +222,6 @@ Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de 
 
 </details>
 
-
-* La génération des Ids de session coté serveur de manière aléatoire avec suffisamment d’entropie, ne pas les afficher dans les URLs et les invalider après logout, inaction ou time-out. Vérifier comment elle se fait. ?
-
-* Permissions adéquates
-* Mot de passe fort db
-* port de la DB changé
-* GDPR https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR
-
-
 </details>
 
 
@@ -249,11 +238,15 @@ Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de 
 
 [Lien vers le Site ](https://www.immuniweb.com/)
 ImmuniWeb se distingue des autres technologies de testing car il réalise des testes automatisés en parallèle des testes manuels. A la fin, l'utilisateur reçoit un rapport détaillé comprenant les risques et les faiblesses détectées. Il garentit zéro érreur grâce à sa double vérifivation. C'est un outil peu cher et efficace. 
+(e)
 </details>
 
 
 
-# Sources 
+# Sources
+
+<details>
+ 
 * https://moodle.ephec.be/pluginfile.php/223622/mod_resource/content/0/securite.pdf
 * https://owasp.org/www-project-top-ten/
 * https://www.martinfowler.com/articles/web-security-basics.html
@@ -263,4 +256,6 @@ ImmuniWeb se distingue des autres technologies de testing car il réalise des te
 * (b) https://doc.ubuntu-fr.org/ufw
 * (c) https://docs.ovh.com/fr/vps/conseils-securisation-vps/#installation-de-fail2ban
 * (d) https://en.wikipedia.org/wiki/Bcrypt
-* https://www.soluxions-magazine.com/tests-de-penetration-web-a-la-demande-chez-telecom-luxembourg-2/#:~:text=En%20permettant%20la%20r%C3%A9alisation%20de,est%20livr%C3%A9%20%C3%A0%20l'utilisateur.
+* (e) https://www.soluxions-magazine.com/tests-de-penetration-web-a-la-demande-chez-telecom-luxembourg-2/#:~:text=En%20permettant%20la%20r%C3%A9alisation%20de,est%20livr%C3%A9%20%C3%A0%20l'utilisateur.
+
+</details>
