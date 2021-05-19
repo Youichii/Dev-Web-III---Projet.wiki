@@ -219,7 +219,7 @@ nano /etc/fail2ban/jail.conf (modifier le fichier selon nos besoins)
 
 <details>
 <summary>&emsp;&emsp; Bcrypt</summary><br>
-
+(d)
 Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de passe.
 
 </details>
@@ -252,3 +252,4 @@ Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de 
 * (a) https://blog.sqreen.com/preventing-sql-injection-in-node-js-and-other-vulnerabilities/
 * (b) https://doc.ubuntu-fr.org/ufw
 * (c) https://docs.ovh.com/fr/vps/conseils-securisation-vps/#installation-de-fail2ban
+* (d) https://en.wikipedia.org/wiki/Bcrypt
