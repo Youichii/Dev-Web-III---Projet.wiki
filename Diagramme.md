@@ -1,4 +1,4 @@
-## Diagramme Relationnel de Base de Données  
+# Diagramme Relationnel de Base de Données  
 
 1. Diagramme 
 
@@ -10,7 +10,7 @@
 Le schéma de base de données represente les contraintes qui s'appliquent aux données stockées dans la base de données. Il définit les interconnections entre les différentes tables de la base de donnée ainsi que leurs cardinalité. 
 
 
-## Diagramme de classes
+# Diagramme de classes
 
 1. Diagramme et Explication 
 
