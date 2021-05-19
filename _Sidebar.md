@@ -24,7 +24,7 @@
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/D%C3%A9ploiement-du-site">Déploiement du site</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9---cours-th%C3%A9orique">Sécurité</a>
 * <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/R%C3%A8gles-l%C3%A9gales-et-GDPR">Règles légales et GDPR</a>
-* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Accessibilit%C3%A9-d%E2%80%99un-site-Web</a>
+* <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Accessibilit%C3%A9-d%E2%80%99un-site-Web>Accessibilité</a>
 
 
 <h1>Informations supplémentaires</h1>
