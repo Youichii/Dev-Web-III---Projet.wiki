@@ -57,6 +57,8 @@
 * http://www.journaldunet.com/developpeur/tutoriel/css/050121-css-bordures-cadre-image.shtml -> encadrer une image en css
 * https://reactgo.com/react-change-favicon/ -> changer le favicon
 * https://pm2.keymetrics.io/docs/usage/quick-start/ -> utilisation PM2
+* https://www.youtube.com/watch?v=vXNGUcmYGKw -> créer une page de chargement
+* https://github.com/fakiolinho/react-loading -> react-loading page chargement
 
 </details>
 
@@ -87,6 +89,9 @@
 * https://dafontfamily.com/benton-sans-font-free-download/ -> télécharger la police benton-sans
 * https://github.com/Mastermindzh/react-cookie-consent -> bannière de cookies pré-existante
 * https://www.creation-de-site-pas-cher.fr/exemple/exemples-de-bas-de-page-pour-site-internet/ -> inspiration footer
+* https://codeconvey.com/Tutorials/pure-css-image-slider-with-buttons/ -> slider en css
+* https://www.pluralsight.com/guides/re-render-react-component-on-window-resize -> être à l'écouter du resize d'une fenêtre
+* https://askcodez.com/comment-coller-du-texte-au-bas-de-la-page.html -> aligner un div en bas de page
 
 </details>
 
