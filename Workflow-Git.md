@@ -17,40 +17,206 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
 <details>
 <summary>Fonctionnalités</summary>
 
-* 1. Banner ------------------ MERGE - FINIE
-* 2. BannerPatron ------------ MERGE - FINIE
-* 3. CarteRestaurant --------- MERGE - FINIE
-* 4. Communauté -------------- MERGE - FINIE
-* 5. Connexion --------------- MERGE - FINIE
-* 6. Historique -------------- MERGE - FINIE
-* 7. Informations-HTML ------- MERGE - FINIE
-* 8. Inscription ------------- MERGE - FINIE
-* 9. Newsletter -------------- MERGE - FINIE
-* 10. PageStaff -------------- MERGE - FINIE
-* 11. Panier ----------------- MERGE - FINIE
-* 12. ProfilPrive-HTML ------- MERGE - FINIE
-* 13. Statistiques ----------- MERGE - FINIE
-* 14. CorrectionMerge -------- MERGE - FINIE
-* 15. Accueil ---------------- MERGE - FINIE
-* 16. Communautee_Refactoring  MERGE - FINIE
-* 17. Menu_Refactoring ------- MERGE - FINIE
-* 18. Navlinks --------------- A FAIRE
-* 19. Refactoring ------------ MERGE - FINIE
-* 20. ReglesLegales ---------- MERGE - FINIE
-* 21. Testing ---------------- JAMAIS MERGER
-* 22. ValidationMail --------- MERGE - FINIE
-* 23. ConnexionCookie -------- MERGE - FINIE
-* 24. Deploiement ------------ JAMAIS MERGER
-* 25. Déploiement ------------ JAMAIS MERGER
-* 26. Historique_Refactoring - MERGE - FINIE
-* 27. Cookies_ProfilPrive ---- MERGE - FINIE
-* 28. TestDeploiement -------- JAMAIS MERGER
-* 29. BanniereCookie --------- MERGE - FINIE
-* 29. LienInterpage ---------- MERGE - FINIE
-* 30. DocString
-* 31. RefactoringBanner
+<table>
+   <tr>
+      <td>1.</td>
+      <td>Banner</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>2.</td>
+      <td>BannerPatron</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>3.</td>
+      <td>CarteRestaurant</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>4.</td>
+      <td>Communaute</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>5.</td>
+      <td>Connexion</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>6.</td>
+      <td>Historique</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>7.</td>
+      <td>Informations-HTML</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>8.</td>
+      <td>Inscription</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>9.</td>
+      <td>Newsletter</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>10.</td>
+      <td>PageStaff</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>11.</td>
+      <td>Panier</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>12.</td>
+      <td>ProfilPrive-HTML</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>13.</td>
+      <td>Statistiques</td>
+      <td>MERGE - FINIE></td>
+   </tr>
+   <tr>
+      <td>14.</td>
+      <td>CorrectionMerge</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>15.</td>
+      <td>Accueil</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>16.</td>
+      <td>Communaute_Refactoring</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>17.</td>
+      <td>Navlinks</td>
+      <td>A FAIRE</td>
+   </tr>
+   <tr>
+      <td>18.</td>
+      <td>Refactoring</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>19.</td>
+      <td>ReglesLegales</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>20.</td>
+      <td>Testing</td>
+      <td>JAMAIS MERGER</td>
+   </tr>
+   <tr>
+      <td>21.</td>
+      <td>ValidationMail</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>22.</td>
+      <td>ConnexionCookie</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>23.</td>
+      <td>Menu_Refactoring</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>24.</td>
+      <td>Deploiement</td>
+      <td>A SUPPRIMER</td>
+   </tr>
+   <tr>
+      <td>25.</td>
+      <td>Déploiement</td>
+      <td>A SUPPRIMER</td>
+   </tr>
+   <tr>
+      <td>26.</td>
+      <td>Historique_Refactoring</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>27.</td>
+      <td>Cookies_ProfilPrive</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>28.</td>
+      <td>TestDeploiement</td>
+      <td>A SUPPRIMER</td>
+   </tr>
+   <tr>
+      <td>29.</td>
+      <td>BanniereCookie</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>30.</td>
+      <td>LienInterpage</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>31.</td>
+      <td>DocString</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>32.</td>
+      <td>RefactoringBanner</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>33.</td>
+      <td>BonnesPratiques</td>
+      <td>MERGE - FINIE</td>
+   </tr>
+   <tr>
+      <td>34.</td>
+      <td>ConditionAccessPanier</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>35.</td>
+      <td>DownloadMenu</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>36.</td>
+      <td>FooterRefactoring</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>37.</td>
+      <td>GoogleAnalytics</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>38.</td>
+      <td>Securite</td>
+      <td>MERGE</td>
+   </tr>
+   <tr>
+      <td>39.</td>
+      <td>VideoAccueil</td>
+      <td></td>
+   </tr>
+</table>
+
 
 </details>
 
 
-[[Sources|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#workflow-git]]
+<h6> Vous pouvez retrouver les sources utiles à l'analyse et l'implémentation du workflow git sur cette [[page-ci|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#workflow-git]].</h6>
