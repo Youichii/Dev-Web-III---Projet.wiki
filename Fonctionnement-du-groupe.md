@@ -20,12 +20,24 @@ Des réunions sont régulièrement programmées. On utilise comme outils Discord
 
 ## Trello
 
+
 Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin des réunions tous les étudiants sont au courant des tâches qu'ils doivent réaliser. Chaque membre du groupe crée ses cartes correspondant à des User Story, des tâches techniques ou encore des tâches diverses et les places dans les colonnes adéquates.
 
 
 ## Clockify
 
- Afin de vérifier la répartition du travail un Clockify a été mis en place. Pour le projet 8 tâches on été créées (documentation, analyse, réunion, frontend, backend application, backend base de données, formation et testing). Le Clockify est lancé par chaque membre lorsqu'il travail sur sa tâche.
+Afin de vérifier la répartition du travail un Clockify a été mis en place. Pour le projet 8 tâches on été créées (documentation, analyse, réunion, frontend, backend application, backend base de données, formation et testing). Le Clockify est lancé par chaque membre lorsqu'il travail sur sa tâche.
+
+### Analyse finale
+
+![Clockify_recap](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Clockify_recap.png)
+Sur base de ces statistiques totales de Clockify (2 semaine avant l'examen final), nous constatons que la charge de travail fut de plus en plus importante au fil des coaching (~12h/personne en février pour 40h+/personne en mai). Cela se justifie par le fait que ce sont de nouvelles technologies que nous avons du apprendre par nous même à partir de rien (excepté quelques bases en Javascript) et au fil des coaching, les connaissances requises pour  les valider étaient de plus en plus poussées, nous nécessitant donc plus de recherches et de temps pour parvenir à les réaliser.
+Ensuite, excepté pour Clémentine qui était très dédiée au projet, nous avons quasiment le même nombre d'heures totales sur le projet (110-120h/personne) ce qui démontre bien que nous avions bien réparti les tâches entre nous.
+Pour un total de 617h+ sur le projet depuis février.
+
+![Clockify_tasks](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Clockify_tasks.png)
+
+
 
 ## GitHub
 
