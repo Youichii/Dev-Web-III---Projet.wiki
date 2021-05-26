@@ -10,6 +10,8 @@ Au début du projet, après avoir définit toutes les Users Story et les différ
 
 Chaque membre travaille sur ses tâches par ordre de priorité selon les demandes du coaching.
 
+Cependant, au fil de l'avancement sur le projet nous avons du rajouter beaucoup de TT et TD que nous n'avions pas anticipé lors de la rédaction des US, ce qui a considérablement augmenté la charge de travail. Mais à chaque fois que nous en rajoutions, nous essayions de les répartir toujours de manière équitable en fonction du temps estimé à sa réalisation.
+
 # Communication et outils
 
 Le groupe communique à l'aide de différents outils:
@@ -21,7 +23,9 @@ Des réunions sont régulièrement programmées. On utilise comme outils Discord
 ## Trello
 
 
-Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin des réunions tous les étudiants sont au courant des tâches qu'ils doivent réaliser. Chaque membre du groupe crée ses cartes correspondant à des User Story, des tâches techniques ou encore des tâches diverses et les places dans les colonnes adéquates.
+Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin des réunions tous les étudiants sont au courant des tâches qu'ils doivent réaliser. Chaque membre du groupe crée ses cartes correspondant à des User Story, des tâches techniques ou encore des tâches diverses et les places dans les colonnes adéquates, avec chacun qui rajoutait son nom dans la carte lorsqu'il était en charge de celle-ci. Nous avons aussi créé des boutons permettant de déplacer les cartes directement dans les colonnes adéquates pour nous permettre de gérer Trello au mieux. Des codes couleurs ont également été attribués aux cartes les plus récurrentes comme les coachings et les US.
+
+Au final 14 User Stories ont été créées et réparties entre nous 4 et près de 50 TT et TD ont découlées de ces US et de ce projet en général. Et environ 30 réunions (les plus importantes) ont été nécessaires pour mener à bien ce projet, certaines qui n'ont pris que quelques minutes ou qui n'étaient pas avec l'entièreté du groupe ne sont pas reprises dans le Trello.
 
 
 ## Clockify
