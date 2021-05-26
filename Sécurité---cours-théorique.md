@@ -219,7 +219,8 @@ nano /etc/fail2ban/jail.conf (modifier le fichier selon nos besoins)
 <summary>&emsp;&emsp; Bcrypt</summary><br>
 (d)
 Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de passe.
-
+https://attacomsian.com/blog/nodejs-password-hashing-with-bcrypt
+https://zach.codes/end-to-end-testing-with-react/
 </details>
 
 </details>
