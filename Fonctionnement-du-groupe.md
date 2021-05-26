@@ -31,14 +31,35 @@ Afin de vérifier la répartition du travail un Clockify a été mis en place. P
 ### Analyse finale
 
 <details>
+
+<summary>Récapitulatif Clockify</summary>
+
 ![Clockify_recap](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Clockify_recap.png)
+
 Sur base de ces statistiques totales de Clockify (2 semaine avant l'examen final), nous constatons que la charge de travail fut de plus en plus importante au fil des coaching (~12h/personne en février pour 40h+/personne en mai). Cela se justifie par le fait que ce sont de nouvelles technologies que nous avons du apprendre par nous même à partir de rien (excepté quelques bases en Javascript) et au fil des coaching, les connaissances requises pour  les valider étaient de plus en plus poussées, nous nécessitant donc plus de recherches et de temps pour parvenir à les réaliser.
 Ensuite, excepté pour Clémentine qui était très dédiée au projet, nous avons quasiment le même nombre d'heures totales sur le projet (110-120h/personne) ce qui démontre bien que nous avions bien réparti les tâches entre nous.
 Pour un total de 617h+ sur le projet depuis février.
+
 </details>
+
+<details>
+
+<summary>Récapitulatif des tâches</summary>
 
 ![Clockify_tasks](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Clockify_tasks.png)
 
+* Nous pouvons voir ici que, sans grand étonnement, c'est le frontend et le back end du projet qui nous ont pris le plus de temps, 176h et 166h, ce qui correspond à plus de 50% du temps total consacré au projet ce qui semble logique car c'est la base de notre site web. Nous avons en effet passé énormément de temps à coder, fixer des erreurs, modifier du code,... pour au final réaliser notre site au complet et fonctionnel!
+
+* Cependant, près de 25% du temps (143h) a été consacré à des réunions de groupe (que ce soit pour des préparations à des coachings, des explications, des répartitions de tâches,...). 
+
+* Ensuite un peu plus de 10% du temps à été utilisé pour l'analyse et la documentation (surtout de la rédaction, tel le wiki du GitHub).
+Et finalement le testing nous à pris le moins de temps ce qui parait également logique. Il nous à pris au total 25h soit ~5% du temps total
+
+En conclusion, nous pensons que la répartition du temps correspond à une répartition de temps classique pour un projet d'une telle ampleur, à notre niveau.
+
+
+
+</details>
 
 
 ## GitHub
