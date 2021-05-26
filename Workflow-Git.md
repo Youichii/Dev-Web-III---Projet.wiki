@@ -171,7 +171,7 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
    <tr>
       <td>31.</td>
       <td>DocString</td>
-      <td></td>
+      <td>MERGE - FINIE</td>
    </tr>
    <tr>
       <td>32.</td>
@@ -186,17 +186,17 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
    <tr>
       <td>34.</td>
       <td>ConditionAccessPanier</td>
-      <td></td>
+      <td>MERGE - FINIE</td>
    </tr>
    <tr>
       <td>35.</td>
       <td>DownloadMenu</td>
-      <td></td>
+      <td>MERGE - FINIE</td>
    </tr>
    <tr>
       <td>36.</td>
       <td>FooterRefactoring</td>
-      <td></td>
+      <td>MERGE - FINIE</td>
    </tr>
    <tr>
       <td>37.</td>
@@ -212,6 +212,11 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
       <td>39.</td>
       <td>VideoAccueil</td>
       <td></td>
+   </tr>
+   <tr>
+      <td>40.</td>
+      <td>AdaptationCodeNewDB</td>
+      <td>MERGE - FINIE</td>
    </tr>
 </table>
 
