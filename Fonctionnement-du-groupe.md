@@ -99,3 +99,10 @@ Sur ces graphiques reprenant l'ensembles des commits du groupe et de chacun, nou
 Pour faire au plus rapide afin de poser une simple question, nous utilisons fréquemment Messenger pour parler au groupe entier ou à une personne spécifique (en fonction de la demande). C'est le moyen le plus rapide pour avoir une réponse car nous sommes directement notifiés sur notre PC/GSM de la réception d'un message. Après une demande sur Messenger nous nous redirigeons le plus souvent sur Discord pour communiquer plus efficacement la demande si besoin.
 
 # Feedback général
+
+Nous nous sommes tous mis d'accord pour dire qu'au final nous avons beaucoup appris quant au travail de groupe et à l'organisation du travail. Nous avons chacun appris à travailler de manière indépendante et aussi en groupe, appris à se repartir des tâches et utiliser des outils pour nous aider dans notre organisation de groupe. De plus, tout le monde ici utilise certains, voire tous ces outils en dehors du contexte de ce cours, que ce soit Discord pour la communication, Trello pour un agenda des examens et Clockify pour d'autres projets, nous savons désormais tous utiliser à nos avantages tous ces outils.
+
+Cependant tout ne fut pas facile. Malgré la simplicité de la prise en main de la plupart des ces outils, les maîtriser à la perfection demande beaucoup de temps et d'expérience, ce que nous n'avions pas au tout début. Nous avons donc commis quelques erreurs lors de notre apprentissage que nous avons réussi à régler à force d'expérimenter mais cela nous a coûté bon nombres d'heures de travail. 
+Nous avons passé surtout beaucoup de temps à chercher un workflow Github et à le mettre bien en pratique.
+
+Au final, nous avons énormément appris tant au niveau du code que de la méthodologie de travail et nous sommes tous fier de l'avoir fait de nous même, en cherchant sur internet, en demandant de l'aide sur des forums ou à d'autres personnes, en se documentant ,... bref les méthodes furent nombreuses mais nous y sommes parvenus et grâce à ça nous avons un projet complet.
