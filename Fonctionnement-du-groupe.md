@@ -16,7 +16,7 @@ Le groupe communique à l'aide de différents outils:
 
 ## Discord
 
-Des réunions sont régulièrement programmées. On utilise comme outils Discord dans le quel nous avons notre propre serveur. C'est également sur Discord que le groupe partage des liens, des documents ou des tutoriels lié à l'avancement du projet.
+Des réunions sont régulièrement programmées. On utilise comme outils Discord dans le quel nous avons notre propre serveur. C'est également sur Discord que le groupe partage des liens, des documents ou des tutoriels lié à l'avancement du projet. Discord est également beaucoup utilisé pour partager son écran afin de travailler ensemble sur le code d'un autre membre pour trouver au plus rapidement une solution à un problème et/ou également lorsqu'une personne aidait les autres à comprendre une fonctionnalité et expliquait aux autres comment faire en faisant des démonstration sur son écran (style cours en ligne).
 
 ## Trello
 
