@@ -34,6 +34,7 @@ Afin de vérifier la répartition du travail un Clockify a été mis en place. P
 
 <summary>Récapitulatif Clockify</summary>
 
+
 ![Clockify_recap](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Clockify_recap.png)
 
 Sur base de ces statistiques totales de Clockify (2 semaine avant l'examen final), nous constatons que :  
