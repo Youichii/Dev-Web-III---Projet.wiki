@@ -22,6 +22,7 @@ Des réunions sont régulièrement programmées. On utilise comme outils Discord
 
 Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin des réunions tous les étudiants sont au courant des tâches qu'ils doivent réaliser. Chaque membre du groupe crée ses cartes correspondant à des User Story, des tâches techniques ou encore des tâches diverses et les places dans les colonnes adéquates.
 
+
 ## Clockify
 
  Afin de vérifier la répartition du travail un Clockify a été mis en place. Pour le projet 8 tâches on été créées (documentation, analyse, réunion, frontend, backend application, backend base de données, formation et testing). Le Clockify est lancé par chaque membre lorsqu'il travail sur sa tâche.
