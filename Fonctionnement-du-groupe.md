@@ -77,6 +77,19 @@ En conclusion, nous pensons que la répartition du temps correspond à une répa
 GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que nous travaillons sur les codes et partageons notre travail. Les étudiants font régulièrement des commits. Des branches ont été créées pour chaque fonctionnalité et pour chaque US. Les membres du groupe travaille sur leurs branches respectives en suivant une cohérence et une hiérarchie de fichiers. Lorsque toutes les demandes de la fonctionnalité ou bien que les User Stories ont été implémentés, leur branche est merge dans le main. Le merge se fait avec les quatre étudiants afin de vérifier que leur partie n'est pas en conflit avec les nouveautés.
  Il y a également dans la partie <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki">wiki</a> du GitHub toute la documentation et les analyses du projet
 
+<details>
+
+<summary>Analyse finale</summary>
+
+![Github_contributions](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Github_contributions.png)
+
+Sur ces graphiques reprenant l'ensembles des commits du groupe et de chacun, nous pouvons en déduire que :
+
+* Au fil des mois, nous réalisions chacun de plus en plus de commits jusqu'a la fin du projet ou nous en avions de nouveau moins car nous ne faisions que finaliser
+* Nous avons chacun des nombres de commits très différents et cela découle d'une façon de faire propre à sa personne car au final, le nombre de caractères modifiés total est plus ou moins le même chez tout le monde (~300 000, excepté pour Cécile avec ~160 000) ce qui signifie certains préféraient faire beaucoup de commits avec peu de modifications alors que d'autres préféraient peu de commits avec de grosse modifications
+
+</details>
+
 ## Messenger
 
 Pour faire au plus rapide afin de poser une simple question, nous utilisons fréquemment Messenger pour parler au groupe entier ou à une personne spécifique (en fonction de la demande). C'est le moyen le plus rapide pour avoir une réponse car nous sommes directement notifiés sur notre PC/GSM de la réception d'un message. Après une demande sur Messenger nous nous redirigeons le plus souvent sur Discord pour communiquer plus efficacement la demande si besoin.
