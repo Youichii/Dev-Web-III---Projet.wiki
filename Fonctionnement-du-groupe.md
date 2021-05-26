@@ -1,4 +1,6 @@
 
+# Fonctionnement
+
 Le groupe a travaillé de manière efficace sur l'ensemble du projet. En effet grâce aux différents outils, les communications étaient fluides et les informations se faisaient passées de façon claire.
 De plus, chaque membre du groupe était quasi toujours disponible en dehors des heures de réunions afin d'aider un des autres membres en cas de problème sur le code. Il est arrivé régulièrement que l'on ait des questions et qu'on fasse un meeting à 2, 3 ou 4 pour résoudre des problèmes imprévus. Donc, bien que chacun avait ses tâches assignées, il était possible que d'autres personnes aident à des tâches qui n'étaient pas les leurs.
 
