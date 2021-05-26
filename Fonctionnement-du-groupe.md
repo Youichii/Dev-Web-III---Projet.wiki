@@ -95,3 +95,5 @@ Sur ces graphiques reprenant l'ensembles des commits du groupe et de chacun, nou
 ## Messenger
 
 Pour faire au plus rapide afin de poser une simple question, nous utilisons fréquemment Messenger pour parler au groupe entier ou à une personne spécifique (en fonction de la demande). C'est le moyen le plus rapide pour avoir une réponse car nous sommes directement notifiés sur notre PC/GSM de la réception d'un message. Après une demande sur Messenger nous nous redirigeons le plus souvent sur Discord pour communiquer plus efficacement la demande si besoin.
+
+# Feedback général
