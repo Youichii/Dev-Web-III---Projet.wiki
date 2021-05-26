@@ -1,5 +1,6 @@
 
-Le groupe a travaillé de manière efficace sur l'ensemble du projet. En effet grâce aux différents outils les communications étaient fluides et les informations se faisaient passées de façon claire.
+Le groupe a travaillé de manière efficace sur l'ensemble du projet. En effet grâce aux différents outils, les communications étaient fluides et les informations se faisaient passées de façon claire.
+De plus, chaque membre du groupe était quasi toujours disponible en dehors des heures de réunions afin d'aider un des autres membres en cas de problème sur le code. Il est arrivé régulièrement que l'on ait des questions et qu'on fasse un meeting à 2, 3 ou 4 pour résoudre des problèmes imprévus. Donc, bien que chacun avait ses tâches assignées, il était possible que d'autres personnes aident à des tâches qui n'étaient pas les leurs.
 
 Pour plus d'informations, le fonctionnement des réunions est expliqué <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Bonne-pratique-du-groupe-et-des-outils-utilisés">ici</a>
 
@@ -29,3 +30,7 @@ Pour se répartir les taches un Trello est régulièrement mis à jour. A la fin
 
 GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que nous travaillons sur les codes et partageons notre travail. Les étudiants font régulièrement des commits. Des branches ont été créées pour chaque fonctionnalité et pour chaque US. Les membres du groupe travaille sur leurs branches respectives en suivant une cohérence et une hiérarchie de fichiers. Lorsque toutes les demandes de la fonctionnalité ou bien que les User Stories ont été implémentés, leur branche est merge dans le main. Le merge se fait avec les quatre étudiants afin de vérifier que leur partie n'est pas en conflit avec les nouveautés.
  Il y a également dans la partie <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki">wiki</a> du GitHub toute la documentation et les analyses du projet
+
+## Messenger
+
+Pour faire au plus rapide afin de poser une simple question, nous utilisons fréquemment Messenger pour parler au groupe entier ou à une personne spécifique (en fonction de la demande). C'est le moyen le plus rapide pour avoir une réponse car nous sommes directement notifiés sur notre PC/GSM de la réception d'un message. Après une demande sur Messenger nous nous redirigeons le plus souvent sur Discord pour communiquer plus efficacement la demande si besoin.
