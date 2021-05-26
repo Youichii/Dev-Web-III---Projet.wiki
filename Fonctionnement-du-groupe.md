@@ -81,7 +81,7 @@ GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que n
 
 <details>
 
-<summary>Contributions finales sur le _main_</summary>
+<summary>Contributions finales sur le main </summary>
 
 ![Github_contributions](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Github_contributions.png)
 
