@@ -77,9 +77,11 @@ En conclusion, nous pensons que la répartition du temps correspond à une répa
 GitHub est l'outil le plus utilisé par le groupe car c'est à travers lui que nous travaillons sur les codes et partageons notre travail. Les étudiants font régulièrement des commits. Des branches ont été créées pour chaque fonctionnalité et pour chaque US. Les membres du groupe travaille sur leurs branches respectives en suivant une cohérence et une hiérarchie de fichiers. Lorsque toutes les demandes de la fonctionnalité ou bien que les User Stories ont été implémentés, leur branche est merge dans le main. Le merge se fait avec les quatre étudiants afin de vérifier que leur partie n'est pas en conflit avec les nouveautés.
  Il y a également dans la partie <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki">wiki</a> du GitHub toute la documentation et les analyses du projet
 
+###Analyse finale
+
 <details>
 
-<summary>Analyse finale</summary>
+<summary>Contributions finales sur le _main_</summary>
 
 ![Github_contributions](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/images/Github_contributions.png)
 
