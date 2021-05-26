@@ -101,7 +101,7 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
    <tr>
       <td>17.</td>
       <td>Navlinks</td>
-      <td>A FAIRE</td>
+      <td>SUPPRIMEE</td>
    </tr>
    <tr>
       <td>18.</td>
@@ -136,12 +136,12 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
    <tr>
       <td>24.</td>
       <td>Deploiement</td>
-      <td>A SUPPRIMER</td>
+      <td>SUPPRIMEE</td>
    </tr>
    <tr>
       <td>25.</td>
       <td>Déploiement</td>
-      <td>A SUPPRIMER</td>
+      <td>SUPPRIMEE</td>
    </tr>
    <tr>
       <td>26.</td>
@@ -156,7 +156,7 @@ De plus, nous avons décidé de créer un "Draft Pull Request" lorsque la branch
    <tr>
       <td>28.</td>
       <td>TestDeploiement</td>
-      <td>A SUPPRIMER</td>
+      <td>SUPPRIMEE</td>
    </tr>
    <tr>
       <td>29.</td>
