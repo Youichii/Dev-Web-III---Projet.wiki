@@ -223,14 +223,23 @@ https://attacomsian.com/blog/nodejs-password-hashing-with-bcrypt
 https://zach.codes/end-to-end-testing-with-react/
 </details>
 
+<details>
+<summary>&emsp;&emsp; Base de données permissions</summary><br>
+
 </details>
-
-
-# Risques résiduels
 
 <details>
-<summary>&emsp; Voir plus</summary>
+<summary>&emsp;&emsp; Base de données port</summary><br>
+
 </details>
+
+<details>
+<summary>&emsp;&emsp; Base de données mot de passe</summary><br>
+
+</details>
+
+</details>
+
 
 # Site testing sécurité 
 
