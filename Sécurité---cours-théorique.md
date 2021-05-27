@@ -231,6 +231,8 @@ https://zach.codes/end-to-end-testing-with-react/
 <details>
 <summary>&emsp;&emsp; Base de données port</summary><br>
 
+Le port par défaut a été changé.
+Cela évite les attaques qui tentent d'attaquer n'importe quelle DB ouvertes sur le port par défaut 3306
 </details>
 
 <details>
