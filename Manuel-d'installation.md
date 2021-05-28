@@ -5,9 +5,9 @@ Vous retrouverez ci-dessous les différentes étapes d'installation afin de poss
 ## Backend - Frontend
 Afin de déployer notre application au niveau du code, il est nécessaire d'installer plusieurs éléments. Vous trouverez une première partie détaillant les différents éléments à installer, et une seconde partie détaillant chaque commande nécessaire à la réalisation de l'étape. <br> 
 
-1. Installer ```Node.js```. ([[a|https://linuxconfig.org/how-to-install-node-js-on-linux]])
+1. Installer ```Node.js```. ([[1|https://linuxconfig.org/how-to-install-node-js-on-linux]])
 
-2. Installer ```npm```. ([[b|https://www.geeksforgeeks.org/installation-of-node-js-on-linux/]])
+2. Installer ```npm```. ([[2|https://www.geeksforgeeks.org/installation-of-node-js-on-linux/]])
 
 3. Installer ```PM2```, qui est un gestionnaire de processus démon qui permet de gérer et maintenir l'application en ligne 24 heures sur 24, 7 jours sur 7 ([[PM2|https://pm2.keymetrics.io/]]).
 
@@ -34,9 +34,9 @@ Afin de déployer notre application au niveau du code, il est nécessaire d'inst
 ## DB
 Afin de déployer notre application au niveau de la base de données, il est nécessaire d'installer plusieurs éléments. Vous trouverez une première partie détaillant les différents éléments à installer, et une seconde partie détaillant chaque commande nécessaire à la réalisation de l'étape.
 
-4. Installer ```docker```. ([[c|https://docs.docker.com/engine/install/debian/]])
+4. Installer ```docker```. ([[3|https://docs.docker.com/engine/install/debian/]])
 
-5. Installer ```docker-compose```. ([[d|https://docs.docker.com/compose/install/]])
+5. Installer ```docker-compose```. ([[4|https://docs.docker.com/compose/install/]])
 
 <details>
 <summary>&emsp; Configuration des différents fichiers à modifier</summary><br>
@@ -336,17 +336,17 @@ http {
 
 7. Commencer par ```mettre à jour``` le VPS.
 
-8. Installer ```snapd```. ([[f|https://snapcraft.io/docs/installing-snap-on-debian]])
+8. Installer ```snapd```. ([[5|https://snapcraft.io/docs/installing-snap-on-debian]])
 
-9. S'assurer qu'on possède la ```dernière version de snapd```. ([[f|https://snapcraft.io/docs/installing-snap-on-debian]])
+9. S'assurer qu'on possède la ```dernière version de snapd```. ([[5|https://snapcraft.io/docs/installing-snap-on-debian]])
 
-10. ```Supprimer Certbot``` pour s'assurer que c'est le snap qui sera utilisé et non l'installation du gestionnaire de paquets du système d'exploitation. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+10. ```Supprimer Certbot``` pour s'assurer que c'est le snap qui sera utilisé et non l'installation du gestionnaire de paquets du système d'exploitation. ([[6|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
-11. Installer ```Certbot```. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+11. Installer ```Certbot```. ([[6|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
-12. S'assurer que la ```commande Certbot peut être lancée```. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+12. S'assurer que la ```commande Certbot peut être lancée```. ([[6|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
-13. Obtenir un ```certificat``` et faire en sorte que Certbot modifie automatiquement la configuration Nginx pour le servir, activant ainsi l'accès HTTPS en une seule étape. ([[g|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
+13. Obtenir un ```certificat``` et faire en sorte que Certbot modifie automatiquement la configuration Nginx pour le servir, activant ainsi l'accès HTTPS en une seule étape. ([[6|https://certbot.eff.org/lets-encrypt/debianbuster-nginx]])
 
 ***
 
@@ -386,15 +386,6 @@ http {
 ```
 
 </details>
-
-
-# Sources
-* (a) https://linuxconfig.org/how-to-install-node-js-on-linux
-* (b) https://www.geeksforgeeks.org/installation-of-node-js-on-linux/
-* (c) https://docs.docker.com/engine/install/debian/
-* (d) https://docs.docker.com/compose/install/
-* (f) https://snapcraft.io/docs/installing-snap-on-debian
-* (g) https://certbot.eff.org/lets-encrypt/debianbuster-nginx
 
 
 <h6>Les différentes sources utilisées peuvent être retrouvées à cette [[page-ci|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#manuel-dinstallation]].</h6>
