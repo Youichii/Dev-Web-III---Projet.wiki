@@ -17,6 +17,14 @@ Le code de chaque page doit être conforme à la grammaire déclarée au début 
 
 Les lecteurs d’écran sont des logiciels utilisés par les personnes malvoyantes et aveugles, mais aussi par des personnes dyslexiques.  **NVDA** => [Lire le site ](http://nvda-fr.org/)
 
+# Test de l'ensemble du site 
+Pour tester l'ensemble du site, nous avons utilisé une extension chrome qui nous a fourni 4 critères :    
+1) La performance.     
+2) L'Accessibilité.  
+3) Les bonnes pratiques.  
+4) Le référencement.  
+![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/Test_accessibilit%C3%A9_1.png)
+
 
 # Sources 
 
