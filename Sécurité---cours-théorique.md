@@ -129,8 +129,8 @@ L'architecture du code React nous permet de nous prémunir de certaines attaques
 <details>
 <summary>&emsp;&emsp; Placeholder Node.js</summary><br>
 
-(a)
-Afin de se protéger contre les injections SQL, nous utilisons des placeholders pour nos requêtes SQL. Cela consiste à mettre des "?" à la place des paramètres à rentrer, et puis de préciser ces paramètres dans une liste. Cette modification garantit que les valeurs d'entrée sont échappées, et donc empêche une attaque par injection SQL ici. Exemple : 
+Afin de se protéger contre les injections SQL, nous utilisons des placeholders pour nos requêtes SQL. Cela consiste à mettre des "?" à la place des paramètres à rentrer, et puis de préciser ces paramètres dans une liste. Cette modification garantit que les valeurs d'entrée sont échappées, et donc empêche une attaque par injection SQL ici. ([[1|https://blog.sqreen.com/preventing-sql-injection-in-node-js-and-other-vulnerabilities/]]) <br> 
+Exemple : 
 
 ```shell
 app.put('/api/exemple', (req, res) => {
@@ -166,15 +166,14 @@ Afin de sécuriser au mieux notre site web, nous avons mis en place HTTPS (voir 
 <details>
 <summary>&emsp;&emsp; Connexion</summary><br>
 
-Lors de la connexion, le moins d'informations possibles sont transmises à l'utilisateur. Il ne sait pas si c'est le mot de passe où le nom d'utilisateur qui est faux
+Lors de la connexion, le moins d'informations possibles sont transmises à l'utilisateur. Il ne sait pas si c'est le mot de passe où le nom d'utilisateur qui est faux.
 
 </details>
 
 
 <details>
 <summary>&emsp;&emsp; UFW</summary><br>
-(b)
-Nous avons également mis en place UFW, qui fournit un moyen de créer un pare-feu basé sur un hôte IPv4 ou IPv6. C'est par ce biais que nous autorisons certaines connexions, via les numéros de ports. Les ports autorisés sont le 22 (SSH) et le 443 (HTTPS), et le port interdit est le 80 (HTTP).
+Nous avons également mis en place UFW, qui fournit un moyen de créer un pare-feu basé sur un hôte IPv4 ou IPv6. C'est par ce biais que nous autorisons certaines connexions, via les numéros de ports. Les ports autorisés sont le 22 (SSH) et le 443 (HTTPS), et le port interdit est le 80 (HTTP).([[2|https://doc.ubuntu-fr.org/ufw]])
 
 <details>
 <summary>&emsp;&emsp; Commandes</summary><br>
@@ -199,7 +198,7 @@ sudo ufw enable
 <details>
 <summary>&emsp;&emsp; Fail2ban </summary><br>
 
-Nous avons également mis en place Fail2ban, qui est donc un framework de prévention contre les intrusions, dont le but est de bloquer les adresses IP inconnues qui tentent de pénétrer dans le système. Ce logiciel est recommandé, même essentiel, pour se prémunir contre toute attaque brutale contre les différents services. (c)
+Nous avons également mis en place Fail2ban, qui est donc un framework de prévention contre les intrusions, dont le but est de bloquer les adresses IP inconnues qui tentent de pénétrer dans le système. Ce logiciel est recommandé, même essentiel, pour se prémunir contre toute attaque brutale contre les différents services. ([[3|https://docs.ovh.com/fr/vps/conseils-securisation-vps/#installation-de-fail2ban]])
 
 <details>
 <summary>&emsp;&emsp; Commandes</summary><br>
@@ -217,35 +216,43 @@ nano /etc/fail2ban/jail.conf (modifier le fichier selon nos besoins)
 
 <details>
 <summary>&emsp;&emsp; Bcrypt</summary><br>
-(d)
-Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de passe.
-https://attacomsian.com/blog/nodejs-password-hashing-with-bcrypt
-https://zach.codes/end-to-end-testing-with-react/
+Nous avons également utilisé Bcrypt qui est une fonction de hachage de mot de passe. ([[4|https://en.wikipedia.org/wiki/Bcrypt]]) <br>
+Nous avons utilisé un saltRounds de 10. Le saltRounds est essentiel lorsque nous hachonsz un mot de passe avec Bcrypt. Il définit le nombre d'itérations que la bibliothèque doit effectuer pour vous donner un hachage sécurisé.[[*|https://attacomsian.com/blog/nodejs-password-hashing-with-bcrypt]]. 
+
 </details>
 
 <details>
 <summary>&emsp;&emsp; Base de données permissions</summary><br>
 
-</details>
-
-<details>
-<summary>&emsp;&emsp; Base de données port</summary><br>
-
-Le port par défaut a été changé.
-Cela évite les attaques qui tentent d'attaquer n'importe quelle DB ouvertes sur le port par défaut 3306
+Un utilisateur a été créé avec les permissions adéquates, l'utilisation du root est donc évitée.
+```sql
+CREATE USER 'utilisateur'@'ip' IDENTIFIED BY 'mdp';
+GRANT SELECT, INSERT, UPDATE, DELETE ON db_wt.*  TO 'utilisateur'@'ip';
+```
 </details>
 
 <details>
 <summary>&emsp;&emsp; Base de données mot de passe</summary><br>
 
+Le mot de passe de l'utilisateur est un mot de passe très fort, ce n'est pas un mot de passe par défaut.
 </details>
 
 <details>
-<summary>&emsp;&emsp; Max de tentatives</summary><br>
-https://blog.monyog.com/best-practices-to-secure-your-mysql-databases/
+<summary>&emsp;&emsp; Base de données port</summary><br>
+
+Le port par défaut de la base de données a été changé.
+Cela permet d'éviter les attaques qui tentent d'attaquer de manière aléatoire les DB ouvertes sur le port par défaut, le port 3306.
+</details>
+
+<details>
+<summary>&emsp;&emsp; Maximum de tentatives de connexion à la DB</summary><br>
+
+Un maximum de ```5``` tentatives de connexion à la DB est autorisé. ([[6|https://blog.monyog.com/best-practices-to-secure-your-mysql-databases/]])
 </details>
 
 </details>
+
+<h6>Autres sources principales : (7 - Cours sécurité ADMIN II THEORIE) ([[8|https://owasp.org/www-project-top-ten/]])</h6>
 
 
 # Site testing sécurité 
@@ -253,26 +260,12 @@ https://blog.monyog.com/best-practices-to-secure-your-mysql-databases/
 <details>
 <summary>&emsp; Voir plus</summary>
 
-[Lien vers le Site ](https://www.immuniweb.com/)
-ImmuniWeb se distingue des autres technologies de testing car il réalise des testes automatisés en parallèle des testes manuels. A la fin, l'utilisateur reçoit un rapport détaillé comprenant les risques et les faiblesses détectées. Il garentit zéro érreur grâce à sa double vérifivation. C'est un outil peu cher et efficace. 
-(e)
-</details>
+[Lien vers le Site ](https://www.immuniweb.com/) <br>
+ImmuniWeb se distingue des autres technologies de testing car il réalise des testes automatisés en parallèle des testes manuels. A la fin, l'utilisateur reçoit un rapport détaillé comprenant les risques et les faiblesses détectées. Il garentit zéro érreur grâce à sa double vérifivation. C'est un outil peu cher et efficace. ([[5|https://www.soluxions-magazine.com/tests-de-penetration-web-a-la-demande-chez-telecom-luxembourg-2/#:~:text=En%20permettant%20la%20r%C3%A9alisation%20de,est%20livr%C3%A9%20%C3%A0%20l'utilisateur.]])
 
-
-
-# Sources
-
-<details>
- 
-* https://moodle.ephec.be/pluginfile.php/223622/mod_resource/content/0/securite.pdf
-* https://owasp.org/www-project-top-ten/
-* https://www.martinfowler.com/articles/web-security-basics.html
-* https://www.esecurityplanet.com/networksecurity/6-database-security-bestpractices.html
-* https://en.wikipedia.org/wiki/Penetration_test
-* (a) https://blog.sqreen.com/preventing-sql-injection-in-node-js-and-other-vulnerabilities/
-* (b) https://doc.ubuntu-fr.org/ufw
-* (c) https://docs.ovh.com/fr/vps/conseils-securisation-vps/#installation-de-fail2ban
-* (d) https://en.wikipedia.org/wiki/Bcrypt
-* (e) https://www.soluxions-magazine.com/tests-de-penetration-web-a-la-demande-chez-telecom-luxembourg-2/#:~:text=En%20permettant%20la%20r%C3%A9alisation%20de,est%20livr%C3%A9%20%C3%A0%20l'utilisateur.
+<h6>Autres sources principales : ([[9|https://www.martinfowler.com/articles/web-security-basics.html]]) ([[10|https://en.wikipedia.org/wiki/Penetration_test]])</h6>
 
 </details>
+
+
+<h6>Toutes les sources concernant l'analyse de la sécurité peut être retrouvées [[ici|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sources#s%C3%A9curit%C3%A9]]</h6>
