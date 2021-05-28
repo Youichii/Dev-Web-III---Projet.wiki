@@ -59,8 +59,19 @@ Le design
 
 M.Kariakous aimerait que nous apportons quelques modifications visuelles. Les éléments a améliorer:
 
-> Page statique: mettre le lien de Google Analytics plus en évidence
-> Page modification: rendre un peu plus visible les différentes parties
+> * Page statique: mettre le lien de Google Analytics plus en évidence
+> * Page modification: rendre un peu plus visible les différentes parties
+</br>
+
+## Autres points abordés
+
+### Sécurité
+
+> Notre client ne s'y connait pas en programmation il nous as cependant demandé si le site été sécurisé. Nous lui avons alors expliqué tous les risques et faille de sécurité d'un site internet. 
+> Ensuite nous lui avons expliqué tout ce que nous avons mis en place pour contrer ces risques (voir <a href="https://github.com/Youichii/Dev-Web-III---Projet/wiki/Sécurité---cours-théorique">wiki</a>.
+> M. Kariakous a été convaincu et nous a dit qu'il nous faisait confiance. 
+
+
 
 
 
