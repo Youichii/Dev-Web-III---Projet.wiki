@@ -216,6 +216,7 @@
 * https://php.developpez.com/actu/4161/Avantages-et-inconvenients-de-PHPplusMySQL-contre-AccessplusSQLServer/
 * https://fr.wikipedia.org/wiki/MySQL
 * https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr
+* https://blog.monyog.com/best-practices-to-secure-your-mysql-databases/
 
 </details>
 
