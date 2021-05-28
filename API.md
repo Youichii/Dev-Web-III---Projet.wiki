@@ -162,9 +162,9 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/client/{IdClient}</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>Permet de récupérer les informations pour le profil privé du client avec l'ID correspond à son cookie</td>
+        <td>son idClient en paramètre</td>
+        <td>Renvoi son pseudo, nom, prénom, rue, numéro, ville, zip, anniversaire, gsm, mail et genre</td>
     </tr>
     <tr>
         <td>GET</td>
@@ -176,72 +176,79 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     <tr>
         <td>GET</td>
         <td>/api/coordoonees</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>permet d'afficher toutes les coordonnées du restaurant</td>
+        <td>/</td>
+        <td>Renvoi le mail, la rue, le numéro, le zip, la ville et le gsm du restaurant</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/client/mail</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que client, permet de modifier son mail</td>
+        <td>l'idClient du client connecté ainsi que son nouveau mail</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/client/phone</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que client, permet de modifier son téléphone</td>
+        <td>l'idClient du client connecté ainsi que son nouveau téléphone</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/client/adress</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que client, permet de modifier son adresse</td>
+        <td>l'idClient du client connecté anisni que sa nouvelle adresse</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/client/username</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que client, permet de modifier son pseudo</td>
+        <td>l'idClient du client connecté ainsi que son nouveau pseudo</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/coord/horaires</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que patron, permet de modifier les horaires du restaurant</td>
+        <td>l'idClient du patron qui est connecté ainsi que la(les) nouvelle(s) heures à modifier</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/coord/mail</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que patron, permet de modifier le mail du restaurant</td>
+        <td>l'idClient du patron qui est connecté ainsi que le nouveau mail du restaurant à modifier</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/coord/tel</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que patron, permet de modifier le téléphone du restaurant</td>
+        <td>l'idClient du patron qui est connecté ainsi que le nouveau téléphone du restaurant</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>PUT</td>
         <td>/api/coord/address</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>en temps que patron, permet de modifier l'adresse du restaurant</td>
+        <td>l'idClient du patron qui est connecté ainsi que la nouvelle adresse du restaurant</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td>POST</td>
         <td>/api/menu</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>En temps que patron, permet de rejouter un élément au menu</td>
+        <td>l'idClient du patron qui est connecté ainsi que le catégorie, le nom, le prix et la description du nouvel élément à rajouter au menu</td>
+        <td>OkPacket</td>
+    </tr>
+    <tr>
+        <td>DELETE</td>
+        <td>/api/menu</td>
+        <td>En temps que patron, permet de supprimer un élément du menu</td>
+        <td>l'idClient du patron qui est connecté ainsi que l'idProduit de l'élément à supprimer</td>
+        <td>OkPacket</td>
     </tr>
     <tr>
         <td></td>
