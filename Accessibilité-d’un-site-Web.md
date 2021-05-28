@@ -24,7 +24,7 @@ Pour tester l'ensemble du site, nous avons utilisé une extension chrome qui nou
 3) Les bonnes pratiques.  
 4) Le référencement.  
 ![](https://github.com/Youichii/Dev-Web-III---Projet/blob/main/informations%20projet/Test_accessibilit%C3%A9_1.png)
-
+[Résultat du test ](https://lighthouse-dot-webdotdevsite.appspot.com//lh/html?url=https%3A%2F%2Fchicknfish.l2-1.ephec-ti.be%2F)
 
 # Sources 
 
