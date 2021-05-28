@@ -397,7 +397,6 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
         <td>/</td>
         <td>Renvoie {Prénom:"", avis:""}</td>
     </tr>
-
     <tr>
         <td>GET</td>
         <td>/api/age-stat</td>
