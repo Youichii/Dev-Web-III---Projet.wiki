@@ -295,8 +295,12 @@
 
 <h3>Manuel d'installation</h3>
 
-* à remplir
-
+* (1) https://linuxconfig.org/how-to-install-node-js-on-linux
+* (2) https://www.geeksforgeeks.org/installation-of-node-js-on-linux/
+* (3) https://docs.docker.com/engine/install/debian/
+* (4) https://docs.docker.com/compose/install/
+* (5) https://snapcraft.io/docs/installing-snap-on-debian
+* (6) https://certbot.eff.org/lets-encrypt/debianbuster-nginx
 
 
 <h3>Sécurité</h3>
@@ -310,9 +314,7 @@
 * (4) https://en.wikipedia.org/wiki/Bcrypt
 * (5) https://www.soluxions-magazine.com/tests-de-penetration-web-a-la-demande-chez-telecom-luxembourg-2/#:~:text=En%20permettant%20la%20r%C3%A9alisation%20de,est%20livr%C3%A9%20%C3%A0%20l'utilisateur.
 * (6) https://blog.monyog.com/best-practices-to-secure-your-mysql-databases/
-* https://moodle.ephec.be/pluginfile.php/223622/mod_resource/content/0/securite.pdf
-* https://owasp.org/www-project-top-ten/
-* https://www.martinfowler.com/articles/web-security-basics.html
-* https://www.esecurityplanet.com/networksecurity/6-database-security-bestpractices.html
-* https://en.wikipedia.org/wiki/Penetration_test
-</details>
+* (7) Cours sécurité ADMIN II THEORIE
+* (8) https://owasp.org/www-project-top-ten/
+* (9) https://www.martinfowler.com/articles/web-security-basics.html
+* (10) https://en.wikipedia.org/wiki/Penetration_test
