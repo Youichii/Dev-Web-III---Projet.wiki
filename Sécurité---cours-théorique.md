@@ -240,6 +240,11 @@ Cela évite les attaques qui tentent d'attaquer n'importe quelle DB ouvertes sur
 
 </details>
 
+<details>
+<summary>&emsp;&emsp; Max de tentatives</summary><br>
+https://blog.monyog.com/best-practices-to-secure-your-mysql-databases/
+</details>
+
 </details>
 
 
