@@ -34,7 +34,7 @@ _(/!\ certains liens nécessitent une invitation)_ ;
 
 **R13** : [[Testing|https://github.com/Youichii/Dev-Web-III---Projet/wiki/Testing]]
 
-**R14** : [[Sécurité|https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9]]
+**R14** : [[Sécurité|https://github.com/Youichii/Dev-Web-III---Projet/wiki/S%C3%A9curit%C3%A9---cours-th%C3%A9orique]]
 
 **R15** : _présentation de tout aspect qui met en valeur votre projet (par exemple des aspects devops, ou toute approche ou travail intéressant non repris dans les autres points)_
 
