@@ -392,18 +392,12 @@ Pour plus de détails et de documentation, vous pouvez aller sur cette [[page-ci
     </tr>
     <tr>
         <td>GET</td>
-        <td>/api/comment</td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>/api/avis</td>
+        <td>Permet d'afficher les avis des clients et leur prénom</td>
+        <td>/</td>
+        <td>Renvoie {Prénom:"", avis:""}</td>
     </tr>
-    <tr>
-        <td>GET</td>
-        <td>/api/pictures</td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
+
     <tr>
         <td>GET</td>
         <td>/api/age-stat</td>
