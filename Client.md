@@ -32,12 +32,37 @@ La réunion du 25 mai a eu lieu à 14h via le Discord de Noelle Khazoum.
 Nous avons fait une démonstration complète de ce qui a été implémenté pour le site de notre client. Nous avons permit à notre client de naviguer lui-même sur son site via l'url: https://chicknfish.l2-1.ephec-ti.be. Il tout d'abord navigué en tant que client de son propre restaurant afin d'avoir une vue d'ensemble. Nous lui avons ensuite fournit les informations des comptes administrateur et staff. 
 </br>
 
-> Dans l'ensemble M. Kariakous était très satisfait de rendu de son site. Les fonctionnalités
-> auxquelles il accordait une grande importance ont bien été remplies. Ces fonctionnalités sont par ordre d'importance;
+ Dans l'ensemble M. Kariakous était très satisfait de rendu de son site. 
+
+### Éléments validés
+
+Les fonctionnalités
+
+>Les fonctionnalités auxquelles il accordait une grande importance ont bien été remplies. Ces fonctionnalités sont par ordre d'importance;
 > * avoir accès au menu de son restaurant en tant que client
 > * pouvoir passer commande en tant que client
 > * pouvoir gérer les commandes en tant que staff
 > * avoir une vue d'ensemble sur le type de sa clientèle
 > * avoir accès aux profils de ses clients en tant que patron
+> * pouvoir modifier les informations de son restaurant en tant que patron
 > * garder un historique de toutes les commandes passées.
+
+</br>
+
+Le design
+
+> M.Kariakous a particulièrement aimé la bannière de son nouveau site
+> Les couleurs sont bien assorties ensemble
+> Les pages connexion et inscription
+
+### Éléments à améliorer
+
+M.Kariakous aimerait que nous apportons quelques modifications visuelles. Les éléments a améliorer:
+
+> Page statique: mettre le lien de Google Analytics plus en évidence
+> Page modification: rendre un peu plus visible les différentes parties
+
+
+
+
 
