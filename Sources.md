@@ -59,6 +59,7 @@
 * https://pm2.keymetrics.io/docs/usage/quick-start/ -> utilisation PM2
 * https://www.youtube.com/watch?v=vXNGUcmYGKw -> créer une page de chargement
 * https://github.com/fakiolinho/react-loading -> react-loading page chargement
+* https://www.neosama-consulting.com/reparer-base-de-donnees-mysql-problemes-daccents-double-encodage-utf-8-latin1-resolu/ -> utf8
 
 </details>
 
